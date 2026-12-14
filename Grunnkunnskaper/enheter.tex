@@ -30,13 +30,13 @@ Akselerasjon & $\vec{a}$ & $1~\mathrm{m/s^2}$ & \\
 Masse  & $m$ & 1~kg & Kilogram \\
 Massetetthet, masse per volum & $\rho$ & $1~\mathrm{kg/m^3}$ & \\
 \hline
-Energi & $E, K, U$ & 1 J = 1 Nm = 1 $\mathrm{kg m^2/s^2}$ & Joule \\
+Energi & $E, K, U$ & 1 J = 1 Nm = 1 $\mathrm{kg\,m^2/s^2}$ & Joule \\
 Arbeid & $W$ & 1 J & \\
 Effekt & $P$ & 1 W = 1 J/s & Watt \\
 \hline
-Kraft & $\vec{F}$ & 1 N = 1 $\mathrm{kg m/s^2}$ & Newton \\
-Bevegelsesmengde & $\vec{p}, \vec{P} $ & 1 $\mathrm{kg m/s^2}$ & \\
-Impuls, støt & $\vec{J}$ & $\mathrm{1~Ns = 1~kg m/s^2}$ & \\
+Kraft & $\vec{F}$ & 1 N = 1 $\mathrm{kg\,m/s^2}$ & Newton \\
+Bevegelsesmengde & $\vec{p}, \vec{P} $ & 1 $\mathrm{kg\,m/s^2}$ & \\
+Impuls, støt & $\vec{J}$ & $\mathrm{1~Ns = 1~kg\,m/s^2}$ & \\
 \hline
 \hline
 \end{tabular}
@@ -100,3 +100,127 @@ Gjensidig induktans & $M$ & 1 H & \\
 \end{table}
 %% End tables
 
+\clearpage
+\section{Dimensjonsanalyse}
+
+La oss vende tilbake til hvordan vi kan bruke enhetene til å kontrollere beregningen våre, men ikke bare det --- vi skal også se at vi ved hjelp av enhetene langt på vei kan gjette oss frem til riktig resultat i en del sammenhenger. Dette kalles dimensjonsanalyse. Eksemplene her begrenser seg til mekanikk --- altså den delen av fysikken som handler om krefter og bevegelse. Da trenger vi bare å ha med oss tre av grunnenhetene: lengde [$L$], masse [$M$] og tid [$T$]. I tillegg kommer vi til å trenge et vinkelmål, og der skal vi bruke radianer. Sistnenvte innebærer en liten utfordring for dimensjonsanalysen, så vi venter litt med dette elementet.
+
+Før vi begynner å bruke dimensjonene til å sjekke beregninger, la oss se på hvordan de vanligste sammensatte størrelsene i mekanikk kan dekomponeres i $L-M-T$:
+
+\begin{tabular}{lll}
+\hline\hline
+{\bf Størrelse} & {\bf Dekomponering} & {\bf Enhet} \\
+\hline
+Fart/hastighet & $LT^{-1}$ & $\mathrm{m/s}$ \\
+Akselerasjon & $LT^{-2}$ & $\mathrm{m/s^2}$ \\
+Kraft & $MLT^{-2}$ & $\mathrm{N = kg\,m/s^2}$ \\
+Energi & $ML^2T^{-2}$ & $\mathrm{J = kg\,m^2/s^2}$ \\
+Effekt & $ML^2T^{-3}$ & $\mathrm{W = J/s = kg\,m^2/s^3}$ \\
+Bevegelsesmengde & $MLT^{-2}$ & $\mathrm{Ns = kg\,m/s}$ \\
+Massetetthet & $ML^{-3}$ & $\mathrm{kg/m^3}$ \\
+\hline
+\hline
+\end{tabular}
+
+\subsection{Lengde, areal, volum}
+Det enkleste vi kan gjøre med enhetene er når vi ser på uttrykkene for lengde, areal og volum av geometriske objekter. For eksempel har areal enhet $m^2$ -- det har altså dimensjon som $L^2$. Utregningen må nødvendigvis inneholde produktet av to\footnote{Det er mulig at det er den samme lengde som inngår to ganger --- altså at den multipliseres med seg selv.} lengder. Dette finner vi igjen for både rektangel (\emph{bredde}$\cdot$\emph{høyde}), trekant ($\frac12\cdot$ \emph{grunnflate}$\cdot$\emph{høyde}) og sirkel ($\pi\cdot$\emph{radius}$^2$). Merk at hverken for trekanten eller sirkelen kunne dimensjonsanalysen fortelle oss det eksakte uttrykket for arealet; faktorer som $\frac12$ og $\pi$ går vi glipp av. Dette viser at selv om dimensjonsanalyse kan være et nyttig verktøy er det ikke en erstatning for fullstendige beregninger.
+
+\begin{texample}
+{\bf Finn arealet til en ellipse}
+
+Siden det er et areal vi er ute etter er det to lengder som må multipliseres sammen. Sirkelen er fullstendig definert ved hjelp av \'en lengde---radius---så derfor inngår denne i andre potens i arealuttrykket. Ellipsen er en ``flattrykt'' sirkel så for å beskrive den må vi både si hvor stor den er, og hvor flattrykt den er. De naturlige lengdene å bruke for dette er lengste og korteste avstand mellom to punkter på ellipsen. 
+
+\begin{wrapfigure}{r}{.4\textwidth}
+\includegraphics[width=.35\textwidth]{./ellipse}
+\end{wrapfigure}
+
+Inspirert av at formelen for arealet til sirkelen bruker radius og ikke diameter bruker vi også her kun halvparten\footnote{Dette er egentlig ikke viktig siden vi uansett må forvente at det er en ukjent numerisk faktor vi mangler i uttrykket vi kommer frem til.} av de to lengdene -- merket $a$ og $b$ i figuren. Vi konkluderer derfor med at
+\begin{displaymath}
+	A_\text{ellipse} \propto ab.
+\end{displaymath}
+Dersom $a=b$ blir ellipsen til en sirkel, så dermed kan vi tippe at den ukjente faktoren er $\pi$ -- og det viser seg å stemme
+\begin{displaymath}
+	A_\text{ellipse} = \pi a b.
+\end{displaymath}
+\end{texample}
+
+
+Vi kan gjøre det samme med volum -- uttrykket for å regne ut volumet av et objekt må inneholde produktet av tre lengder. Vi finner dette for eksempel i en kube (\emph{sidekant}$^3$), en kjegle ($\frac13\cdot\pi\cdot$\emph{radius}$^2\cdot$\emph{høyde}) og en kule ($\frac{4}{3}\cdot\pi\cdot$\emph{radius}$^3$). Igjen ser vi at det dukker opp numeriske konstanter som dimensjonsanalysen ikke kan fortelle oss noe om.
+
+\subsection{Hvordan var det jeg regnet ut\ldots ?}
+Man lærer fort at man kan regne mellom lengde, tid og fart ved å multiplisere eller dividere de to andre faktorene, men når skal man gjøre hva? Det er bare å se på enhetene -- hvis de ikke går opp som de skal har man gjort feil.
+
+
+\begin{texample}
+{\bf Hvor lang tid tar det å løpe $400~\mathrm{m}$ dersom man løper $8~\mathrm{m/s}$?}
+
+Eneste måten å sette sammen disse to størrelsene på og ende opp med enhet sekund er tid/fart:
+\begin{displaymath}
+	t = \frac{400~\cancel{\mathrm{m}}}{8~\cancel{\mathrm{m}}/\mathrm{s}} = \frac{400}{8~\mathrm{s}^{-1}} = 50~\mathrm{s}.
+\end{displaymath}
+\end{texample}
+
+Gitt at vi har et uttrykk for den potensielle energien til et legeme som funksjon av posisjonen $E_p(x)$, hvordan finner vi kraften som virker på legemet? Energi har dimensjon $ML^2T^{-2}$, mens kraft har dimensjon $MLT^{-2}$. Dimensjonsanalyse viser altså at vi må dele den potensielle energien på noe med dimensjon $L$ for å få en kraft. Men hvilken lengde kan være aktuell her? Hvis det hadde vært gjennomsnittskraft for en viss forflytning hadde svaret virket opplagt, men hva skal vi gjøre dersom vi snakker om kraften i et bestemt punkt? Måten spørsmålet ble stilt på her minner om slik man vanligvis introduseres til derivasjon --- man ser først på gjennomsnittlig endring over en liten avstand, og så over en enda mindre avstand og så videre. Men hva har derivasjon med dimensjoner og dimensjonsanalyse å gjøre? Dersom vi skriver derivasjonen med Leibniz-notasjonen blir vi bragt på sporet,
+\begin{displaymath}
+	\frac{\d}{\d x}E_p(x).
+\end{displaymath}
+Derivasjonsoperatoren antyder en brøk med en ``lengde" ($\d x$) i nevneren. Selv om derivasjonsoperatoren strengt tatt ikke er en brøk er analogien lik nok til at konklusjonen er riktig: $\frac{\d}{\d x}$ har dimensjon $L^{-1}$, og dermed har $\frac{\d}{\d x}E_p(x)$ riktig dimensjon til å være en kraft. Som vanlig gir ikke dimensjonsanalyse den fullstendige konklusjonen -- i dette tilfellet er det en faktor $-1$ som mangler slik at uttrykket vi er ute etter er
+\begin{displaymath}
+	F = -\frac{\d}{\d x}E_p(x).
+\end{displaymath}
+
+\begin{texample}
+{\bf En fjær som er sammenpresset en lengde $x$ har potensiell energi $E_p(x) = \frac12 kx^2$. Finn kraften fjæren presser med på en kloss som ligger inntil den.}
+
+Fra diskusjonen ovenfor har vi sett at vi må derivere uttrykket for den potensielle energien for å finne kraften,
+\begin{displaymath}
+	F = -\frac{\d}{\d x}\left(\frac12kx^2\right) = -kx.
+\end{displaymath}
+Vi ser at vi ender opp med det kjente uttrykket for kraften fra en spent fjær.
+\end{texample}
+
+
+\subsection{Buckinghams $\pi$-teorem}
+Eksemplene så langt er alle spesialtilfeller av et teorem som først ble formulert av E.~Buckingham i 1914:\footnote{E.~Buckingham, Phys. Rev. {\bf 4}, 345 (1914)}
+\begin{ttheorem}
+Gitt et fysisk problem som inneholder et antall størrelser med dimensjon. Dersom man fra disse størrelsene lager alle mulige uavhengige dimensjonsløse kombinasjoner, $\Pi, \Pi_1, \Pi_2, \ldots \Pi_n$, da kan løsningen på det fysiske problemet skrives ned på formen
+\begin{displaymath}
+\Pi = f(\Pi_1, \ldots,\Pi_n)
+\end{displaymath}
+der $f$ er en funksjon av $n$ (dimensjonsløse) variable.
+\end{ttheorem}
+Teoremet er spesielt nyttig i situasjoner der det bare er mulig å lage \'en dimensjonsløs kombinasjon. Da sier teoremet at løsningen kan skrives på formen
+\begin{displaymath}
+	\Pi = \mathrm{konstant},
+\end{displaymath}
+der $\Pi$ er den unike\footnote{Merk at teoremet krever \emph{uavhengige kombinasjoner}. Det betyr at f.eks. $MLT^{-1}$ , $(MLT^{-1})^2$ og $M/(L^{-1}T)$ skal oppfattes som samme kombinasjon.} dimensjonsløse kombinasjonen.
+
+\begin{texample}
+{\bf Finn perioden til en pendel med lengde $\ell$ og masse $m$.}
+
+Vi begynner med å få oversikt over hvilke størrelser som er involvert i problemet, og hvilken dimensjon de har. Direkte ut fra oppgaveteksten ser vi at vi har pendellengden med dimensjon $L$ og massen med dimensjon $M$, og dessuten størrelsen vi ønsker å finne: perioden ($\tau$) som har dimensjon $T$. I tillegg vet vi at det er tyngdekraften som driver pendelbevegelsen så den må vi få med. Enten vi regner med tyngde\emph{kraften} eller tyngde\emph{akselerasjonen} vil vi komme frem til samme resultat, men sistnevnte er litt enklere så vi velger den. Tyngdeakselerasjonen har enhet $m/s^2$, og har altså dimensjon $LT^{-2}$. Den siste størrelsen som virker naturlig å ta med er amplituden til vinkelen. Den ser vi bort fra i denne omgang, men den må vi diskutere mer senere. Oppsummert har vi altså
+\begin{align*}
+	\ell &\sim L \\
+	m &\sim M \\
+	\tau &\sim T \\
+	g &\sim LT^{-2}
+\end{align*}
+Siden massen er den eneste størrelsen som involverer $M$ kan den ikke gå inn i noen dimensjonsløs kombinasjon, og vi konkluderer med at perioden ikke avhenger av massen. De tre andre størrelsene kan vi kombinere til å bli dimensjonsløst:
+\begin{displaymath}
+	\frac{g\tau^2}{\ell}\sim\frac{LT^{-2}\cdot T^2}{L} = 1
+\end{displaymath}
+som gir oss konklusjonen
+\begin{displaymath}
+	\frac{g\tau^2}{\ell} = \mathrm{konstant}
+\end{displaymath}
+Løst med hensyn på perioden finner vi da
+\begin{displaymath}
+	\tau \propto \sqrt{\frac{\ell}{g}}.
+\end{displaymath}
+En fullstendig beregning av perioden gir (når vi forutsetter at vinkelutslaget er lite):
+\begin{displaymath}
+	\tau = 2\pi\sqrt{\frac{\ell}{g}}
+\end{displaymath}
+som viser at svaret vi kom frem til ved hjelp av dimensjonsanalyse var så riktig vi kunne håpe på, men at det igjen var en numerisk faktor vi ikke fanget opp. 
+
+\end{texample}
