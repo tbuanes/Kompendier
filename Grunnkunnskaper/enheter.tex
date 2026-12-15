@@ -222,5 +222,73 @@ En fullstendig beregning av perioden gir (når vi forutsetter at vinkelutslaget 
 	\tau = 2\pi\sqrt{\frac{\ell}{g}}
 \end{displaymath}
 som viser at svaret vi kom frem til ved hjelp av dimensjonsanalyse var så riktig vi kunne håpe på, men at det igjen var en numerisk faktor vi ikke fanget opp. 
-
 \end{texample}
+
+
+\section{Oppgaver}
+
+\begin{enumerate}
+\item
+Bruk dimensjonsanalyse til å finne ut hvordan farten til en vann bølge avhenger av bølgelengden når vannbølgen beveger seg i vann som er vesentlig dypere enn bølgelengden. \\
+\emph{Hint: vurder størrelsene} bølgelengde, bølgefart, tyngdeakselerasjon \emph{og} vannets massetetthet.
+
+\item
+I 1947 ble det publisert en serie bilder av den første kjernefysiske prøvesprengningen i New Mexico i 1945. Tabellen nedenfor viser sammenheng mellom tid og radius til trykkbølgen som lest ut fra bildeserien. 
+\begin{wrapfigure}{r}{.4\textwidth}
+	\includegraphics{./Trinity_Test_Fireball_16ms}
+	\caption{By Berlyn Brixner / Los Alamos National Laboratory}
+\end{wrapfigure}
+
+Anta at utbredelsen av trykkbølgen ikke er påvirket av bakken (bomben var plassert i et høyt tårn), og at utbredelsen bare er bestemt av energien som ble utløst i eksplosjonen, $E$, og tettheten til luften før den ble påvirket av trykkbølgen, $\rho$. 
+
+\begin{enumerate}[a)]
+\item
+Bruk dimensjonsanalyse til å finne potensen til å finne potensen $p$ slik at forholdet mellom tid og radius kan beskrives som
+\begin{displaymath}
+	R \propto t^p
+\end{displaymath}
+\item
+Proporsjonalitetskonstanten avhenger av $\rho$ og $E$. Anta at ingen ekstra numeriske faktorer ($\pi$, $\frac12$, $\ldots$) er relevant. Skriv da
+\begin{displaymath}
+	R(t) = kt^p, \quad k = f(\rho,E)
+\end{displaymath}
+Tilpass funksjonen $R(t)$ til datasettet med $k$ som eneste frie parameter (bruk verdien for $p$ fra del a). Bruk deretter $k$ til å estimere energien i eksplosjonen. Sammenlign med det offisielle tallet som er 19 kilotonn TNT.
+\end{enumerate}
+
+\end{enumerate}
+
+\begin{footnotesize}
+\begin{tabular}{rr}
+\hline\hline
+$t$ [ms] & $R$ [m] \\
+\hline
+0,10 & 11,1 \\
+0,24 & 19,9 \\
+0,38 & 25,4 \\
+0,52 & 28,8 \\
+0,66 & 31,9 \\
+0,80 & 34,2 \\
+0,94 & 36,3 \\
+1,08 & 38,9 \\
+1,22 & 41,0 \\
+1,36 & 42,8 \\
+1,50 & 44,4 \\
+1,65 & 46,0 \\
+1,79 & 46,9 \\
+1,93 & 48,7 \\
+3,26 & 59,0 \\
+3,53 & 61,1 \\
+3,80 & 62,9 \\
+4,07 & 64,3 \\
+4,34 & 65,6 \\
+4,61 & 67,3 \\
+15,0 & 106,5 \\
+25,0 & 130,0 \\
+34,0 & 145,0 \\
+53,0 & 175,0 \\
+62,0 & 185,0 \\
+\hline
+\end{tabular}
+\end{footnotesize}
+
+
