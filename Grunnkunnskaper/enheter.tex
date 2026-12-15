@@ -236,11 +236,10 @@ Bruk dimensjonsanalyse til å finne ut hvordan farten til en vann bølge avhenge
 % wrapfigure virker ikke inne i enumerate, så tekst og figur settes i to minipager side om side
 \noindent
 \begin{minipage}[t]{.67\linewidth}
-	\vspace{0pt}
 	I 1947 ble det publisert en serie bilder av den første kjernefysiske prøvesprengningen i New Mexico i 1945. Tabellen nedenfor viser sammenheng mellom tid og radius til trykkbølgen som lest ut fra bildeserien. 
 \end{minipage}\hfill
 \begin{minipage}[t]{.3\linewidth}
-	\vspace{0pt}
+	\vspace{0pt}\vspace{-\ht\strutbox}
 	\centering
 	\includegraphics[width=\linewidth]{./Trinity_Test_Fireball_16ms}
 	\captionsetup{font=tiny}
@@ -265,7 +264,7 @@ Tilpass funksjonen $R(t)$ til datasettet med $k$ som eneste frie parameter (bruk
 \end{enumerate}
 
 \begin{footnotesize}
-\begin{tabular}{rr}
+\begin{tabular}[t]{rr}
 \hline\hline
 $t$ [ms] & $R$ [m] \\
 \hline
@@ -282,6 +281,14 @@ $t$ [ms] & $R$ [m] \\
 1,50 & 44,4 \\
 1,65 & 46,0 \\
 1,79 & 46,9 \\
+\hline
+\hline
+\end{tabular}
+\qquad
+\begin{tabular}[t]{rr}
+\hline\hline
+$t$ [ms] & $R$ [m] \\
+\hline
 1,93 & 48,7 \\
 3,26 & 59,0 \\
 3,53 & 61,1 \\
