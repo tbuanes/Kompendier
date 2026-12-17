@@ -1,9 +1,10 @@
-\chapter{Enheter}
+\chapter{Enheter og dimensjoner}
 I fysikk har de fleste størrelsene enheter. Enheten er en essensiell del av størrelsen, så hvis om vi oppgir bare tallverdien er ikke størrelsen tilstrekkelig spesifisert. For eksempel er det ikke tilstrekkelig å si at en stav er 1 lang. Da blir det bare gjetting om det er 1 meter, 1 fot eller noe helt annet.\footnote{Mars-sonden Mars Climate Orbiter kræsjlandet fordi programvaren ga resulter i pundsekunder (lbf s), mens resultatene ble tolket som Newtonsekunder(Ns) som var det kontrakten mellom NASA og Lokheed hadde spesifisert at skulle brukes.} Når vi regner med størrelser som har enheter er enhetene en del av utregningen, og vi tar de med også i alle mellomregninger.
 
 Ved å ta med enheter hele veien gjennom beregningen får vi automatisk en kontroll på om beregningen vi har utført er fornuftig. Hvis vi skal regne ut en energi og ender opp med enhet $\mathrm{m^2/s^2}$ vet vi at det er noe feil i utreningen. Enhetene kan også hjelpe oss å huske hvordan vi formler ser ut. Hvis vi for eksempel husker at vi ut fra en hastighet (m/s) og en tid (s) kan finne avstanden, men ikke hvordan de skal kombineres kan vi straks se dette ut fra enhetene. Den eneste måten å kombinere m/s og s til å gi riktig enhet for lengde (m) er å multiplisere de sammen. Altså må vi ha $x = vt$.
 
-Det finnes mange forskjellige enhets-systemer. Det mest brukte, og det eneste som blir diskutert her, er SI-systemet (Système international d'unités). SI-systemet er bygget opp fra syv grunnenheter {\color{red}[Denne beskrivelsen er i ferd med å bli utdatert]}:
+\section{SI-systemet}
+Det finnes mange forskjellige enhets-systemer. Det mest brukte er SI-systemet (Système international d'unités). Med noen få unntak er det bare SI-systemet som brukes i vitenskaplig sammenheng. SI-systemet er bygget opp fra syv grunnenheter :
 \begin{itemize}
 \item Lengde - meter (m)
 \item Masse - kilogram\footnote{Merk at det er kilogram som er grunnenheten, ikke gram.} (kg)
@@ -16,7 +17,7 @@ Det finnes mange forskjellige enhets-systemer. Det mest brukte, og det eneste so
 Enhetene til alle andre størrelser får man ved å kombinere grunn-enhetene. En del kombinasjoner som ofte opptrer har fått egne navn og symbol. En rekke størrelser og enheter man ofte treffer på i fysikk-oppgaver er listet i tabell \ref{tab:enheter:mekanikk}-\ref{tab:enheter:magnetisme}.
 
 %% Begin tables
-\begin{table}[tbp]
+\begin{table}[p]
 {\small
 \begin{tabular}{|l|l|l|l|}
 \hline
@@ -45,7 +46,7 @@ Impuls, støt & $\vec{J}$ & $\mathrm{1~Ns = 1~kg\,m/s^2}$ & \\
 \label{tab:enheter:mekanikk}
 \end{table}
 
-\begin{table}[tbp]
+\begin{table}[p]
 {\small
 \begin{tabular}{|l|l|l|l|}
 \hline
@@ -79,7 +80,7 @@ Kapasitans & $C$ & 1 F = C/V & Farad \\
 \label{tab:enheter:elektrisk}
 \end{table}
 
-\begin{table}[tbp]
+\begin{table}[p]
 {\small
 \begin{tabular}{|l|l|l|l|}
 \hline
@@ -99,6 +100,73 @@ Gjensidig induktans & $M$ & 1 H & \\
 \label{tab:enheter:magnetisme}
 \end{table}
 %% End tables
+
+\subsection{SI-prefikser}
+For å forenkle notasjonen bruker man prefikser som representerer tierpotenser til å beskrive størrelser som er mye større eller mye mindre enn grunn-enheten. SI-systemet definerer prefikser for hver tredje tierpotens fra $10^{-30}$ til $10^{30}$ (med unntak av $10^0$). I tillegg er det definert noen ekstra prefikser for små tierpotenser. Oversikt over alle SI-prefiksene er gitt i tabell \ref{tab:enheter:prefiks}.
+
+Det skal aldri brukes multiple prefikser, f.eks. er ikke $\mu$mm et akseptabelt alternativ til nm. Denne regelen inkluderer kilo i kg, selv om det er kg og ikke g som er grunnenheten. Man skriver altså f.eks. mg, ikke $\mu$kg.
+
+For multippelenheter (kvadrering etc) omfatter potensen også prefikset, det vil si $1~\mathrm{mm}^2 = (10^{-3}~\mathrm{m})^2 = 10^{-6}~\mathrm{m}^2$. 
+
+\begin{table}[tbp]
+\centering
+\begin{tabular}{|l|l|l|}
+\hline
+\hline
+{\bf Prefiks} & {\bf Symbol} & {\bf Faktor} \\
+\hline
+desi & d & $10^{-1}$ \\
+centi & c & $10^{-2}$ \\
+milli & m & $10^{-3}$ \\
+mikro & $\mu$ &  $10^{-6}$ \\
+nano & n &  $10^{-9}$ \\
+piko & p &  $10^{-12}$ \\
+femto &  f &  $10^{-15}$ \\
+atto &  a & $10^{-18}$ \\
+zepto &  z & $10^{-21}$ \\
+yokto & y &  $10^{-24}$ \\
+ronto & r &  $10^{-27}$ \\
+quecto & q &  $10^{-30}$ \\
+\hline
+\hline
+\end{tabular}
+\hspace{1cm}
+\begin{tabular}{|l|l|l|}
+\hline
+\hline
+{\bf Prefiks} & {\bf Symbol} & {\bf Faktor} \\
+\hline
+deka & da & $10^{1}$ \\
+hekto & h  & $10^{2}$ \\
+kilo & k  & $10^{3}$ \\
+mega & M  & $10^{6}$ \\
+giga &  G & $10^{9}$ \\
+tera & T  & $10^{12}$ \\
+peta & P & $10^{15}$ \\
+exa & E  & $10^{18}$ \\
+zetta & Z  & $10^{21}$ \\
+yotta & Y & $10^{24}$ \\
+ronna & R & $10^{27}$ \\
+quetta & Q & $10^{30}$ \\
+\hline
+\hline
+\end{tabular}
+\caption{SI-prefikser}
+\label{tab:enheter:prefiks}
+\end{table}
+
+
+\subsection{Andre enheter}
+Selv om SI-systemet er fullstendig dekkende i den betydning at det definerer alle enheter vi trenger, er det noen andre enheter som også er i hyppig bruk fordi de er så dypt innarbeidet. Disse enhetene har nå sin definisjon fra enheter for tilsvarende størrelser i SI-systemet. De viktigste slike enheter er:
+\begin{itemize}
+	\item 	{\bf Tid}: minutt (min), time (h)
+	\item {\bf Vinkelmål}: grad($^\circ$), minutt ('), sekund ('')
+	\item {\bf Volum}: liter (l eller L)
+	\item {\bf Temperatur}: grader celsius ($^\circ C$)
+	\item {\bf Masse}: atomær masseenhet (u)
+	\item {\bf Energi}: elektronvolt (eV)
+\end{itemize}
+
 
 \clearpage
 \section{Dimensjonsanalyse}
@@ -224,10 +292,37 @@ En fullstendig beregning av perioden gir (når vi forutsetter at vinkelutslaget 
 som viser at svaret vi kom frem til ved hjelp av dimensjonsanalyse var så riktig vi kunne håpe på, men at det igjen var en numerisk faktor vi ikke fanget opp. 
 \end{texample}
 
+\subsection{Utfordring med vinkelavhengighet}
+Vinkler kommer uten en ``egentlig" enhet. Dette ser vi tydeligst om vi bruker radianer, som er definert som forholdet mellom lengden av sirkelbuen og radius i sirkelen: $\frac{s}{r}$. Siden $s$ og $r$ begge har dimensjon $L$ er vinkelen tydelig dimensjonsløs. Vi bruker likevel enheten rad, men det er egentlig bare en plassholder for å minne oss på at vi jobber med en vinkel, ikke en egentlig enhet.
+
+Det faktum at vinkler er dimensjonsløse størrelser betyr at vi ikke han bruke dimensjonsanalyse til å si noe om vinkelavhengigheten til et fysisk problem. Heller ikke kan vi bruke dimensjonsanalyse til å avgjøre om vinkelen i det hele tatt er av betydning for det fysiske problemet. Dette er altså konklusjoner vi må trekke på andre grunnlag.
+
+Hvis vi vender tilbake til eksempelet med pendelen og ser på en mer fullstendig løsning viser den seg å være,
+\begin{displaymath}
+	T  = 2\pi\sqrt{\frac{\ell}{g}}\left(1 + \frac{1}{16}\theta_0 + \frac{11}{3072}\theta_0^2+\ldots \right)
+\end{displaymath}
+der $\theta_0$ er amplituden til svingningen. I likhet med faktoren $2\pi$ var denne vinkelavhengigheten noe dimensjonsanalysen ikke kunne fange opp.
+
+
+\subsection{Utfordring med flere størrelser med lik enhet}
+En av oppgavene nedenfor handler om å analysere hvordan bølgefarten avhenger av bølgelengden for vannbølger på dypt vann. At oppgaven er formulert nettopp for dypt vann har en god grunn --- så lenge vanndybden er mye større enn bølgelengden kan vi som en god approksimasjon anta at bølgefarten ikke avhenger av dybden. Dersom de to lengdene blir av samme størrelsesorden må vi derimot anta at begge er relevant, og vi har nå to størrelser $\lambda$ og $d$ som begge har dimensjon $L$. Dette gjør at vi ikke lenger har med spesialtilfellet av Buckinghams teorem der det bare finnes \'en uavhengig dimensjonsløs kombinasjon å gjøre. Teoremet er fremdeles gyldig, men langt mindre anvendelige. Vi skal ikke se videre på slike situasjoner her.
 
 \section{Oppgaver}
 
 \begin{enumerate}
+\item
+Skriv tallene ved hjelp av passende SI-prefikser:
+\begin{enumerate}[a)]
+\item $6,371\cdot10^6~\mathrm{m}$
+\item $5,97\cdot10^{24}~\mathrm{kg}$
+\item $1,99\cdot10^{-23}~\mathrm{g}$
+\item $3,85\cdot10^{11}~\mathrm{m^2}$
+\item $10^9~\mathrm{kg/m^3}$
+\item $2\cdot10^{-15}~\mathrm{m^3}
+\item $3,54\cdot10^{22}~\mathrm{N}$
+\item $1,602\cdot10^{-19}~\mathrm{J}$
+\end{enumerate}
+
 \item
 Bruk dimensjonsanalyse til å finne ut hvordan farten til en vann bølge avhenger av bølgelengden når vannbølgen beveger seg i vann som er vesentlig dypere enn bølgelengden. \\
 \emph{Hint: vurder størrelsene} bølgelengde, bølgefart, tyngdeakselerasjon \emph{og} vannets massetetthet.
@@ -246,7 +341,7 @@ Bruk dimensjonsanalyse til å finne ut hvordan farten til en vann bølge avhenge
 	\captionof*{figure}{Berlyn Brixner / Los Alamos National Laboratory}
 \end{minipage}
 
-Anta at utbredelsen av trykkbølgen ikke er påvirket av bakken (bomben var plassert i et høyt tårn), og at utbredelsen bare er bestemt av energien som ble utløst i eksplosjonen, $E$, og tettheten til luften før den ble påvirket av trykkbølgen, $\rho$.
+Anta at utbredelsen av trykkbølgen ikke er påvirket av bakken (bomben var plassert i et høyt tårn), og at utbredelsen bare er bestemt av energien som ble utløst i eksplosjonen, $E$, og tettheten til luften før den ble påvirket av trykkbølgen, $\rho$.\footnote{Datasettet og inspirasjon til oppgaven er hentet fra \emph{Lectures on Phase Transitions and the Renormalization Group}, Nigel Goldenfeld, Perseus Books (1992)}
 \begin{enumerate}[a)]
 \item
 Bruk dimensjonsanalyse til å finne potensen til å finne potensen $p$ slik at forholdet mellom tid og radius kan beskrives som
@@ -258,7 +353,8 @@ Proporsjonalitetskonstanten avhenger av $\rho$ og $E$. Anta at ingen ekstra nume
 \begin{displaymath}
 	R(t) = kt^p, \quad k = f(\rho,E)
 \end{displaymath}
-Tilpass funksjonen $R(t)$ til datasettet med $k$ som eneste frie parameter (bruk verdien for $p$ fra del a). Bruk deretter $k$ til å estimere energien i eksplosjonen. Sammenlign med det offisielle tallet som er 19 kilotonn TNT.
+Tilpass funksjonen $R(t)$ til datasettet med $k$ som eneste frie parameter (bruk verdien for $p$ fra del a). Bruk deretter $k$ til å estimere energien i eksplosjonen. Sammenlign med mer raffinerte estimater som gir verdier\footnote{\emph{A New Yield Assessment for the Trinity Nuclear Test, 75 Years Later}, Selby et al., Nuclear Technology, 207(sup1), 321–325.} mellom $18.6\pm3.7$ og $24.8\pm2$ kilotonn TNT. \\
+\emph{NB! Merk at tidspunktene er oppgitt i} ms.
 \end{enumerate}
 
 \end{enumerate}
