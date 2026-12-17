@@ -4,6 +4,11 @@
 \usepackage{enumitem}
 \usepackage{color}
 \usepackage{amsmath}
+\usepackage{siunitx}
+\sisetup{output-decimal-marker={,}, exponent-product=\times, per-mode=symbol, uncertainty-mode=separate, range-phrase={~til~}}
+\DeclareSIUnit\curie{Ci}
+\DeclareSIUnit\rem{rem}
+\DeclareSIUnit\raddose{rad}
 \usepackage{wrapfig}
 \usepackage{graphicx}
 \usepackage[utf8]{inputenc}
@@ -30,7 +35,7 @@ Elektromagnetisk stråling er energi som overføres i form av elektromagnetiske 
 \end{itemize}
 Bølgelengdene til elektromagnetisk stråling følger en kontinuerlig skala. Dette innebærer at det ikke er skarpt definerte skiller mellom hvilke bølgelengder som faller inn i hvilken av de ulike kategoriene. På grunn av måten gamma-stråling vanligvis dannes tas denne type stråling ofte med under radioaktiv stråling selv om den ikke er vesensforskjellig fra andre typer elektromagnetisk stråling.
 
-Alle typer elektromagnetiske bølger beveger seg alltid med hastighet $c = 3.00\times10^8~\mathrm{m/s}$ når forplantningen skjer i vakuum. Hastigheten $c$ omtales ofte som lyshastigheten (underforstått lyshastigheten i vakuum). Når elektromagnetiske bølger forplanter seg gjennom et medium vil de bevege seg med hastighet mindre enn $c$. Hvor stor hastighetsreduksjonen  er avhengig av hvilket medium de elektromagnetiske bølgene beveger seg i og i en del tilfeller også av bølgelengden.
+Alle typer elektromagnetiske bølger beveger seg alltid med hastighet $c = \qty{3.00e8}{\metre\per\second}$ når forplantningen skjer i vakuum. Hastigheten $c$ omtales ofte som lyshastigheten (underforstått lyshastigheten i vakuum). Når elektromagnetiske bølger forplanter seg gjennom et medium vil de bevege seg med hastighet mindre enn $c$. Hvor stor hastighetsreduksjonen  er avhengig av hvilket medium de elektromagnetiske bølgene beveger seg i og i en del tilfeller også av bølgelengden.
 
 \section{Partikkelstråling}
 Partikkelstråling er atomkjerner eller sub-atomære partikler som beveger seg med stor hastighet. De viktigste naturlige kildene til partikkelstråling er radioaktive prosesser og kosmisk stråling. Kunstig akselererte partikler brukes i forskningsøyemed og til kreftbehandling.

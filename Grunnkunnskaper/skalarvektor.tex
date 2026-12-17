@@ -1,7 +1,7 @@
 \chapter{Skalarer og vektorer}
 En del fysiske størrelser kan spesifiseres fullstendig ved hjelp av et tall + enhet. Dette er en skalar. Merk at den skalare størrelsen kan ha samme verdi på alle punkter i rommet (eksempel: lysets hastighet i vakuum) eller variere fra sted til sted (eksempel: temperatur). Skalare størrelser kan også endre seg med tiden. Når vi regner med skalarer kan vi bruke alle de vanlige regneartene.
 
-Andre fysiske størrelser er ikke fullstendig spesifisert ved hjelp av bare et tall + enhet. For eksempel holder det ikke å si at det blåser $10~\mathrm{m/s}$ -- vi vil som regel vite retningen også. En størrelse som må spesifiseres både ved hjelp av verdi og retning kalles en vektor. 
+Andre fysiske størrelser er ikke fullstendig spesifisert ved hjelp av bare et tall + enhet. For eksempel holder det ikke å si at det blåser $\qty{10}{\metre\per\second}$ -- vi vil som regel vite retningen også. En størrelse som må spesifiseres både ved hjelp av verdi og retning kalles en vektor. 
 
 
 \section{Vektoroperasjoner}
@@ -62,35 +62,35 @@ Hvis enhetsvektorene kommer i annen rekkefølge bruker vi den generelle regelen 
 \subsubsection{Regneeksempel}
 Vi har hastighetsvektoren
 \begin{displaymath}
-	\vec{v} = (1~\mathrm{m/s})\ex - (3~\mathrm{m/s})\ey + (2~\mathrm{m/s})\ez
+	\vec{v} = (\qty{1}{\metre\per\second})\ex - (\qty{3}{\metre\per\second})\ey + (\qty{2}{\metre\per\second})\ez
 \end{displaymath}
 og magnetfeltvektoren 
 \begin{displaymath}
-	\vec{B} = (1.2~\mathrm{T})\ex + (0.5~\mathrm{T})\ey - (0.7~\mathrm{T})\ez.
+	\vec{B} = (\qty{1.2}{\tesla})\ex + (\qty{0.5}{\tesla})\ey - (\qty{0.7}{\tesla})\ez.
 \end{displaymath}
 Vi kan nå bruke relasjonene (\ref{eq:vektor:prikkprodukt}) og (\ref{eq:vektor:kryssprodukt}) til å regne ut prikk- og kryss-produktet av $\vec{v}$ og $\vec{B}$\footnote{$\vec{v}\times\vec{B}$ er et produkt som det ofte er behov for å beregne når man jobber med magnetiske krefter. $\vec{v}\cdot\vec{B}$ er ikke et produkt som vanligvis opptrer i fysiske beregninger, men det er ingenting som hindrer oss i å beregne dette produktet.}. Merk at beregningene her gjøres litt ekstra omstendelig---vanligvis vil man ikke skrive opp de leddene som gir 0 i det hele tatt, men for å vise mest mulig detaljer er alle ledd med her.
 \begin{displaymath}
 \begin{aligned}
-	\vec{v}\cdot\vec{B} &= \left[ (1~\mathrm{m/s})\ex - (3~\mathrm{m/s})\ey + (2~\mathrm{m/s})\ez \right] \cdot
-	\left[(1.2~\mathrm{T})\ex + (0.5~\mathrm{T})\ey - (0.7~\mathrm{T})\ez\right] \\
-	&= (1.2~\mathrm{Tm/s})\ex\cdot\ex + (0.5~\mathrm{Tm/s})\ex\cdot\ey -  (0.7~\mathrm{Tm/s})\ex\cdot\ez \\
-	&\quad- (3.6~\mathrm{Tm/s})\ey\cdot\ex- (1.5~\mathrm{Tm/s})\ey\cdot\ey+ (2.1~\mathrm{Tm/s})\ey\cdot\ez \\
-	&\quad+ (2.4~\mathrm{Tm/s})\ez\cdot\ex+ (1.0~\mathrm{Tm/s})\ez\cdot\ey -  (1.4~\mathrm{Tm/s})\ez\cdot\ez \\
-	&= 1.2~\mathrm{Tm/s} - 1.5~\mathrm{Tm/s} - 1.4~\mathrm{Tm/s} \\
-	&= -1.7~\mathrm{Tm/s}.
+	\vec{v}\cdot\vec{B} &= \left[ (\qty{1}{\metre\per\second})\ex - (\qty{3}{\metre\per\second})\ey + (\qty{2}{\metre\per\second})\ez \right] \cdot
+	\left[(\qty{1.2}{\tesla})\ex + (\qty{0.5}{\tesla})\ey - (\qty{0.7}{\tesla})\ez\right] \\
+	&= (\qty{1.2}{\tesla\metre\per\second})\ex\cdot\ex + (\qty{0.5}{\tesla\metre\per\second})\ex\cdot\ey -  (\qty{0.7}{\tesla\metre\per\second})\ex\cdot\ez \\
+	&\quad- (\qty{3.6}{\tesla\metre\per\second})\ey\cdot\ex- (\qty{1.5}{\tesla\metre\per\second})\ey\cdot\ey+ (\qty{2.1}{\tesla\metre\per\second})\ey\cdot\ez \\
+	&\quad+ (\qty{2.4}{\tesla\metre\per\second})\ez\cdot\ex+ (\qty{1.0}{\tesla\metre\per\second})\ez\cdot\ey -  (\qty{1.4}{\tesla\metre\per\second})\ez\cdot\ez \\
+	&= \qty{1.2}{\tesla\metre\per\second} - \qty{1.5}{\tesla\metre\per\second} - \qty{1.4}{\tesla\metre\per\second} \\
+	&= -\qty{1.7}{\tesla\metre\per\second}.
 \end{aligned}
 \end{displaymath}
 \begin{displaymath}
 \begin{aligned}
-	\vec{v}\times\vec{B} &= \left[ (1~\mathrm{m/s})\ex - (3~\mathrm{m/s})\ey + (2~\mathrm{m/s})\ez \right] \times
-	\left[(1.2~\mathrm{T})\ex + (0.5~\mathrm{T})\ey - (0.7~\mathrm{T})\ez\right] \\
-	&= (1.2~\mathrm{Tm/s})\ex\times\ex + (0.5~\mathrm{Tm/s})\ex\times\ey -  (0.7~\mathrm{Tm/s})\ex\times\ez \\
-	&\quad- (3.6~\mathrm{Tm/s})\ey\times\ex- (1.5~\mathrm{Tm/s})\ey\times\ey+ (2.1~\mathrm{Tm/s})\ey\times\ez \\
-	&\quad+ (2.4~\mathrm{Tm/s})\ez\times\ex+ (1.0~\mathrm{Tm/s})\ez\times\ey -  (1.4~\mathrm{Tm/s})\ez\times\ez \\
-	&=(0.5~\mathrm{Tm/s}+3.6~\mathrm{Tm/s})\ex\times\ey + (-0.7~\mathrm{Tm/s}-2.4~\mathrm{Tm/s})\ex\times\ez \\
-	&\quad+(2.1~\mathrm{Tm/s}-1.0~\mathrm{Tm/s})\ey\times\ez \\
-	&=(4.1~\mathrm{Tm/s})\ez - (3.1~\mathrm{Tm/s})(-\ey) +(1.1~\mathrm{Tm/s})\ex \\
-	&=(1.1~\mathrm{Tm/s})\ex + (3.1~\mathrm{Tm/s})\ey + (4.1~\mathrm{Tm/s})\ez
+	\vec{v}\times\vec{B} &= \left[ (\qty{1}{\metre\per\second})\ex - (\qty{3}{\metre\per\second})\ey + (\qty{2}{\metre\per\second})\ez \right] \times
+	\left[(\qty{1.2}{\tesla})\ex + (\qty{0.5}{\tesla})\ey - (\qty{0.7}{\tesla})\ez\right] \\
+	&= (\qty{1.2}{\tesla\metre\per\second})\ex\times\ex + (\qty{0.5}{\tesla\metre\per\second})\ex\times\ey -  (\qty{0.7}{\tesla\metre\per\second})\ex\times\ez \\
+	&\quad- (\qty{3.6}{\tesla\metre\per\second})\ey\times\ex- (\qty{1.5}{\tesla\metre\per\second})\ey\times\ey+ (\qty{2.1}{\tesla\metre\per\second})\ey\times\ez \\
+	&\quad+ (\qty{2.4}{\tesla\metre\per\second})\ez\times\ex+ (\qty{1.0}{\tesla\metre\per\second})\ez\times\ey -  (\qty{1.4}{\tesla\metre\per\second})\ez\times\ez \\
+	&=(\qty{0.5}{\tesla\metre\per\second}+\qty{3.6}{\tesla\metre\per\second})\ex\times\ey + (-\qty{0.7}{\tesla\metre\per\second}-\qty{2.4}{\tesla\metre\per\second})\ex\times\ez \\
+	&\quad+(\qty{2.1}{\tesla\metre\per\second}-\qty{1.0}{\tesla\metre\per\second})\ey\times\ez \\
+	&=(\qty{4.1}{\tesla\metre\per\second})\ez - (\qty{3.1}{\tesla\metre\per\second})(-\ey) +(\qty{1.1}{\tesla\metre\per\second})\ex \\
+	&=(\qty{1.1}{\tesla\metre\per\second})\ex + (\qty{3.1}{\tesla\metre\per\second})\ey + (\qty{4.1}{\tesla\metre\per\second})\ez
 \end{aligned}
 \end{displaymath}
 
@@ -104,7 +104,7 @@ Enhver bevegelse \emph{kan} beskrives ved hjelp av kartesiske koordinater, men n
 \item
 en koordinat som beskriver høyden over det planet vi tok utgangspunkt i. Denne koordinaten kalles ofte $z$. 
 \end{itemize}
-Vi definerer nå tre enhetsvektorer $\er, \eth$ og $\ez$. Enhetsvektoren $\ez$ er akkurat slik som enhetsvektorene diskutert i forbindelse med de kartesiske koordinatene, men de to andre er litt annerledes: $\er$ og $\eth$ peker nemlig i ulik retning avhengig av hvilket punkt vi ser på. Enhetsvektoren $\er$ peker i samme retning som forbindelseslinjen mellom origo og punktet vi ser på, mens $\eth$ står $90^\circ$ på $\er$ og $\eth$ med retningen bestemt slik at $\er, \eth$ og $\ez$ utgjør et høyrehendt system når de er tatt i den rekkefølgen. Dette betyr at når $z$-aksen peker oppover øker vinkelen \emph{mot} klokken. Vi kan nå uttrykke en vilkårlig vektor ved hjelp av enhetsvektorene vi har definert,
+Vi definerer nå tre enhetsvektorer $\er, \eth$ og $\ez$. Enhetsvektoren $\ez$ er akkurat slik som enhetsvektorene diskutert i forbindelse med de kartesiske koordinatene, men de to andre er litt annerledes: $\er$ og $\eth$ peker nemlig i ulik retning avhengig av hvilket punkt vi ser på. Enhetsvektoren $\er$ peker i samme retning som forbindelseslinjen mellom origo og punktet vi ser på, mens $\eth$ står \ang{90} på $\er$ og $\eth$ med retningen bestemt slik at $\er, \eth$ og $\ez$ utgjør et høyrehendt system når de er tatt i den rekkefølgen. Dette betyr at når $z$-aksen peker oppover øker vinkelen \emph{mot} klokken. Vi kan nå uttrykke en vilkårlig vektor ved hjelp av enhetsvektorene vi har definert,
 \begin{displaymath}
 	\vec{a} = a_r\ex + a_\theta\eth + a_z\ez.
 \end{displaymath}

@@ -54,7 +54,7 @@ For et makroskopisk objekt vil $N$ være av størrelsesorden $10^{23}$, og for t
 
 \section{Entropi}
 \label{sec:t2:entropi}
-Blant annet fordi antall mikrotilstander vokser så raskt med når antall atomer og antall energienheter vokser er det mer hensiktsmessig å regne med $\ln\Omega$ enn $\Omega$ selv. Dette gjør at vi får tall av langt mer håndterbar størrelse, og som vi skal se snart har det også det å regne med logaritmen av antall tilstander en annen svært nyttig egenskap. Av historiske årsaker er det også vanlig å multiplisere $\ln\Omega$ med Boltzmanns konstant\footnote{Ved å ta med denne konstanten blir denne definisjonen av entropi kompatibel med entropi-definisjonen som var i bruk før mikro-fysikken som lå bak var forstått.}, $k=1,38\times10^{-23}~\mathrm{J/K}$. Vi får da størrelsen som har navnet \emph{entropi}:
+Blant annet fordi antall mikrotilstander vokser så raskt med når antall atomer og antall energienheter vokser er det mer hensiktsmessig å regne med $\ln\Omega$ enn $\Omega$ selv. Dette gjør at vi får tall av langt mer håndterbar størrelse, og som vi skal se snart har det også det å regne med logaritmen av antall tilstander en annen svært nyttig egenskap. Av historiske årsaker er det også vanlig å multiplisere $\ln\Omega$ med Boltzmanns konstant\footnote{Ved å ta med denne konstanten blir denne definisjonen av entropi kompatibel med entropi-definisjonen som var i bruk før mikro-fysikken som lå bak var forstått.}, $k=\qty{1,38e-23}{\joule\per\kelvin}$. Vi får da størrelsen som har navnet \emph{entropi}:
 \begin{displaymath}
 	S = k\ln\Omega.
 \end{displaymath}
@@ -124,7 +124,7 @@ eller
 	\frac{\partial S_A}{\partial U_A} = \frac{\partial S_B}{\partial U_B} \quad \text{(ved likevekt)}.
 	\label{eq:t2:likevekt2}
 \end{displaymath}
-Venstresiden av denne ligningen sier noe om bare delsystem A, mens høyre\-siden sier noe om bare delsystem B. Dette tyder på at størrelsen $\partial S/\partial U$ kan brukes til å karakterisere en bestemt del av et system. Videre sier ligning (\ref{eq:t2:likevekt2}) at denne størrelsen er lik i ulike deler av systemet når det har kommet i likevekt. Dette ser lovende ut som et mål på temperatur. Som et neste steg ser vi på enhetene: Entropi har enhet $\mathrm{J/K}$, mens energi har enhet $\mathrm{J}$. Dermed har $\partial S/\partial U$ enhet $\mathrm{K^{-1}}$. Enhetene tyder derfor på at temperatur kan uttrykkes som 
+Venstresiden av denne ligningen sier noe om bare delsystem A, mens høyre\-siden sier noe om bare delsystem B. Dette tyder på at størrelsen $\partial S/\partial U$ kan brukes til å karakterisere en bestemt del av et system. Videre sier ligning (\ref{eq:t2:likevekt2}) at denne størrelsen er lik i ulike deler av systemet når det har kommet i likevekt. Dette ser lovende ut som et mål på temperatur. Som et neste steg ser vi på enhetene: Entropi har enhet \unit{\joule\per\kelvin}, mens energi har enhet \unit{\joule}. Dermed har $\partial S/\partial U$ enhet \unit[per-mode=power]{\kelvin\tothe{-1}}. Enhetene tyder derfor på at temperatur kan uttrykkes som 
 \begin{equation}
 	T = \left(\frac{\partial S}{\partial U}\right)^{-1}.
 	\label{eq:t2:T}

@@ -28,15 +28,15 @@ For at det skal være meningsfullt å snakke om temperatur må systemet være i 
 \label{eq:kinetiskgassteori:fv}	
 	f(v) = 4\pi\left( \frac{m}{2\pi kT} \right)^{3/2} v^2e^{-mv^2/2kT},
 \end{equation}
-der $m$ er massen hvert atom, $T$ er temperaturen til gassen og $k = 1.38\times10^{-23}~\mathrm{J/K}$ er boltzmann-konstanten. $f(v)$ er sannsynlighetstettheten for farten $v$, det vil si at sannsynligheten for å finne et atom med fart i intervallet $v_1<v<v_2$ er
+der $m$ er massen hvert atom, $T$ er temperaturen til gassen og $k = \qty{1.38e-23}{\joule\per\kelvin}$ er boltzmann-konstanten. $f(v)$ er sannsynlighetstettheten for farten $v$, det vil si at sannsynligheten for å finne et atom med fart i intervallet $v_1<v<v_2$ er
 \begin{displaymath}
 	P(v_1 < v < v_2) = \int_{v_1}^{v_2} f(v) \d v.
 \end{displaymath}
-Figur (\ref{fig:kinetiskgassteori:Maxwelldist}) viser $f(v)$ for heliumgass ved $T=20^\circ\mathrm{C} = 293~\mathrm{K}$ og $T = 1000~\mathrm{K}$. Ved $293~\mathrm{K}$ ser vi at det store flertallet av atomer har en fart omkring $1000~\mathrm{m/s}$, mens en del atomer har vesentlig større fart. Når temperaturen øker til $1000~\mathrm{K}$ ser vi to endringer. For det første ser vi at temperaturen flest atomer har nå har økt til omkring $2000~\mathrm{m/s}$. For det andre ser vi at spredingen i farten til atomene er større, slik at en mindre andel av atomene har den hyppigst forekommende farten.
+Figur (\ref{fig:kinetiskgassteori:Maxwelldist}) viser $f(v)$ for heliumgass ved $T=\qty{20}{\degreeCelsius} = \qty{293}{\kelvin}$ og $T = \qty{1000}{\kelvin}$. Ved $\qty{293}{\kelvin}$ ser vi at det store flertallet av atomer har en fart omkring $\qty{1000}{\metre\per\second}$, mens en del atomer har vesentlig større fart. Når temperaturen øker til $\qty{1000}{\kelvin}$ ser vi to endringer. For det første ser vi at temperaturen flest atomer har nå har økt til omkring $\qty{2000}{\metre\per\second}$. For det andre ser vi at spredingen i farten til atomene er større, slik at en mindre andel av atomene har den hyppigst forekommende farten.
 
 \begin{figure}[htp]
 	\includegraphics{./MaxwellDistributionHelium}
-	\caption{Sannsynlighetsfordeling for farten til atomene i heliumgass ved temperatur 293 K (blå) og 1000 K (rød).}
+	\caption{Sannsynlighetsfordeling for farten til atomene i heliumgass ved temperatur \qty{293}{\kelvin} (blå) og \qty{1000}{\kelvin} (rød).}
 	\label{fig:kinetiskgassteori:Maxwelldist}
 \end{figure}
 
@@ -68,7 +68,7 @@ Ofte måles stoffmengden i mol i stedet for i antall atomer. Et mol er $6.022~\t
 \label{eq:kinetiskgassteori:EideellgassMol}
 	U = \frac{3}{2}nRT
 \end{equation}
-der $n$ er antall mol i gassen og $R = 8.31~\mathrm{J/(mol\cdot K)}$ er en konstant som er relatert til boltzmann-konstanten $k$, og kalles den universelle gasskonstanten.	
+der $n$ er antall mol i gassen og $R = \qty{8.31}{\joule\per\mole\per\kelvin}$ er en konstant som er relatert til boltzmann-konstanten $k$, og kalles den universelle gasskonstanten.	
 
 Fra det vi har utledet nå ser vi altså at temperaturen til en mono-atomisk gass er direkte proposjonal til summen av kinetisk energi som alle atomene i gassen har. Vi skal ikke se i detalj på gasser med molekyler som består av flere atomer her, men bare konstantere at den samme relasjonen gjelder der også, altså
 \begin{displaymath}
@@ -180,14 +180,14 @@ som viser at trykket i en ideell gass er direkte proposjonalt med temperaturen.
 
 
 \section{Varmekapasitet}
-Ikke alle materialer føles like varme selv om de har samme temperatur. For eksempel vil en metallstang ved $10^\circ\mathrm{C}$ føles kald, mens isopor ved samme temperatur føles varm. Tørr luft ved $100^\circ\mathrm{C}$ føles varm, men vi kan fint oppholde oss i den en liten stund. Vanndamp ved samme temperatur forårsaker straks brannskader. Det er to viktige fysiske størrelser som skaper denne forskjellen: varmekapasitet og varmeledningsevne. Her skal vi se på varmekapasiteten til gasser. Varmekapasiteten til faste stoffer ser vi på i avsnitt \ref{sec:fastestoffer:varmekapasitet}, mens varmeledningsevnen til faste stoffer ser vi på i avsnitt \ref{sec:fastestoffer:varmeledningsevne}. Varmeledningsevnen til gasser ser vi ikke på her da den sjelden er av stor interesse siden konveksjon er mye viktigere i det tilfellet, og det er et tema som krever en del fluidmekanikk for å beskrive skikkelig.
+Ikke alle materialer føles like varme selv om de har samme temperatur. For eksempel vil en metallstang ved \qty{10}{\degreeCelsius} føles kald, mens isopor ved samme temperatur føles varm. Tørr luft ved \qty{100}{\degreeCelsius} føles varm, men vi kan fint oppholde oss i den en liten stund. Vanndamp ved samme temperatur forårsaker straks brannskader. Det er to viktige fysiske størrelser som skaper denne forskjellen: varmekapasitet og varmeledningsevne. Her skal vi se på varmekapasiteten til gasser. Varmekapasiteten til faste stoffer ser vi på i avsnitt \ref{sec:fastestoffer:varmekapasitet}, mens varmeledningsevnen til faste stoffer ser vi på i avsnitt \ref{sec:fastestoffer:varmeledningsevne}. Varmeledningsevnen til gasser ser vi ikke på her da den sjelden er av stor interesse siden konveksjon er mye viktigere i det tilfellet, og det er et tema som krever en del fluidmekanikk for å beskrive skikkelig.
 
 Varmekapasiteten er et mål på hvor mye energi som skal til for å øke temperaturen til et stoff; jo større varmekapasiteten er, jo mer energi skal til for å øke temperaturen et gitt antall grader. Det er vanlig å oppgi varmekapasitet enten som energi per kg og grader celsius eller kelvin\footnote{Siden vi kun er interessert i temperaturforskjeller, og siden celsius- og kelvin-skalaene har like stor avstand mellom gradene er det vilkårlig hvilken vi bruker.}, eller som energi per mol og grader celsius eller kelvin. Varmekapasiteten kan dermed defineres som 
 \begin{displaymath}
 	C = \frac{1}{m}\frac{\d Q}{\d T}\quad\text{eller}\quad
 	C = \frac{1}{n}\frac{\d Q}{\d T}.
 \end{displaymath}
-Her er $Q$ den energien som tilføres som varme til gassen og $T$ temperturen, slik at $\d Q/\d T$ altså er varme per temperatureendring. $m$ er massen til gassen vi ser på og $n$ er stoffmengden, slik at den første versjonen altså har enhet J/(kg$\cdot$K) og den andre J/(mol$\cdot$K).
+Her er $Q$ den energien som tilføres som varme til gassen og $T$ temperturen, slik at $\d Q/\d T$ altså er varme per temperatureendring. $m$ er massen til gassen vi ser på og $n$ er stoffmengden, slik at den første versjonen altså har enhet \unit{\joule\per\kilogram\per\kelvin} og den andre \unit{\joule\per\mole\per\kelvin}.
 
 Før vi sier oss helt fornøyd med definisjonen av varmekapasitet er det imidlertid en detalj til vi må få med oss. Når vi øker temperaturen til en gass øker trykket. Hvis gassen er i en beholder som tillater den å utvide volumet sitt, for eksempel en ballong eller i en sylinder med et bevegelig stempel, vil gassen dermed utvide seg når den varmes opp. Men denne utvidelsen innebærer at gassen gjør et arbeid på omgivelsene sine (f.eks. gummien i ballongen eller stempelet i sylinderen), og dermed brukes en del av energien som ble overført til gassen til å gjøre dette arbeidet. Hvis gassen er i en helt stiv beholder slik at volumet holdes konstant vil gassen ikke gjøre noe arbeid og all den tilførte energien går til å øke temperaturen i gassen. Vi forstår dermed at vi må tilføre mer energi til gassen som får lov til å ekspandere enn til den som holdes ved konstant volum for å få få den samme temperaturendringen. Derfor må vi definere to ulike varmekapasiteter - en for konstant trykk (gassen får utvide seg) og en for kontant volum (gassen får ikke utvide seg):
 \begin{displaymath}
@@ -196,7 +196,7 @@ Før vi sier oss helt fornøyd med definisjonen av varmekapasitet er det imidler
 	C_V &= \frac{1}{n}\left.\frac{\d Q}{\d T}\right|_V,
 	\end{aligned}
 \end{displaymath}
-og tilsvarende for varmekapasitet med enhet J/(kg$\cdot$K). Fra diskusjonen ovenfor ser vi at vi alltid har
+og tilsvarende for varmekapasitet med enhet \unit{\joule\per\kilogram\per\kelvin}. Fra diskusjonen ovenfor ser vi at vi alltid har
 \begin{displaymath}
 	C_p > C_V
 \end{displaymath}
@@ -261,9 +261,9 @@ Merk at for fleratomige gasser er $\gamma$ temperaturavhengig, slik at for flera
 
 \section{Reelle gasser}
 \label{sec:kinetiskgassteori:reellgass}
-Hvis vi ser tilbake på antakelsene vi gjorde da vi definerte den ideelle gassen ser vi at ingen reelle gasser oppfyller alle vilkårene, og de fleste gasser bryter med flere av vilkårene. For det første antok vi at gassmolekylene ikke tar opp noe volum. Dette er selvfølgelig ikke riktig for noen gasser siden atomer har en fysisk utstrekning. Siden atomer er kvantemekaniske objekter er det riktignok ikke mulig å definere størrelsen helt presist, men typisk størrelse for enkeltatomer er omkring $10^{-10}~\mathrm{m}$. Gasser som består av molekyler med mange atomer er kanskje en faktor 10 større. For å sette denne størrelsen i perspektiv kan det være nyttig å regne ut hvor stor andel av volumet som opptas av gassmolekylene. Ved standard trykk og temperatur ($p=10^5\mathrm{Pa}$, $T=0^\circ\mathrm{C}$) opptar ett mol av en ideell gass $V = 22,4~\mathrm{L} = 2,24\times10^{-2}~\mathrm{m^3}$. Andelen av volumet som opptas av gassmolekylene blir da omtrent
+Hvis vi ser tilbake på antakelsene vi gjorde da vi definerte den ideelle gassen ser vi at ingen reelle gasser oppfyller alle vilkårene, og de fleste gasser bryter med flere av vilkårene. For det første antok vi at gassmolekylene ikke tar opp noe volum. Dette er selvfølgelig ikke riktig for noen gasser siden atomer har en fysisk utstrekning. Siden atomer er kvantemekaniske objekter er det riktignok ikke mulig å definere størrelsen helt presist, men typisk størrelse for enkeltatomer er omkring $\qty{e-10}{\metre}$. Gasser som består av molekyler med mange atomer er kanskje en faktor 10 større. For å sette denne størrelsen i perspektiv kan det være nyttig å regne ut hvor stor andel av volumet som opptas av gassmolekylene. Ved standard trykk og temperatur ($p=\qty{e5}{\pascal}$, $T=\qty{0}{\degreeCelsius}$) opptar ett mol av en ideell gass $V = \qty{22,4}{\litre} = \qty{2,24e-2}{\metre\cubed}$. Andelen av volumet som opptas av gassmolekylene blir da omtrent
 \begin{displaymath}
-	\frac{V_\text{molekyler}}{V} \simeq \frac{6\times10^{23}\cdot(10^{-10}~\mathrm{m})^3}{2,24\times10^{-2}~\mathrm{m^3}} = 2,7\times10^{-51}.
+	\frac{V_\text{molekyler}}{V} \simeq \frac{6\times10^{23}\cdot(\qty{e-10}{\metre})^3}{\qty{2,24e-2}{\metre\cubed}} = 2,7\times10^{-51}.
 \end{displaymath}
 Dette er en svært liten andel av arealet og det er med å forklare hvorfor tilnærmingen med ideell gass ofte fungerer bra. Det er likevel ikke alltid vi kan tillate oss å gjøre den tilnærmingen at plassen molekylene opptar er lik 0. Dette gjelder spesielt dersom trykket er høyt eller dersom temperaturen er slik at gassen er nær kokepunktet sitt. Et endelig volum av gassmolekylene innebærer at vi må endre tilstandsligningen for gassen til
 \begin{displaymath}

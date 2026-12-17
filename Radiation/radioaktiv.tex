@@ -49,7 +49,7 @@ Nøytron-stråling regnes vanligvis ikke med blant når man diskuterer radioakti
 Alle typer radioaktiv stråling er i stand til å ionisere atomer og kan derfor skade biologisk vev. Hvor stor skadevirkningen er avhenger både av hvilken type stråling det er, energien til hver enkelt partikkel, og selvfølgelig intensiteten---altså hvor mange partikler man blir truffet av. Når man diskuterer eksponering for radioaktiv stråling er det en rekke ulike fysiske størrelser som er i bruk. En del av de viktigste er oppsummert her \cite{Agashe:2014kda}.
 
 \subsection{Aktivitet}
-Aktiviteten måler hvor ofte et radioaktivt henfall skjer, og gir derfor et mål på intensiteten av den radioaktive strålingen. Aktivitet tar ikke hensyn til hva slags type radioaktiv stråling vi har, bare hvor ofte det skjer radioaktive henfall . Måleenheten for aktivitet er bequerel ($1~\mathrm{Bq} = 1~\mathrm{s^{-1}}$). En eldre måleenhet man noen ganger treffer på er Curie ($1~\mathrm{Ci} = 3.7\times10^{10}~\mathrm{Bq}$). Siden aktiviteten måler hvor ofte et radioaktivt henfall skjer avhenger den både av hvilken radioaktiv isotop vi har med å gjøre på grunn av halvveringstiden, og hvor mye vi har av den aktuelle isotopen. 
+Aktiviteten måler hvor ofte et radioaktivt henfall skjer, og gir derfor et mål på intensiteten av den radioaktive strålingen. Aktivitet tar ikke hensyn til hva slags type radioaktiv stråling vi har, bare hvor ofte det skjer radioaktive henfall . Måleenheten for aktivitet er bequerel ($\qty{1}{\becquerel} = \qty[per-mode=power]{1}{\second\tothe{-1}}$). En eldre måleenhet man noen ganger treffer på er Curie ($\qty{1}{\curie} = \qty{3.7e10}{\becquerel}$). Siden aktiviteten måler hvor ofte et radioaktivt henfall skjer avhenger den både av hvilken radioaktiv isotop vi har med å gjøre på grunn av halvveringstiden, og hvor mye vi har av den aktuelle isotopen. 
 
 Vi kan finne et uttrykk for aktiviteten fra ligning (\ref{eq:radioaktiv:henfall}). Denne ligningen forteller oss hvor mange atomer det er på et gitt tidspunkt. Aktiviteten uttrykker endringsraten, og beskrives altså av den deriverte. Siden antallet atomer avtar, og vi ønsker å uttrykke aktiviteten med et positivt tall må vi definere aktiviteten lik minus den deriverte:
 \begin{displaymath}
@@ -62,10 +62,10 @@ Vi ser at aktiviteten avtar over tid, slik det må være siden radioaktive henfa
 der først $^{206}\mathrm{Pb}$ er en stabil kjerne. Hvis vi skal regne ut aktiviteten til et materiale som funksjon av tid må vi altså ikke bare ta hensyn til det første steget i henfalls-kjeden men også hva vi etter hvert har av de andre stoffene.
 
 \subsection{Absorbert dose}
-Absorbert dose måler hvor mye energi ioniserende stråling avgir i et volum, normalisert med hvor mye masse som er i dette volumet. Måleenheten for absorbert dose er gray ($1~\mathrm{Gy}= 1~\mathrm{J/kg}$). En eldre enhet man kan treffe på er rad ($1~\mathrm{rad} = 10^{-2}~\mathrm{Gy}$). Siden absorbert dose forteller om størrelsen på energiavsetningen er den nyttig for å beskrive skadepotensialet til den radioaktive strålingen, men den tar ikke hensyn til at ulike typer radioaktiv stråling har ulik biologisk virkning.
+Absorbert dose måler hvor mye energi ioniserende stråling avgir i et volum, normalisert med hvor mye masse som er i dette volumet. Måleenheten for absorbert dose er gray ($\qty{1}{\gray}= \qty{1}{\joule\per\kilogram}$). En eldre enhet man kan treffe på er rad ($\qty{1}{\raddose} = \qty{e-2}{\gray}$). Siden absorbert dose forteller om størrelsen på energiavsetningen er den nyttig for å beskrive skadepotensialet til den radioaktive strålingen, men den tar ikke hensyn til at ulike typer radioaktiv stråling har ulik biologisk virkning.
 
 \subsection{Ekvivalent dose}
-Ekvivalent dose ligner på absorbert dose, men tar også med en vektfaktor som tar hensyn til ulik biologisk virkning av ulik stråling. Enheten for ekvivalen dose er sievert (Sv). Man kan også treffe på enheten rem ($1~\mathrm{rem} = 10^{-2}~\mathrm{Sv}$). Om man eksponeres for en eller flere typer radioaktiv stråling med absorbert dose $D_{T,R}$ av type $R$ i organ $T$ beregnes den ekvivalente dosen som
+Ekvivalent dose ligner på absorbert dose, men tar også med en vektfaktor som tar hensyn til ulik biologisk virkning av ulik stråling. Enheten for ekvivalen dose er sievert (\unit{\sievert}). Man kan også treffe på enheten rem ($\qty{1}{\rem} = \qty{e-2}{\sievert}$). Om man eksponeres for en eller flere typer radioaktiv stråling med absorbert dose $D_{T,R}$ av type $R$ i organ $T$ beregnes den ekvivalente dosen som
 \begin{equation}
 	H_T = \sum_R w_R\times D_{T,R},
 \end{equation}
@@ -80,9 +80,9 @@ der $w_R$ er en vektfaktoren som tar hensyn til ulik virkning av ulike typer str
 	\hline
 	Fotoner, elektroner, myoner & 1 \\
 	$\begin{aligned}
-		\text{Nøytroner, } &E_n < 1~\mathrm{MeV} \\
-		&1~\mathrm{MeV}\leq E_n \leq 50~\mathrm{MeV} \\
-		&E_n > 50~\mathrm{MeV}
+		\text{Nøytroner, } &E_n < \qty{1}{\mega\electronvolt} \\
+		&\qty{1}{\mega\electronvolt}\leq E_n \leq \qty{50}{\mega\electronvolt} \\
+		&E_n > \qty{50}{\mega\electronvolt}
 	\end{aligned}$& 
 	$\begin{aligned}
 		&2.5 + 18.2e^{-(\ln E_n)^2/6} \\
