@@ -3,6 +3,10 @@
 \usepackage[utf8]{inputenc}
 \usepackage{enumerate}
 \usepackage{amsmath}
+\usepackage{siunitx}
+\sisetup{output-decimal-marker={,}, exponent-product=\cdot, per-mode=symbol, uncertainty-mode=separate, range-phrase={~til~}}
+\DeclareSIUnit\poundforce{lbf}
+\DeclareSIUnit\atomicmassunit{u}
 \usepackage{color}
 \usepackage{icomma}
 \usepackage{wrapfig}
@@ -16,7 +20,6 @@
 \def\er{\ensuremath{\hat{e}_r}}
 \def\eth{\ensuremath{\hat{e}_\theta}}
 
-\newcommand{\unit}[1]{~\mathrm{#1}}
 \newcommand{\ans}[1]{\underline{\underline{#1}}}
 
 \usepackage[svgnames]{xcolor}

@@ -4,6 +4,8 @@
 \usepackage{enumitem}
 \usepackage{color}
 \usepackage{amsmath}
+\usepackage{siunitx}
+\sisetup{output-decimal-marker={,}, exponent-product=\times, per-mode=symbol, uncertainty-mode=separate, range-phrase={~til~}}
 \usepackage{wrapfig}
 \usepackage{graphicx}
 \usepackage[utf8]{inputenc}
@@ -64,7 +66,7 @@ For å komme videre herfra setter vi inn ligning (\ref{eq:curlB}):
 \end{displaymath}
 som er en bølgeligning for vektorfeltet $\vec{E}$. Siden faktoren foran den andrederiverte med hensyn på tiden i bølgeligningen er $\frac{1}{v^2}$ må farten til denne bølgen være
 \begin{displaymath}
-	v = \frac{1}{\sqrt{\varepsilon_0\mu_0}} = \frac{1}{\sqrt{8,85\cdot10^{-12}~\mathrm{F/m}\cdot 4\pi\times10^{-7}~\mathrm{H/m}}} = 3,00\times10^8~\mathrm{m/s}
+	v = \frac{1}{\sqrt{\varepsilon_0\mu_0}} = \frac{1}{\sqrt{\qty{8,85e-12}{\farad\per\metre}\cdot 4\pi\times\qty{e-7}{\henry\per\metre}}} = \qty{3,00e8}{\metre\per\second}
 \end{displaymath}
 som er identisk med den målte lyshastigheten i vakuum.
 

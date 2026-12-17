@@ -4,6 +4,8 @@
 \usepackage{enumitem}
 \usepackage{color}
 \usepackage{amsmath}
+\usepackage{siunitx}
+\sisetup{output-decimal-marker={,}, exponent-product=\cdot, per-mode=symbol, uncertainty-mode=separate, range-phrase={~til~}}
 \usepackage{wrapfig}
 \usepackage{graphicx}
 \usepackage[utf8]{inputenc}
@@ -70,7 +72,7 @@ her er $r$ avstanden fra sentrum av kulen til målepunktet, og $R$ er kulen sin 
 NB! Denne kulen må være laget av et isolerende materiale for å kunne ha en slik jevn ladningsfordeling. I en kule laget av et ledende materiale vil all ladningen samle seg på overflaten.
 
 \subsubsection*{Felt fra uendelig lang, uendlig tynn stav}
-Dette er en idealisering, men den viser seg å være nyttig. Hvis vi har en uendelig lang, uendelig tynn stav med ladning per lengde $\lambda$ (f.eks. $1~\mathrm{\mu C}$ per meter stav) er det elektriske feltet i avstand $r$ fra staven
+Dette er en idealisering, men den viser seg å være nyttig. Hvis vi har en uendelig lang, uendelig tynn stav med ladning per lengde $\lambda$ (f.eks. $\qty{1}{\micro\coulomb}$ per meter stav) er det elektriske feltet i avstand $r$ fra staven
 \begin{displaymath}
 	\vec{E}_\text{stav} = \frac{\lambda}{2\pi\epsilon_0r}\vec{e}_r
 \end{displaymath}
@@ -79,7 +81,7 @@ der enhetsvektoren $\vec{e}_r$ peker normalt utover fra staven. Merk at $\lambda
 Grunnen til at dette resultet er nyttig selv om vi aldri kan ha en uendlig lang stav er at feltet er praktisk talt det samme for en endelig lang stav så lenge avstanden fra staven til målepunktet ($r$) er mye mindre enn avstanden fra målepunktet til enden av staven. Dette resultatet blir viktig for oss når vi skal studere kapasitansen til koaksialledninger.
 
 \subsubsection*{Felt fra et uendelig stort, uendelig tynt plan}
-Akkurat som staven er dette en idealisering som likevel er nyttig for oss. Vi lar planet ha ladning per areal $\sigma$ (f.eks. $1~\mathrm{mC}$ per kvadratmeter). Feltet som planet lager er da
+Akkurat som staven er dette en idealisering som likevel er nyttig for oss. Vi lar planet ha ladning per areal $\sigma$ (f.eks. $\qty{1}{\milli\coulomb}$ per kvadratmeter). Feltet som planet lager er da
 \begin{displaymath}
 	\vec{E}_\text{plan} = \frac{\sigma}{2\epsilon_0}\vec{e}_r
 \end{displaymath}

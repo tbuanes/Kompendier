@@ -4,6 +4,8 @@
 \usepackage{enumitem}
 \usepackage{color}
 \usepackage{amsmath}
+\usepackage{siunitx}
+\sisetup{output-decimal-marker={,}, exponent-product=\cdot, per-mode=symbol, uncertainty-mode=separate, range-phrase={~til~}}
 \usepackage{wrapfig}
 \usepackage{graphicx}
 \usepackage[utf8]{inputenc}
@@ -29,31 +31,31 @@
 Norsk navn & Engelsk navn & \parbox{1.5 cm}{Vanlig(e) symbol} & Enhet & Kommentar \\
 \hline
 \hline
-Hastighet & Velocity & $\vec{v}$ & $\mathrm{m/s}$ & \\
-Fart & Speed & $v$  & $\mathrm{m/s}$ & Størrelsen av $\vec{v}$ \\
-Akselerasjon & Acceleration & $\vec{a}$ & $\mathrm{m/s^2}$ &\\
-Sentripetalakselerasjon & Centripetal acceleration & $a_r$ & $\mathrm{m/s^2}$ & $a_r = \frac{v^2}{r}$ \\
-Vinkelhastighet & Angular velocity & $\vec{\omega}$ & $\mathrm{rad/s}$ & \\
-Vinkelfart & Angular speed & $\omega$ & $\mathrm{rad/s}$ & Størrelsen av $\vec{\omega}$ \\
-Vinkelakselerasjon & Angular acceleration & $\vec{\alpha}$ & $\mathrm{rad/s^2}$ & \\
+Hastighet & Velocity & $\vec{v}$ & \unit{\metre\per\second} & \\
+Fart & Speed & $v$  & \unit{\metre\per\second} & Størrelsen av $\vec{v}$ \\
+Akselerasjon & Acceleration & $\vec{a}$ & \unit{\metre\per\second\squared} &\\
+Sentripetalakselerasjon & Centripetal acceleration & $a_r$ & \unit{\metre\per\second\squared} & $a_r = \frac{v^2}{r}$ \\
+Vinkelhastighet & Angular velocity & $\vec{\omega}$ & \unit{\radian\per\second} & \\
+Vinkelfart & Angular speed & $\omega$ & \unit{\radian\per\second} & Størrelsen av $\vec{\omega}$ \\
+Vinkelakselerasjon & Angular acceleration & $\vec{\alpha}$ & \unit{\radian\per\second\squared} & \\
 \hline
-Masse & Mass & $\mathrm{m, M}$ & $\mathrm{kg}$ & \\
-Massetetthet & (Mass) density & $\rho$ & $\mathrm{kg/m^3}$ & \\
-Treghetsmoment & Moment of inertia & $I$ & $\mathrm{kg\cdot m^2}$ & \\
+Masse & Mass & $\mathrm{m, M}$ & \unit{\kilogram} & \\
+Massetetthet & (Mass) density & $\rho$ & \unit{\kilogram\per\metre\cubed} & \\
+Treghetsmoment & Moment of inertia & $I$ & \unit{\kilogram\metre\squared} & \\
 \hline
-Kraft & Force & $\vec{F}$ & $\mathrm{N = kg\cdot m/s^2}$ & \\
-Snordrag & Tension & $\vec{F}_S, \vec{S}, \vec{T}$ & $\mathrm{N = kg\cdot m/s^2}$ &\parbox{6 cm}{Ordet \emph{tension} betyr egentlig spenning og brukes også i en del andre sammenhenger.} \\
-Gravitasjon, tyngdekraft & Gravity, gravitational force & $\vec{w}, m\vec{g}$ & $\mathrm{N}$ & \\
-Kraftmoment & Torque & $\vec{\tau}$ & $\mathrm{N\cdot m}$ & \parbox{6 cm}{Selv om $\mathrm{N\cdot m=J}$ bruker vi aldri enheten $\mathrm{J}$ på kraftmoment.}  \\
+Kraft & Force & $\vec{F}$ & $\unit{\newton} = \unit{\kilogram\metre\per\second\squared}$ & \\
+Snordrag & Tension & $\vec{F}_S, \vec{S}, \vec{T}$ & $\unit{\newton} = \unit{\kilogram\metre\per\second\squared}$ &\parbox{6 cm}{Ordet \emph{tension} betyr egentlig spenning og brukes også i en del andre sammenhenger.} \\
+Gravitasjon, tyngdekraft & Gravity, gravitational force & $\vec{w}, m\vec{g}$ & \unit{\newton} & \\
+Kraftmoment & Torque & $\vec{\tau}$ & \unit{\newton\metre} & \parbox{6 cm}{Selv om $\unit{\newton\metre} = \unit{\joule}$ bruker vi aldri enheten \unit{\joule} på kraftmoment.}  \\
 \hline
-Kinetisk energi & Kinetic energy & $E_k, K$ & $\mathrm{J = N\cdot m = kg\cdot m^2/s^2}$ & \\
-Potensiell energi & Potential energy & $E_p, U$ & $\mathrm{J = N\cdot m = kg\cdot m^2/s^2}$ & \\
-Arbeid & Work & $W$ & $\mathrm{J = N\cdot m = kg\cdot m^2/s^2}$ & Arbeid er energi som krefter overfører. \\
-Effekt & Power & $P$ & $\mathrm{W = J/s}$ & Arbeid per tid, $P = \frac{\d W}{d t}$\\
-Bevegelsesmengde & Momentum & $\vec{p}$ & $\mathrm{kg\cdot m/s = N\cdot s}$ &  $\vec{p} = m\vec{v}$ \\
-Spinn, drivmoment & Angular momentum & $\vec{L}$ & $\mathrm{kg\cdot m^2/s}$ & \\
+Kinetisk energi & Kinetic energy & $E_k, K$ & $\unit{\joule} = \unit{\newton\metre} = \unit{\kilogram\metre\squared\per\second\squared}$ & \\
+Potensiell energi & Potential energy & $E_p, U$ & $\unit{\joule} = \unit{\newton\metre} = \unit{\kilogram\metre\squared\per\second\squared}$ & \\
+Arbeid & Work & $W$ & $\unit{\joule} = \unit{\newton\metre} = \unit{\kilogram\metre\squared\per\second\squared}$ & Arbeid er energi som krefter overfører. \\
+Effekt & Power & $P$ & $\unit{\watt} = \unit{\joule\per\second}$ & Arbeid per tid, $P = \frac{\d W}{d t}$\\
+Bevegelsesmengde & Momentum & $\vec{p}$ & $\unit{\kilogram\metre\per\second} = \unit{\newton\second}$ &  $\vec{p} = m\vec{v}$ \\
+Spinn, drivmoment & Angular momentum & $\vec{L}$ & \unit{\kilogram\metre\squared\per\second} & \\
 \hline
-Trykk & Pressure & p & $\mathrm{Pa = N/m^2}$ & \\
+Trykk & Pressure & p & $\unit{\pascal} = \unit{\newton\per\metre\squared}$ & \\
 Oppdrift & Buoyancy & & & \\
 Oppdriftskraft & Buoyant force & & N & \\
 \hline
@@ -66,11 +68,11 @@ Oppdriftskraft & Buoyant force & & N & \\
 Norsk navn & Engelsk navn & \parbox{1.5 cm}{Vanlig(e) symbol} & Enhet & Kommentar \\
 \hline
 \hline
-Varme & Heat & $Q$ & $\mathrm{J}$ & \parbox{6cm}{Varme er termisk energi som overføres mellom to objekter.}\\
-Varmekapasitet & Heat capacity & C & $\mathrm{J/(kg\cdot K), J/(mol\cdot K)}$ & \\
-Smeltevarme & Heat of fusion, enthalpy & $L_f$ & $\mathrm{J/Kg}$ & \\
-Fordampingsvarme & Heat of vaporization, enthalpy & $L_v$ & $\mathrm{J/Kg}$ & \\
-Varmeledning & Conduction & H & $\mathrm{J/s}$ & \\
+Varme & Heat & $Q$ & \unit{\joule} & \parbox{6cm}{Varme er termisk energi som overføres mellom to objekter.}\\
+Varmekapasitet & Heat capacity & C & $\unit{\joule\per\kilogram\per\kelvin}, \unit{\joule\per\mole\per\kelvin}$ & \\
+Smeltevarme & Heat of fusion, enthalpy & $L_f$ & \unit{\joule\per\kilogram} & \\
+Fordampingsvarme & Heat of vaporization, enthalpy & $L_v$ & \unit{\joule\per\kilogram} & \\
+Varmeledning & Conduction & H & \unit{\joule\per\second} & \\
 Tilstandsligning & Equation of state & & & \\
 
 \hline

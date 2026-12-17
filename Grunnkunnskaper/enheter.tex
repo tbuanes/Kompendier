@@ -1,18 +1,18 @@
 \chapter{Enheter og dimensjoner}
-I fysikk har de fleste størrelsene enheter. Enheten er en essensiell del av størrelsen, så hvis  vi oppgir bare tallverdien er ikke størrelsen tilstrekkelig spesifisert. For eksempel er det ikke tilstrekkelig å si at en stav er 1 lang. Da blir det bare gjetting om det er 1 meter, 1 fot eller noe helt annet.\footnote{Mars-sonden Mars Climate Orbiter gikk tapt fordi programvaren ga resultater i pundsekunder (lbf s), mens resultatene ble tolket som Newtonsekunder(Ns) som var det kontrakten mellom NASA og Lockheed hadde spesifisert at skulle brukes.} Når vi regner med størrelser som har enheter er enhetene en del av utregningen, og vi tar de med også i alle mellomregninger.
+I fysikk har de fleste størrelsene enheter. Enheten er en essensiell del av størrelsen, så hvis  vi oppgir bare tallverdien er ikke størrelsen tilstrekkelig spesifisert. For eksempel er det ikke tilstrekkelig å si at en stav er 1 lang. Da blir det bare gjetting om det er 1 meter, 1 fot eller noe helt annet.\footnote{Mars-sonden Mars Climate Orbiter gikk tapt fordi programvaren ga resultater i pundsekunder (\unit{\poundforce\second}), mens resultatene ble tolket som Newtonsekunder(\unit{\newton\second}) som var det kontrakten mellom NASA og Lockheed hadde spesifisert at skulle brukes.} Når vi regner med størrelser som har enheter er enhetene en del av utregningen, og vi tar de med også i alle mellomregninger.
 
-Ved å ta med enheter hele veien gjennom beregningen får vi automatisk en kontroll på om beregningen vi har utført er fornuftig. Hvis vi skal regne ut en energi og ender opp med enhet $\mathrm{m^2/s^2}$ vet vi at det er noe feil i utregningen. Enhetene kan også hjelpe oss å huske hvordan formlene ser ut. Hvis vi for eksempel husker at vi ut fra en hastighet (m/s) og en tid (s) kan finne avstanden, men ikke hvordan de skal kombineres kan vi straks se dette ut fra enhetene. Den eneste måten å kombinere m/s og s til å gi riktig enhet for lengde (m) er å multiplisere dem sammen. Altså må vi ha $x = vt$.
+Ved å ta med enheter hele veien gjennom beregningen får vi automatisk en kontroll på om beregningen vi har utført er fornuftig. Hvis vi skal regne ut en energi og ender opp med enhet \unit{\metre\squared\per\second\squared} vet vi at det er noe feil i utregningen. Enhetene kan også hjelpe oss å huske hvordan formlene ser ut. Hvis vi for eksempel husker at vi ut fra en hastighet (\unit{\metre\per\second}) og en tid (\unit{\second}) kan finne avstanden, men ikke hvordan de skal kombineres kan vi straks se dette ut fra enhetene. Den eneste måten å kombinere \unit{\metre\per\second} og \unit{\second} til å gi riktig enhet for lengde (\unit{\metre}) er å multiplisere dem sammen. Altså må vi ha $x = vt$.
 
 \section{SI-systemet}
 Det finnes mange forskjellige enhets-systemer. Det mest brukte er SI-systemet (Système international d'unités). Med noen få unntak er det bare SI-systemet som brukes i vitenskapelig sammenheng. SI-systemet er bygget opp fra syv grunnenheter :
 \begin{itemize}
-\item Lengde - meter (m)
-\item Masse - kilogram\footnote{Merk at det er kilogram som er grunnenheten, ikke gram.} (kg)
-\item Tid - sekund (s)
-\item Elektrisk strøm - ampere (A)
-\item Temperatur - kelvin (K)
-\item Stoffmengde - mol (mol)
-\item Lysstyrke - candela (cd)
+\item Lengde - meter (\unit{\metre})
+\item Masse - kilogram\footnote{Merk at det er kilogram som er grunnenheten, ikke gram.} (\unit{\kilogram})
+\item Tid - sekund (\unit{\second})
+\item Elektrisk strøm - ampere (\unit{\ampere})
+\item Temperatur - kelvin (\unit{\kelvin})
+\item Stoffmengde - mol (\unit{\mole})
+\item Lysstyrke - candela (\unit{\candela})
 \end{itemize}
 Enhetene til alle andre størrelser får man ved å kombinere grunnenhetene. En del kombinasjoner som ofte opptrer har fått egne navn og symbol. En rekke størrelser og enheter man ofte treffer på i fysikk-oppgaver er listet i tabell \ref{tab:enheter:mekanikk}--\ref{tab:enheter:magnetisme}.
 
@@ -27,18 +27,18 @@ Enhetene til alle andre størrelser får man ved å kombinere grunnenhetene. En 
 \hline
 Posisjon & $\vec{x}, \vec{r}$ & 1~m & Meter \\
 Hastighet & $\vec{v}$ &  1~m/s & \\
-Akselerasjon & $\vec{a}$ & $1~\mathrm{m/s^2}$ & \\
+Akselerasjon & $\vec{a}$ & $\qty{1}{\metre\per\second\squared}$ & \\
 \hline
 Masse  & $m$ & 1~kg & Kilogram \\
-Massetetthet, masse per volum & $\rho$ & $1~\mathrm{kg/m^3}$ & \\
+Massetetthet, masse per volum & $\rho$ & $\qty{1}{\kilogram\per\metre\cubed}$ & \\
 \hline
-Energi & $E, K, U$ & 1 J = 1 Nm = 1 $\mathrm{kg\,m^2/s^2}$ & Joule \\
-Arbeid & $W$ & 1 J & \\
-Effekt & $P$ & 1 W = 1 J/s & Watt \\
+Energi & $E, K, U$ & $\qty{1}{\joule} = \qty{1}{\newton\metre} = \qty{1}{\kilogram\metre\squared\per\second\squared}$ & Joule \\
+Arbeid & $W$ & \qty{1}{\joule} & \\
+Effekt & $P$ & $\qty{1}{\watt} = \qty{1}{\joule\per\second}$ & Watt \\
 \hline
-Kraft & $\vec{F}$ & 1 N = 1 $\mathrm{kg\,m/s^2}$ & Newton \\
-Bevegelsesmengde & $\vec{p}, \vec{P} $ & 1 $\mathrm{kg\,m/s}$ & \\
-Impuls, støt & $\vec{J}$ & $\mathrm{1~Ns = 1~kg\,m/s}$ & \\
+Kraft & $\vec{F}$ & $\qty{1}{\newton} = \qty{1}{\kilogram\metre\per\second\squared}$ & Newton \\
+Bevegelsesmengde & $\vec{p}, \vec{P} $ & \qty{1}{\kilogram\metre\per\second} & \\
+Impuls, støt & $\vec{J}$ & $\qty{1}{\newton\second} = \qty{1}{\kilogram\metre\per\second}$ & \\
 \hline
 \hline
 \end{tabular}
@@ -55,25 +55,25 @@ Impuls, støt & $\vec{J}$ & $\mathrm{1~Ns = 1~kg\,m/s}$ & \\
 \hline
 \textbf{Størrelse} & \textbf{Symbol} & \textbf{Enhet} & \textbf{Navn på enhet} \\
 \hline
-Ladning & $Q, q$ & 1 C & Coulomb \\
-Ladningstetthet, ladning per lengde & $\lambda$ & 1 C/m  & \\
-Ladningstetthet, ladning per areal & $\sigma$ & 1 C/m$^2$ & \\
-Ladningstetthet, ladning per volum & $\rho$ & 1 C/m$^3$ & \\
+Ladning & $Q, q$ & \qty{1}{\coulomb} & Coulomb \\
+Ladningstetthet, ladning per lengde & $\lambda$ & \qty{1}{\coulomb\per\metre}  & \\
+Ladningstetthet, ladning per areal & $\sigma$ & \qty{1}{\coulomb\per\metre\squared} & \\
+Ladningstetthet, ladning per volum & $\rho$ & \qty{1}{\coulomb\per\metre\cubed} & \\
 \hline
-Elektrisk strøm & $I, i$ & 1 A = 1 C/s & Ampere \\
-Elektrisk strømtetthet & $\vec{J}$ & 1 A/m$^2$ & \\
+Elektrisk strøm & $I, i$ & $\qty{1}{\ampere} = \qty{1}{\coulomb\per\second}$ & Ampere \\
+Elektrisk strømtetthet & $\vec{J}$ & \qty{1}{\ampere\per\metre\squared} & \\
 \hline
-Elektrisk felt & $\vec{E}$ & 1 N/C = 1 V/m & \\
-Elektrisk fluks & $\Phi_E$ & 1 Nm$^2$/C = 1 Vm & \\
+Elektrisk felt & $\vec{E}$ & $\qty{1}{\newton\per\coulomb} = \qty{1}{\volt\per\metre}$ & \\
+Elektrisk fluks & $\Phi_E$ & $\qty{1}{\newton\metre\squared\per\coulomb} = \qty{1}{\volt\metre}$ & \\
 \hline
-Elektrisk potensial & $V$ & 1 V = 1 J/C & Volt \\
-Elektromotorisk spenning & ${\cal E}$ & 1 V & \\
+Elektrisk potensial & $V$ & $\qty{1}{\volt} = \qty{1}{\joule\per\coulomb}$ & Volt \\
+Elektromotorisk spenning & ${\cal E}$ & \qty{1}{\volt} & \\
 \hline
-Motstand, resistans & $R, r$ & 1 $\Omega$ = 1 V/A & Ohm \\
-Resistivitet & $\rho$ & 1 $\Omega$m & \\
-Konduktivitet & $\sigma$ & 1 $(\Omega\mathrm{m})^{-1}$ & \\
+Motstand, resistans & $R, r$ & $\qty{1}{\ohm} = \qty{1}{\volt\per\ampere}$ & Ohm \\
+Resistivitet & $\rho$ & \qty{1}{\ohm\metre} & \\
+Konduktivitet & $\sigma$ & \qty{1}{\per\ohm\per\metre} & \\
 \hline
-Kapasitans & $C$ & 1 F = 1 C/V & Farad \\
+Kapasitans & $C$ & $\qty{1}{\farad} = \qty{1}{\coulomb\per\volt}$ & Farad \\
 \hline
 \hline
 \end{tabular}
@@ -90,11 +90,11 @@ Kapasitans & $C$ & 1 F = 1 C/V & Farad \\
 \hline
 \textbf{Størrelse} & \textbf{Symbol} & \textbf{Enhet} & \textbf{Navn på enhet} \\
 \hline
-Magnetisk felt & $\vec{B}$ & $1~\mathrm{T} = 1~\mathrm{N/Am}$ & Tesla \\
-Magnetisk fluks & $\Phi_{B}$ & $1~\mathrm{Wb} = 1~\mathrm{Tm^2}$ & Weber \\
-Magnetisering  & $\vec{M}$ & 1 A/m & \\
-Induktans & $L$ & 1 H = 1 Wb/A = 1 Vs/A & Henry\\
-Gjensidig induktans & $M$ & 1 H & \\
+Magnetisk felt & $\vec{B}$ & $\qty{1}{\tesla} = \qty{1}{\newton\per\ampere\per\metre}$ & Tesla \\
+Magnetisk fluks & $\Phi_{B}$ & $\qty{1}{\weber} = \qty{1}{\tesla\metre\squared}$ & Weber \\
+Magnetisering  & $\vec{M}$ & \qty{1}{\ampere\per\metre} & \\
+Induktans & $L$ & $\qty{1}{\henry} = \qty{1}{\weber\per\ampere} = \qty{1}{\volt\second\per\ampere}$ & Henry\\
+Gjensidig induktans & $M$ & \qty{1}{\henry} & \\
 \hline
 \hline
 \end{tabular}
@@ -107,9 +107,9 @@ Gjensidig induktans & $M$ & 1 H & \\
 \subsection{SI-prefikser}
 For å forenkle notasjonen bruker man prefikser som representerer tierpotenser til å beskrive størrelser som er mye større eller mye mindre enn grunn-enheten. SI-systemet definerer prefikser for hver tredje tierpotens fra $10^{-30}$ til $10^{30}$ (med unntak av $10^0$). I tillegg er det definert noen ekstra prefikser for små tierpotenser. Oversikt over alle SI-prefiksene er gitt i tabell \ref{tab:enheter:prefiks}.
 
-Det skal aldri brukes multiple prefikser, f.eks. er ikke \textmu mm et akseptabelt alternativ til nm. Denne regelen inkluderer kilo i kg, selv om det er kg og ikke g som er grunnenheten. Man skriver altså f.eks. mg, ikke \textmu kg.
+Det skal aldri brukes multiple prefikser, f.eks. er ikke \textmu mm et akseptabelt alternativ til \unit{\nano\metre}. Denne regelen inkluderer kilo i \unit{\kilogram}, selv om det er \unit{\kilogram} og ikke \unit{\gram} som er grunnenheten. Man skriver altså f.eks. \unit{\milli\gram}, ikke \textmu kg.
 
-For multippelenheter (kvadrering etc) omfatter potensen også prefikset, det vil si $1~\mathrm{mm}^2 = (10^{-3}~\mathrm{m})^2 = 10^{-6}~\mathrm{m}^2$. 
+For multippelenheter (kvadrering etc) omfatter potensen også prefikset, det vil si $\qty{1}{\milli\metre\squared} = (\qty{e-3}{\metre})^2 = \qty{e-6}{\metre\squared}$. 
 
 \begin{table}[tbp]
 \centering
@@ -162,12 +162,12 @@ quetta & Q & $10^{30}$ \\
 \subsection{Andre enheter}
 Selv om SI-systemet er fullstendig dekkende i den betydning at det definerer alle enheter vi trenger, er det noen andre enheter som også er i hyppig bruk fordi de er så dypt innarbeidet. Disse enhetene har nå sin definisjon fra enheter for tilsvarende størrelser i SI-systemet. De viktigste slike enheter er:
 \begin{itemize}
-	\item 	\textbf{Tid}: minutt (min), time (h)
-	\item \textbf{Vinkelmål}: grad ($^\circ$), minutt ($'$), sekund ($''$)
-	\item \textbf{Volum}: liter (l eller L)
-	\item \textbf{Temperatur}: grader celsius ($^\circ\mathrm{C}$)
-	\item \textbf{Masse}: atomær masseenhet (u)
-	\item \textbf{Energi}: elektronvolt (eV)
+	\item 	\textbf{Tid}: minutt (\unit{\minute}), time (\unit{\hour})
+	\item \textbf{Vinkelmål}: grad (\unit{\degree}), minutt (\unit{\arcminute}), sekund (\unit{\arcsecond})
+	\item \textbf{Volum}: liter (\unit{l} eller \unit{\litre})
+	\item \textbf{Temperatur}: grader celsius (\unit{\degreeCelsius})
+	\item \textbf{Masse}: atomær masseenhet (\unit{\atomicmassunit})
+	\item \textbf{Energi}: elektronvolt (\unit{\electronvolt})
 \end{itemize}
 
 
@@ -182,19 +182,19 @@ Før vi begynner å bruke dimensjonene til å sjekke beregninger, la oss se på 
 \hline\hline
 \textbf{Størrelse} & \textbf{Dekomponering} & \textbf{Enhet} \\
 \hline
-Fart/hastighet & $LT^{-1}$ & $\mathrm{m/s}$ \\
-Akselerasjon & $LT^{-2}$ & $\mathrm{m/s^2}$ \\
-Kraft & $MLT^{-2}$ & $\mathrm{N = kg\,m/s^2}$ \\
-Energi & $ML^2T^{-2}$ & $\mathrm{J = kg\,m^2/s^2}$ \\
-Effekt & $ML^2T^{-3}$ & $\mathrm{W = J/s = kg\,m^2/s^3}$ \\
-Bevegelsesmengde & $MLT^{-1}$ & $\mathrm{Ns = kg\,m/s}$ \\
-Massetetthet & $ML^{-3}$ & $\mathrm{kg/m^3}$ \\
+Fart/hastighet & $LT^{-1}$ & \unit{\metre\per\second} \\
+Akselerasjon & $LT^{-2}$ & \unit{\metre\per\second\squared} \\
+Kraft & $MLT^{-2}$ & $\unit{\newton} = \unit{\kilogram\metre\per\second\squared}$ \\
+Energi & $ML^2T^{-2}$ & $\unit{\joule} = \unit{\kilogram\metre\squared\per\second\squared}$ \\
+Effekt & $ML^2T^{-3}$ & $\unit{\watt} = \unit{\joule\per\second} = \unit{\kilogram\metre\squared\per\second\cubed}$ \\
+Bevegelsesmengde & $MLT^{-1}$ & $\unit{\newton\second} = \unit{\kilogram\metre\per\second}$ \\
+Massetetthet & $ML^{-3}$ & \unit{\kilogram\per\metre\cubed} \\
 \hline
 \hline
 \end{tabular}
 
 \subsection{Lengde, areal, volum}
-Det enkleste vi kan gjøre med enhetene er når vi ser på uttrykkene for lengde, areal og volum av geometriske objekter. For eksempel har areal enhet $\mathrm{m^2}$ -- det har altså dimensjon som $L^2$. Utregningen må nødvendigvis inneholde produktet av to\footnote{Det er mulig at det er den samme lengde som inngår to ganger --- altså at den multipliseres med seg selv.} lengder. Dette finner vi igjen for både rektangel (\emph{bredde}$\cdot$\emph{høyde}), trekant ($\frac12\cdot$ \emph{grunnflate}$\cdot$\emph{høyde}) og sirkel ($\pi\cdot$\emph{radius}$^2$). Merk at verken for trekanten eller sirkelen kunne dimensjonsanalysen fortelle oss det eksakte uttrykket for arealet; faktorer som $\frac12$ og $\pi$ går vi glipp av. Dette viser at selv om dimensjonsanalyse kan være et nyttig verktøy er det ikke en erstatning for fullstendige beregninger.
+Det enkleste vi kan gjøre med enhetene er når vi ser på uttrykkene for lengde, areal og volum av geometriske objekter. For eksempel har areal enhet \unit{\metre\squared} -- det har altså dimensjon som $L^2$. Utregningen må nødvendigvis inneholde produktet av to\footnote{Det er mulig at det er den samme lengde som inngår to ganger --- altså at den multipliseres med seg selv.} lengder. Dette finner vi igjen for både rektangel (\emph{bredde}$\cdot$\emph{høyde}), trekant ($\frac12\cdot$ \emph{grunnflate}$\cdot$\emph{høyde}) og sirkel ($\pi\cdot$\emph{radius}$^2$). Merk at verken for trekanten eller sirkelen kunne dimensjonsanalysen fortelle oss det eksakte uttrykket for arealet; faktorer som $\frac12$ og $\pi$ går vi glipp av. Dette viser at selv om dimensjonsanalyse kan være et nyttig verktøy er det ikke en erstatning for fullstendige beregninger.
 
 \begin{texample}
 \textbf{Finn arealet til en ellipse}
@@ -223,11 +223,11 @@ Man lærer fort at man kan regne mellom lengde, tid og fart ved å multiplisere 
 
 
 \begin{texample}
-\textbf{Hvor lang tid tar det å løpe $400~\mathrm{m}$ dersom man løper $8~\mathrm{m/s}$?}
+\textbf{Hvor lang tid tar det å løpe $\qty{400}{\metre}$ dersom man løper $\qty{8}{\metre\per\second}$?}
 
 Eneste måten å sette sammen disse to størrelsene på og ende opp med enhet sekund er avstand/fart:
 \begin{displaymath}
-	t = \frac{400~\cancel{\mathrm{m}}}{8~\cancel{\mathrm{m}}/\mathrm{s}} = \frac{400}{8~\mathrm{s}^{-1}} = 50~\mathrm{s}.
+	t = \frac{400\,\cancel{\unit{\metre}}}{8\,\cancel{\unit{\metre}}/\unit{\second}} = \frac{400}{\qty[per-mode=power]{8}{\second\tothe{-1}}} = \qty{50}{\second}.
 \end{displaymath}
 \end{texample}
 
@@ -269,7 +269,7 @@ der $\Pi$ er den unike\footnote{Merk at teoremet krever \emph{uavhengige kombina
 \begin{texample}
 \textbf{Finn perioden til en pendel med lengde $\ell$ og masse $m$.}
 
-Vi begynner med å få oversikt over hvilke størrelser som er involvert i problemet, og hvilken dimensjon de har. Direkte ut fra oppgaveteksten ser vi at vi har pendellengden med dimensjon $L$ og massen med dimensjon $M$, og dessuten størrelsen vi ønsker å finne: perioden ($\tau$) som har dimensjon $T$. I tillegg vet vi at det er tyngdekraften som driver pendelbevegelsen så den må vi få med. Enten vi regner med tyngde\emph{kraften} eller tyngde\emph{akselerasjonen} vil vi komme frem til samme resultat, men sistnevnte er litt enklere så vi velger den. Tyngdeakselerasjonen har enhet $\mathrm{m/s^2}$, og har altså dimensjon $LT^{-2}$. Den siste størrelsen som virker naturlig å ta med er amplituden til vinkelen. Den ser vi bort fra i denne omgang, men den må vi diskutere mer senere. Oppsummert har vi altså
+Vi begynner med å få oversikt over hvilke størrelser som er involvert i problemet, og hvilken dimensjon de har. Direkte ut fra oppgaveteksten ser vi at vi har pendellengden med dimensjon $L$ og massen med dimensjon $M$, og dessuten størrelsen vi ønsker å finne: perioden ($\tau$) som har dimensjon $T$. I tillegg vet vi at det er tyngdekraften som driver pendelbevegelsen så den må vi få med. Enten vi regner med tyngde\emph{kraften} eller tyngde\emph{akselerasjonen} vil vi komme frem til samme resultat, men sistnevnte er litt enklere så vi velger den. Tyngdeakselerasjonen har enhet \unit{\metre\per\second\squared}, og har altså dimensjon $LT^{-2}$. Den siste størrelsen som virker naturlig å ta med er amplituden til vinkelen. Den ser vi bort fra i denne omgang, men den må vi diskutere mer senere. Oppsummert har vi altså
 \begin{align*}
 	\ell &\sim L \\
 	m &\sim M \\
@@ -316,14 +316,14 @@ En av oppgavene nedenfor handler om å analysere hvordan bølgefarten avhenger a
 \item
 Skriv tallene ved hjelp av passende SI-prefikser:
 \begin{enumerate}[a)]
-\item $6,371\cdot10^6~\mathrm{m}$
-\item $5,97\cdot10^{24}~\mathrm{kg}$
-\item $1,99\cdot10^{-23}~\mathrm{g}$
-\item $3,85\cdot10^{11}~\mathrm{m^2}$
-\item $10^9~\mathrm{kg/m^3}$
-\item $2\cdot10^{-15}~\mathrm{m^3}$
-\item $3,54\cdot10^{22}~\mathrm{N}$
-\item $1,602\cdot10^{-19}~\mathrm{J}$
+\item $\qty{6,371e6}{\metre}$
+\item $\qty{5,97e24}{\kilogram}$
+\item $\qty{1,99e-23}{\gram}$
+\item $\qty{3,85e11}{\metre\squared}$
+\item $\qty{e9}{\kilogram\per\metre\cubed}$
+\item $\qty{2e-15}{\metre\cubed}$
+\item $\qty{3,54e22}{\newton}$
+\item $\qty{1,602e-19}{\joule}$
 \end{enumerate}
 
 \item
@@ -357,7 +357,7 @@ Proporsjonalitetskonstanten avhenger av $\rho$ og $E$. Anta at ingen ekstra nume
 	R(t) = kt^p, \quad k = f(\rho,E)
 \end{displaymath}
 Tilpass funksjonen $R(t)$ til datasettet med $k$ som eneste frie parameter (bruk verdien for $p$ fra del a). Bruk deretter $k$ til å estimere energien i eksplosjonen. Sammenlign med mer raffinerte estimater som gir verdier\footnote{\emph{A New Yield Assessment for the Trinity Nuclear Test, 75 Years Later}, Selby et al., Nuclear Technology, 207(sup1), 321–325 (2021).} mellom $18,6\pm3,7$ og $24,8\pm2$ kilotonn TNT. \\
-\emph{NB! Merk at tidspunktene er oppgitt i} ms.
+\emph{NB! Merk at tidspunktene er oppgitt i} \unit{\milli\second}.
 \end{enumerate}
 
 \end{enumerate}
@@ -365,7 +365,7 @@ Tilpass funksjonen $R(t)$ til datasettet med $k$ som eneste frie parameter (bruk
 \begin{footnotesize}
 \begin{tabular}[t]{rr}
 \hline\hline
-$t$ [ms] & $R$ [m] \\
+$t$ [\unit{\milli\second}] & $R$ [\unit{\metre}] \\
 \hline
 0,10 & 11,1 \\
 0,24 & 19,9 \\
@@ -386,7 +386,7 @@ $t$ [ms] & $R$ [m] \\
 \qquad
 \begin{tabular}[t]{rr}
 \hline\hline
-$t$ [ms] & $R$ [m] \\
+$t$ [\unit{\milli\second}] & $R$ [\unit{\metre}] \\
 \hline
 1,93 & 48,7 \\
 3,26 & 59,0 \\
