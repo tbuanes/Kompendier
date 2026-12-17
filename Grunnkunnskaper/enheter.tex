@@ -1,10 +1,10 @@
 \chapter{Enheter og dimensjoner}
-I fysikk har de fleste størrelsene enheter. Enheten er en essensiell del av størrelsen, så hvis om vi oppgir bare tallverdien er ikke størrelsen tilstrekkelig spesifisert. For eksempel er det ikke tilstrekkelig å si at en stav er 1 lang. Da blir det bare gjetting om det er 1 meter, 1 fot eller noe helt annet.\footnote{Mars-sonden Mars Climate Orbiter kræsjlandet fordi programvaren ga resulter i pundsekunder (lbf s), mens resultatene ble tolket som Newtonsekunder(Ns) som var det kontrakten mellom NASA og Lokheed hadde spesifisert at skulle brukes.} Når vi regner med størrelser som har enheter er enhetene en del av utregningen, og vi tar de med også i alle mellomregninger.
+I fysikk har de fleste størrelsene enheter. Enheten er en essensiell del av størrelsen, så hvis  vi oppgir bare tallverdien er ikke størrelsen tilstrekkelig spesifisert. For eksempel er det ikke tilstrekkelig å si at en stav er 1 lang. Da blir det bare gjetting om det er 1 meter, 1 fot eller noe helt annet.\footnote{Mars-sonden Mars Climate Orbiter gikk tapt fordi programvaren ga resultater i pundsekunder (lbf s), mens resultatene ble tolket som Newtonsekunder(Ns) som var det kontrakten mellom NASA og Lockheed hadde spesifisert at skulle brukes.} Når vi regner med størrelser som har enheter er enhetene en del av utregningen, og vi tar de med også i alle mellomregninger.
 
-Ved å ta med enheter hele veien gjennom beregningen får vi automatisk en kontroll på om beregningen vi har utført er fornuftig. Hvis vi skal regne ut en energi og ender opp med enhet $\mathrm{m^2/s^2}$ vet vi at det er noe feil i utreningen. Enhetene kan også hjelpe oss å huske hvordan vi formler ser ut. Hvis vi for eksempel husker at vi ut fra en hastighet (m/s) og en tid (s) kan finne avstanden, men ikke hvordan de skal kombineres kan vi straks se dette ut fra enhetene. Den eneste måten å kombinere m/s og s til å gi riktig enhet for lengde (m) er å multiplisere de sammen. Altså må vi ha $x = vt$.
+Ved å ta med enheter hele veien gjennom beregningen får vi automatisk en kontroll på om beregningen vi har utført er fornuftig. Hvis vi skal regne ut en energi og ender opp med enhet $\mathrm{m^2/s^2}$ vet vi at det er noe feil i utregningen. Enhetene kan også hjelpe oss å huske hvordan formlene ser ut. Hvis vi for eksempel husker at vi ut fra en hastighet (m/s) og en tid (s) kan finne avstanden, men ikke hvordan de skal kombineres kan vi straks se dette ut fra enhetene. Den eneste måten å kombinere m/s og s til å gi riktig enhet for lengde (m) er å multiplisere dem sammen. Altså må vi ha $x = vt$.
 
 \section{SI-systemet}
-Det finnes mange forskjellige enhets-systemer. Det mest brukte er SI-systemet (Système international d'unités). Med noen få unntak er det bare SI-systemet som brukes i vitenskaplig sammenheng. SI-systemet er bygget opp fra syv grunnenheter :
+Det finnes mange forskjellige enhets-systemer. Det mest brukte er SI-systemet (Système international d'unités). Med noen få unntak er det bare SI-systemet som brukes i vitenskapelig sammenheng. SI-systemet er bygget opp fra syv grunnenheter :
 \begin{itemize}
 \item Lengde - meter (m)
 \item Masse - kilogram\footnote{Merk at det er kilogram som er grunnenheten, ikke gram.} (kg)
@@ -14,7 +14,7 @@ Det finnes mange forskjellige enhets-systemer. Det mest brukte er SI-systemet (S
 \item Stoffmengde - mol (mol)
 \item Lysstyrke - candela (cd)
 \end{itemize}
-Enhetene til alle andre størrelser får man ved å kombinere grunn-enhetene. En del kombinasjoner som ofte opptrer har fått egne navn og symbol. En rekke størrelser og enheter man ofte treffer på i fysikk-oppgaver er listet i tabell \ref{tab:enheter:mekanikk}-\ref{tab:enheter:magnetisme}.
+Enhetene til alle andre størrelser får man ved å kombinere grunnenhetene. En del kombinasjoner som ofte opptrer har fått egne navn og symbol. En rekke størrelser og enheter man ofte treffer på i fysikk-oppgaver er listet i tabell \ref{tab:enheter:mekanikk}-\ref{tab:enheter:magnetisme}.
 
 %% Begin tables
 \begin{table}[p]
@@ -36,8 +36,8 @@ Arbeid & $W$ & 1 J & \\
 Effekt & $P$ & 1 W = 1 J/s & Watt \\
 \hline
 Kraft & $\vec{F}$ & 1 N = 1 $\mathrm{kg\,m/s^2}$ & Newton \\
-Bevegelsesmengde & $\vec{p}, \vec{P} $ & 1 $\mathrm{kg\,m/s^2}$ & \\
-Impuls, støt & $\vec{J}$ & $\mathrm{1~Ns = 1~kg\,m/s^2}$ & \\
+Bevegelsesmengde & $\vec{p}, \vec{P} $ & 1 $\mathrm{kg\,m/s}$ & \\
+Impuls, støt & $\vec{J}$ & $\mathrm{1~Ns = 1~kg\,m/s}$ & \\
 \hline
 \hline
 \end{tabular}
@@ -68,10 +68,10 @@ Elektrisk potensial & $V$ & 1 V = 1 J/C & Volt \\
 Elektromotorisk spenning & ${\cal E}$ & 1 V & \\
 \hline
 Motstand, resistans & $R, r$ & 1 $\Omega$ = 1 V/A & Ohm \\
-Resisitivitet & $\rho$ & 1 $\Omega$m & \\
+Resistivitet & $\rho$ & 1 $\Omega$m & \\
 Konduktivitet & $\sigma$ & 1 $(\Omega\mathrm{m})^{-1}$ & \\
 \hline
-Kapasitans & $C$ & 1 F = C/V & Farad \\
+Kapasitans & $C$ & 1 F = 1 C/V & Farad \\
 \hline
 \hline
 \end{tabular}
@@ -171,7 +171,7 @@ Selv om SI-systemet er fullstendig dekkende i den betydning at det definerer all
 \clearpage
 \section{Dimensjonsanalyse}
 
-La oss vende tilbake til hvordan vi kan bruke enhetene til å kontrollere beregningen våre, men ikke bare det --- vi skal også se at vi ved hjelp av enhetene langt på vei kan gjette oss frem til riktig resultat i en del sammenhenger. Dette kalles dimensjonsanalyse. Eksemplene her begrenser seg til mekanikk --- altså den delen av fysikken som handler om krefter og bevegelse. Da trenger vi bare å ha med oss tre av grunnenhetene: lengde [$L$], masse [$M$] og tid [$T$]. I tillegg kommer vi til å trenge et vinkelmål, og der skal vi bruke radianer. Sistnenvte innebærer en liten utfordring for dimensjonsanalysen, så vi venter litt med dette elementet.
+La oss vende tilbake til hvordan vi kan bruke enhetene til å kontrollere beregningene våre, men ikke bare det --- vi skal også se at vi ved hjelp av enhetene langt på vei kan gjette oss frem til riktig resultat i en del sammenhenger. Dette kalles dimensjonsanalyse. Eksemplene her begrenser seg til mekanikk --- altså den delen av fysikken som handler om krefter og bevegelse. Da trenger vi bare å ha med oss tre av grunnenhetene: lengde ($L$), masse ($M$) og tid ($T$). I tillegg kommer vi til å trenge et vinkelmål, og der skal vi bruke radianer. Sistnevnte innebærer en liten utfordring for dimensjonsanalysen, så vi venter litt med dette elementet.
 
 Før vi begynner å bruke dimensjonene til å sjekke beregninger, la oss se på hvordan de vanligste sammensatte størrelsene i mekanikk kan dekomponeres i $L-M-T$:
 
@@ -184,19 +184,19 @@ Akselerasjon & $LT^{-2}$ & $\mathrm{m/s^2}$ \\
 Kraft & $MLT^{-2}$ & $\mathrm{N = kg\,m/s^2}$ \\
 Energi & $ML^2T^{-2}$ & $\mathrm{J = kg\,m^2/s^2}$ \\
 Effekt & $ML^2T^{-3}$ & $\mathrm{W = J/s = kg\,m^2/s^3}$ \\
-Bevegelsesmengde & $MLT^{-2}$ & $\mathrm{Ns = kg\,m/s}$ \\
+Bevegelsesmengde & $MLT^{-1}$ & $\mathrm{Ns = kg\,m/s}$ \\
 Massetetthet & $ML^{-3}$ & $\mathrm{kg/m^3}$ \\
 \hline
 \hline
 \end{tabular}
 
 \subsection{Lengde, areal, volum}
-Det enkleste vi kan gjøre med enhetene er når vi ser på uttrykkene for lengde, areal og volum av geometriske objekter. For eksempel har areal enhet $m^2$ -- det har altså dimensjon som $L^2$. Utregningen må nødvendigvis inneholde produktet av to\footnote{Det er mulig at det er den samme lengde som inngår to ganger --- altså at den multipliseres med seg selv.} lengder. Dette finner vi igjen for både rektangel (\emph{bredde}$\cdot$\emph{høyde}), trekant ($\frac12\cdot$ \emph{grunnflate}$\cdot$\emph{høyde}) og sirkel ($\pi\cdot$\emph{radius}$^2$). Merk at hverken for trekanten eller sirkelen kunne dimensjonsanalysen fortelle oss det eksakte uttrykket for arealet; faktorer som $\frac12$ og $\pi$ går vi glipp av. Dette viser at selv om dimensjonsanalyse kan være et nyttig verktøy er det ikke en erstatning for fullstendige beregninger.
+Det enkleste vi kan gjøre med enhetene er når vi ser på uttrykkene for lengde, areal og volum av geometriske objekter. For eksempel har areal enhet $m^2$ -- det har altså dimensjon som $L^2$. Utregningen må nødvendigvis inneholde produktet av to\footnote{Det er mulig at det er den samme lengde som inngår to ganger --- altså at den multipliseres med seg selv.} lengder. Dette finner vi igjen for både rektangel (\emph{bredde}$\cdot$\emph{høyde}), trekant ($\frac12\cdot$ \emph{grunnflate}$\cdot$\emph{høyde}) og sirkel ($\pi\cdot$\emph{radius}$^2$). Merk at verken for trekanten eller sirkelen kunne dimensjonsanalysen fortelle oss det eksakte uttrykket for arealet; faktorer som $\frac12$ og $\pi$ går vi glipp av. Dette viser at selv om dimensjonsanalyse kan være et nyttig verktøy er det ikke en erstatning for fullstendige beregninger.
 
 \begin{texample}
 {\bf Finn arealet til en ellipse}
 
-Siden det er et areal vi er ute etter er det to lengder som må multipliseres sammen. Sirkelen er fullstendig definert ved hjelp av \'en lengde---radius---så derfor inngår denne i andre potens i arealuttrykket. Ellipsen er en ``flattrykt'' sirkel så for å beskrive den må vi både si hvor stor den er, og hvor flattrykt den er. De naturlige lengdene å bruke for dette er lengste og korteste avstand mellom to punkter på ellipsen. 
+Siden det er et areal vi er ute etter er det to lengder som må multipliseres sammen. Sirkelen er fullstendig definert ved hjelp av \'en lengde---radius---så derfor inngår denne i andre potens i arealuttrykket. Ellipsen er en ``flattrykt'' sirkel så for å beskrive den må vi både si hvor stor den er, og hvor flattrykt den er. De naturlige lengdene å bruke for dette er lengste og korteste linje gjennom sentrum som forbinder punkter på ellipsen. 
 
 \begin{wrapfigure}{r}{.4\textwidth}
 \includegraphics[width=.35\textwidth]{./ellipse}
@@ -216,19 +216,19 @@ Dersom $a=b$ blir ellipsen til en sirkel, så dermed kan vi tippe at den ukjente
 Vi kan gjøre det samme med volum -- uttrykket for å regne ut volumet av et objekt må inneholde produktet av tre lengder. Vi finner dette for eksempel i en kube (\emph{sidekant}$^3$), en kjegle ($\frac13\cdot\pi\cdot$\emph{radius}$^2\cdot$\emph{høyde}) og en kule ($\frac{4}{3}\cdot\pi\cdot$\emph{radius}$^3$). Igjen ser vi at det dukker opp numeriske konstanter som dimensjonsanalysen ikke kan fortelle oss noe om.
 
 \subsection{Hvordan var det jeg regnet ut\ldots ?}
-Man lærer fort at man kan regne mellom lengde, tid og fart ved å multiplisere eller dividere de to andre faktorene, men når skal man gjøre hva? Det er bare å se på enhetene -- hvis de ikke går opp som de skal har man gjort feil.
+Man lærer fort at man kan regne mellom lengde, tid og fart ved å multiplisere eller dividere de to andre størrelsene, men når skal man gjøre hva? Det er bare å se på enhetene -- hvis de ikke går opp som de skal har man gjort feil.
 
 
 \begin{texample}
 {\bf Hvor lang tid tar det å løpe $400~\mathrm{m}$ dersom man løper $8~\mathrm{m/s}$?}
 
-Eneste måten å sette sammen disse to størrelsene på og ende opp med enhet sekund er tid/fart:
+Eneste måten å sette sammen disse to størrelsene på og ende opp med enhet sekund er avstand/fart:
 \begin{displaymath}
 	t = \frac{400~\cancel{\mathrm{m}}}{8~\cancel{\mathrm{m}}/\mathrm{s}} = \frac{400}{8~\mathrm{s}^{-1}} = 50~\mathrm{s}.
 \end{displaymath}
 \end{texample}
 
-Gitt at vi har et uttrykk for den potensielle energien til et legeme som funksjon av posisjonen $E_p(x)$, hvordan finner vi kraften som virker på legemet? Energi har dimensjon $ML^2T^{-2}$, mens kraft har dimensjon $MLT^{-2}$. Dimensjonsanalyse viser altså at vi må dele den potensielle energien på noe med dimensjon $L$ for å få en kraft. Men hvilken lengde kan være aktuell her? Hvis det hadde vært gjennomsnittskraft for en viss forflytning hadde svaret virket opplagt, men hva skal vi gjøre dersom vi snakker om kraften i et bestemt punkt? Måten spørsmålet ble stilt på her minner om slik man vanligvis introduseres til derivasjon --- man ser først på gjennomsnittlig endring over en liten avstand, og så over en enda mindre avstand og så videre. Men hva har derivasjon med dimensjoner og dimensjonsanalyse å gjøre? Dersom vi skriver derivasjonen med Leibniz-notasjonen blir vi bragt på sporet,
+Gitt at vi har et uttrykk for den potensielle energien til et legeme som funksjon av posisjonen $E_p(x)$, hvordan finner vi kraften som virker på legemet? Energi har dimensjon $ML^2T^{-2}$, mens kraft har dimensjon $MLT^{-2}$. Dimensjonsanalyse viser altså at vi må dele den potensielle energien på noe med dimensjon $L$ for å få en kraft. Men hvilken lengde kan være aktuell her? Hvis det hadde vært gjennomsnittskraft for en viss forflytning hadde svaret virket opplagt, men hva skal vi gjøre dersom vi snakker om kraften i et bestemt punkt? Måten spørsmålet ble stilt på her minner om slik man vanligvis introduseres til derivasjon --- man ser først på gjennomsnittlig endring over en liten avstand, og så over en enda mindre avstand og så videre. Men hva har derivasjon med dimensjoner og dimensjonsanalyse å gjøre? Dersom vi skriver derivasjonen med Leibniz-notasjonen blir vi brakt på sporet,
 \begin{displaymath}
 	\frac{\d}{\d x}E_p(x).
 \end{displaymath}
@@ -249,9 +249,9 @@ Vi ser at vi ender opp med det kjente uttrykket for kraften fra en spent fjær.
 
 
 \subsection{Buckinghams $\pi$-teorem}
-Eksemplene så langt er alle spesialtilfeller av et teorem som først ble formulert av E.~Buckingham i 1914:\footnote{E.~Buckingham, Phys. Rev. {\bf 4}, 345 (1914)}
+Eksemplene så langt er alle spesialtilfeller av et teorem som er kjent fra E.~Buckingham:\footnote{E.~Buckingham, Phys. Rev. {\bf 4}, 345 (1914)}
 \begin{ttheorem}
-Gitt et fysisk problem som inneholder et antall størrelser med dimensjon. Dersom man fra disse størrelsene lager alle mulige uavhengige dimensjonsløse kombinasjoner, $\Pi, \Pi_1, \Pi_2, \ldots \Pi_n$, da kan løsningen på det fysiske problemet skrives ned på formen
+Gitt et fysisk problem som inneholder et antall størrelser med dimensjon. Dersom man fra disse størrelsene lager alle mulige uavhengige dimensjonsløse kombinasjoner, $\Pi, \Pi_1, \Pi_2, \ldots \Pi_n$ -- der antall kombinasjoner er gitt som antall størrelser minus antall uavhengige dimensjoner -- da kan løsningen på det fysiske problemet skrives ned på formen
 \begin{displaymath}
 \Pi = f(\Pi_1, \ldots,\Pi_n)
 \end{displaymath}
@@ -295,17 +295,17 @@ som viser at svaret vi kom frem til ved hjelp av dimensjonsanalyse var så rikti
 \subsection{Utfordring med vinkelavhengighet}
 Vinkler kommer uten en ``egentlig" enhet. Dette ser vi tydeligst om vi bruker radianer, som er definert som forholdet mellom lengden av sirkelbuen og radius i sirkelen: $\frac{s}{r}$. Siden $s$ og $r$ begge har dimensjon $L$ er vinkelen tydelig dimensjonsløs. Vi bruker likevel enheten rad, men det er egentlig bare en plassholder for å minne oss på at vi jobber med en vinkel, ikke en egentlig enhet.
 
-Det faktum at vinkler er dimensjonsløse størrelser betyr at vi ikke han bruke dimensjonsanalyse til å si noe om vinkelavhengigheten til et fysisk problem. Heller ikke kan vi bruke dimensjonsanalyse til å avgjøre om vinkelen i det hele tatt er av betydning for det fysiske problemet. Dette er altså konklusjoner vi må trekke på andre grunnlag.
+Det faktum at vinkler er dimensjonsløse størrelser betyr at vi ikke kan bruke dimensjonsanalyse til å si noe om vinkelavhengigheten til et fysisk problem. Heller ikke kan vi bruke dimensjonsanalyse til å avgjøre om vinkelen i det hele tatt er av betydning for det fysiske problemet. Dette er altså konklusjoner vi må trekke på andre grunnlag.
 
 Hvis vi vender tilbake til eksempelet med pendelen og ser på en mer fullstendig løsning viser den seg å være,
 \begin{displaymath}
-	T  = 2\pi\sqrt{\frac{\ell}{g}}\left(1 + \frac{1}{16}\theta_0 + \frac{11}{3072}\theta_0^2+\ldots \right)
+	\tau  = 2\pi\sqrt{\frac{\ell}{g}}\left(1 + \frac{1}{16}\theta_0 + \frac{11}{3072}\theta_0^4+\ldots \right)
 \end{displaymath}
 der $\theta_0$ er amplituden til svingningen. I likhet med faktoren $2\pi$ var denne vinkelavhengigheten noe dimensjonsanalysen ikke kunne fange opp.
 
 
 \subsection{Utfordring med flere størrelser med lik enhet}
-En av oppgavene nedenfor handler om å analysere hvordan bølgefarten avhenger av bølgelengden for vannbølger på dypt vann. At oppgaven er formulert nettopp for dypt vann har en god grunn --- så lenge vanndybden er mye større enn bølgelengden kan vi som en god approksimasjon anta at bølgefarten ikke avhenger av dybden. Dersom de to lengdene blir av samme størrelsesorden må vi derimot anta at begge er relevant, og vi har nå to størrelser $\lambda$ og $d$ som begge har dimensjon $L$. Dette gjør at vi ikke lenger har med spesialtilfellet av Buckinghams teorem der det bare finnes \'en uavhengig dimensjonsløs kombinasjon å gjøre. Teoremet er fremdeles gyldig, men langt mindre anvendelige. Vi skal ikke se videre på slike situasjoner her.
+En av oppgavene nedenfor handler om å analysere hvordan bølgefarten avhenger av bølgelengden for vannbølger på dypt vann. At oppgaven er formulert nettopp for dypt vann har en god grunn --- så lenge vanndybden er mye større enn bølgelengden kan vi som en god approksimasjon anta at bølgefarten ikke avhenger av dybden. Dersom de to lengdene blir av samme størrelsesorden må vi derimot anta at begge er relevante, og vi har nå to størrelser $\lambda$ og $d$ som begge har dimensjon $L$. Dette gjør at vi ikke lenger har med spesialtilfellet av Buckinghams teorem der det bare finnes \'en uavhengig dimensjonsløs kombinasjon å gjøre. Teoremet er fremdeles gyldig, men langt mindre anvendelig. Vi skal ikke se videre på slike situasjoner her.
 
 \section{Oppgaver}
 
@@ -318,13 +318,13 @@ Skriv tallene ved hjelp av passende SI-prefikser:
 \item $1,99\cdot10^{-23}~\mathrm{g}$
 \item $3,85\cdot10^{11}~\mathrm{m^2}$
 \item $10^9~\mathrm{kg/m^3}$
-\item $2\cdot10^{-15}~\mathrm{m^3}
+\item $2\cdot10^{-15}~\mathrm{m^3}$
 \item $3,54\cdot10^{22}~\mathrm{N}$
 \item $1,602\cdot10^{-19}~\mathrm{J}$
 \end{enumerate}
 
 \item
-Bruk dimensjonsanalyse til å finne ut hvordan farten til en vann bølge avhenger av bølgelengden når vannbølgen beveger seg i vann som er vesentlig dypere enn bølgelengden. \\
+Bruk dimensjonsanalyse til å finne ut hvordan farten til en vannbølge avhenger av bølgelengden når vannbølgen beveger seg i vann som er vesentlig dypere enn bølgelengden. \\
 \emph{Hint: vurder størrelsene} bølgelengde, bølgefart, tyngdeakselerasjon \emph{og} vannets massetetthet.
 
 \item
@@ -344,7 +344,7 @@ Bruk dimensjonsanalyse til å finne ut hvordan farten til en vann bølge avhenge
 Anta at utbredelsen av trykkbølgen ikke er påvirket av bakken (bomben var plassert i et høyt tårn), og at utbredelsen bare er bestemt av energien som ble utløst i eksplosjonen, $E$, og tettheten til luften før den ble påvirket av trykkbølgen, $\rho$.\footnote{Datasettet og inspirasjon til oppgaven er hentet fra \emph{Lectures on Phase Transitions and the Renormalization Group}, Nigel Goldenfeld, Perseus Books (1992)}
 \begin{enumerate}[a)]
 \item
-Bruk dimensjonsanalyse til å finne potensen til å finne potensen $p$ slik at forholdet mellom tid og radius kan beskrives som
+Bruk dimensjonsanalyse til å finne potensen $p$ slik at forholdet mellom tid og radius kan beskrives som
 \begin{displaymath}
 	R \propto t^p
 \end{displaymath}
@@ -353,7 +353,7 @@ Proporsjonalitetskonstanten avhenger av $\rho$ og $E$. Anta at ingen ekstra nume
 \begin{displaymath}
 	R(t) = kt^p, \quad k = f(\rho,E)
 \end{displaymath}
-Tilpass funksjonen $R(t)$ til datasettet med $k$ som eneste frie parameter (bruk verdien for $p$ fra del a). Bruk deretter $k$ til å estimere energien i eksplosjonen. Sammenlign med mer raffinerte estimater som gir verdier\footnote{\emph{A New Yield Assessment for the Trinity Nuclear Test, 75 Years Later}, Selby et al., Nuclear Technology, 207(sup1), 321–325.} mellom $18.6\pm3.7$ og $24.8\pm2$ kilotonn TNT. \\
+Tilpass funksjonen $R(t)$ til datasettet med $k$ som eneste frie parameter (bruk verdien for $p$ fra del a). Bruk deretter $k$ til å estimere energien i eksplosjonen. Sammenlign med mer raffinerte estimater som gir verdier\footnote{\emph{A New Yield Assessment for the Trinity Nuclear Test, 75 Years Later}, Selby et al., Nuclear Technology, 207(sup1), 321–325.} mellom $18,6\pm3,7$ og $24,8\pm2$ kilotonn TNT. \\
 \emph{NB! Merk at tidspunktene er oppgitt i} ms.
 \end{enumerate}
 
