@@ -13,7 +13,7 @@ Akkurat som skalarer kan vektorer ha samme verdi og retning i alle punkter i rom
 \end{itemize}
 
 \section{Enhetsvektorer}
-Når vi jobber med vektorstørrelser er det ofte nyttig å introdusere en eller flere \emph{enhetsvektorer}. En enhetsvektor er ganske enkelt en vektor med lengde 1, og nytten av den er at den peker i en bestemt retning. Mer at selv når vi jobber med vektorfelt som har dimensjon (f.eks. m/s eller N/C) er enhetsvektoren dimensjonsløs. Vanligvis bruker vi enhetsvektorer som peker i retningene til aksene i koordinatsystemet vårt, f.eks. i $x$-, $y$-, og $z$-retning. Dette blir diskutert i mer detalj nedenfor. Noen ganger ønsker vi imidlertid å bruke en enhetsvektor som peker i samme retning som en vilkårlig vektor. Hvis vi for eksempel har en posisjonsvektor $\vec{r}$ kan det noen ganger være nyttig å skrive den som 
+Når vi jobber med vektorstørrelser er det ofte nyttig å introdusere en eller flere \emph{enhetsvektorer}. En enhetsvektor er ganske enkelt en vektor med lengde 1, og nytten av den er at den peker i en bestemt retning. Mer at selv når vi jobber med vektorfelt som har dimensjon (f.eks. \unit{\metre\per\second} eller \unit{\newton\per\coulomb}) er enhetsvektoren dimensjonsløs. Vanligvis bruker vi enhetsvektorer som peker i retningene til aksene i koordinatsystemet vårt, f.eks. i $x$-, $y$-, og $z$-retning. Dette blir diskutert i mer detalj nedenfor. Noen ganger ønsker vi imidlertid å bruke en enhetsvektor som peker i samme retning som en vilkårlig vektor. Hvis vi for eksempel har en posisjonsvektor $\vec{r}$ kan det noen ganger være nyttig å skrive den som 
 \begin{equation}
 	\vec{r} = r \hat{r}
 	\label{eq:vektorer:r}
@@ -24,17 +24,17 @@ der $r$ er lengden av vektoren, altså $r = |\vec{r}|$ og $\hat{r}$ er en enhets
 \end{displaymath}
 
 \subsection{Enhetsvektorer i et kartesisk koordinatsystem}
-Vi ser nå på et vanlig kartesisk koordinatsystem, altså et koordinatsystem som består av en $x$-, $y-$ og $z$-akse som står normalt på hverandre. Vi vet da at enhver vektor kan dekomponeres i $x$-, $y$- og $z$-komponenter. For eksempel kan vektoren $\vec{r}$ skrives som $(r_x, r_y, r_z)$ der vi har listet opp hver enkelt komponent. Ofte er det nyttigere å bruke en notasjon der vi multipliserer hver komponent med enhetsvektoren som går i den aktuelle retningen:
+Vi ser nå på et vanlig kartesisk koordinatsystem, altså et koordinatsystem som består av en $x$-, $y$- og $z$-akse som står normalt på hverandre. Vi vet da at enhver vektor kan dekomponeres i $x$-, $y$- og $z$-komponenter. For eksempel kan vektoren $\vec{r}$ skrives som $(r_x, r_y, r_z)$ der vi har listet opp hver enkelt komponent. Ofte er det nyttigere å bruke en notasjon der vi multipliserer hver komponent med enhetsvektoren som går i den aktuelle retningen:
 \begin{displaymath}
 \begin{aligned}
-	\vec{r} &= r_x\hat{\i} + r_y\hat{\j} + r_z\hat{k} \\
+	\vec{r} &= r_x\hat{\imath} + r_y\hat{\jmath} + r_z\hat{k} \\
 	&= r_x\ex + r_y\ey + r_z\ez.
 \end{aligned}
 \end{displaymath}
 Den eneste forskjellen på de to linjene her er at det er brukt uliknotasjon for enhetsvektorene. Begge notasjonene er i vanlig bruk, så det er nødvendig å kjennet til begge. I denne teksten velger jeg å bruke $\ex, \ey, \ez$ fordi notasjonen viser eksplisitt hvilken retning hver enhetsvektor peker, og fordi den er helt tilsvarende den mest brukte notasjonen for sylinder- og sfæriske koordinater.
 
 Det er nyttig å kjenne resultatet av prikk- og kryssprodukt mellom de ulike enhetsvektorene, fordi det er da enkelt å regne ut prikk- eller kryssprodukt mellom to vilkårlige vektorer som er uttrykt ved hjelp av enhetsvektorene. Siden alle enhetsvektorene har lengde 1 og står normalt på hverandre er prikk-produktet svært enkelt:
-\begin{displaymath}
+\begin{equation}
 	\hat{e}_i \cdot \hat{e}_j = 
 	\left\{
 		\begin{aligned}
@@ -43,17 +43,17 @@ Det er nyttig å kjenne resultatet av prikk- og kryssprodukt mellom de ulike enh
 		\end{aligned}
 	\right.
 	\label{eq:vektor:prikkprodukt}
-\end{displaymath}
+\end{equation}
 der $i$ og $j$ kan være enten $x, y$ eller $z$. Kryssproduktet mellom enhetsvektorene er litt mer komplisert, men kan relativt enkelt finnes ved hjelp av høyrehåndsregelen. Siden alle enhetsvektorene har lengde 1 og står normalt på hverandre blir også kryssproduktet en vektor med lengde 1, bortsett fra hvis vi tar kryssprodukt av en enhetsvektor med seg selv---da får vi 0.
-\begin{displaymath}
+\begin{equation}
 \begin{aligned}
 	\ex\times\ex &= \ey\times\ey = \ez\times\ez = 0 \\
 	\ex \times \ey & = \ez \\
 	\ex \times \ez & = -\ey \\
 	\ey \times \ez &= \ex 
-	\label{eq:vektor:kryssprodukt}
 \end{aligned}
-\end{displaymath}
+\label{eq:vektor:kryssprodukt}
+\end{equation}
 Hvis enhetsvektorene kommer i annen rekkefølge bruker vi den generelle regelen for kryssprodukt som gjelder for alle vektorer, inkludert enhetsvektorer, 
 \begin{displaymath}
 	\vec{a}\times\vec{b} = -\vec{b}\times\vec{a}

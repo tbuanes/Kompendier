@@ -35,11 +35,11 @@ En rekke størrelser og enheter man ofte treffer på i fysikk-oppgaver er listet
 \hline
 \textbf{Størrelse} & \textbf{Symbol} & \textbf{Enhet} & \textbf{Navn på enhet} \\
 \hline
-Posisjon & $\vec{x}, \vec{r}$ & 1~m & Meter \\
-Hastighet & $\vec{v}$ &  1~m/s & \\
+Posisjon & $\vec{x}, \vec{r}$ & \qty{1}{\metre} & Meter \\
+Hastighet & $\vec{v}$ & \qty{1}{\metre\per\second} & \\
 Akselerasjon & $\vec{a}$ & $\qty{1}{\metre\per\second\squared}$ & \\
 \hline
-Masse  & $m$ & 1~kg & Kilogram \\
+Masse  & $m$ & \qty{1}{\kilogram} & Kilogram \\
 Massetetthet, masse per volum & $\rho$ & $\qty{1}{\kilogram\per\metre\cubed}$ & \\
 \hline
 Energi & $E, K, U$ & $\qty{1}{\joule} = \qty{1}{\newton\metre} = \qty{1}{\kilogram\metre\squared\per\second\squared}$ & Joule \\
@@ -277,14 +277,14 @@ punkt? Måten spørsmålet ble stilt på her minner om slik man vanligvis introd
 endring over en liten avstand, og så over en enda mindre avstand og så videre. Men hva har derivasjon med dimensjoner og dimensjonsanalyse 
 å gjøre? Dersom vi skriver derivasjonen med Leibniz-notasjonen blir vi brakt på sporet,
 \begin{displaymath}
-	\frac{\d}{\d x}E_p(x).
+	\frac{\dd}{\dd x}E_p(x).
 \end{displaymath}
-Derivasjonsoperatoren antyder en brøk med en ``lengde'' ($\d x$) i nevneren. Selv om derivasjonsoperatoren strengt tatt ikke er en brøk
- er analogien lik nok til at konklusjonen er riktig: $\frac{\d}{\d x}$ har dimensjon $L^{-1}$, og dermed har $\frac{\d}{\d x}E_p(x)$ 
+Derivasjonsoperatoren antyder en brøk med en ``lengde'' ($\dd x$) i nevneren. Selv om derivasjonsoperatoren strengt tatt ikke er en brøk
+ er analogien lik nok til at konklusjonen er riktig: $\frac{\dd}{\dd x}$ har dimensjon $L^{-1}$, og dermed har $\frac{\dd}{\dd x}E_p(x)$ 
  riktig dimensjon til å være en kraft. Som vanlig gir ikke dimensjonsanalyse den fullstendige konklusjonen -- i dette tilfellet er det 
  en faktor $-1$ som mangler slik at uttrykket vi er ute etter er
 \begin{displaymath}
-	F = -\frac{\d}{\d x}E_p(x).
+	F = -\frac{\dd}{\dd x}E_p(x).
 \end{displaymath}
 
 \begin{texample}
@@ -293,7 +293,7 @@ kloss som ligger inntil den.}
 
 Fra diskusjonen ovenfor har vi sett at vi må derivere uttrykket for den potensielle energien for å finne kraften,
 \begin{displaymath}
-	F = -\frac{\d}{\d x}\left(\frac12kx^2\right) = -kx.
+	F = -\frac{\dd}{\dd x}\left(\frac12kx^2\right) = -kx.
 \end{displaymath}
 Vi ser at vi ender opp med det kjente uttrykket for kraften fra en spent fjær.
 \end{texample}

@@ -12,7 +12,7 @@
 \usepackage{wasysym}
 \usepackage{multirow,tabularx}
 \usepackage{pdflscape}
-\def\d{\ensuremath{\text{d}}}
+\newcommand{\dd}{\ensuremath{\text{d}}}
 \def\half{\ensuremath{\frac{1}{2}}}
 \def\ivec{\ensuremath{\,\hat{\i}}}
 \def\jvec{\ensuremath{\,\hat{\j}}}
@@ -39,7 +39,7 @@ Vinkelhastighet & Angular velocity & $\vec{\omega}$ & \unit{\radian\per\second} 
 Vinkelfart & Angular speed & $\omega$ & \unit{\radian\per\second} & Størrelsen av $\vec{\omega}$ \\
 Vinkelakselerasjon & Angular acceleration & $\vec{\alpha}$ & \unit{\radian\per\second\squared} & \\
 \hline
-Masse & Mass & $\mathrm{m, M}$ & \unit{\kilogram} & \\
+Masse & Mass & $m, M$ & \unit{\kilogram} & \\
 Massetetthet & (Mass) density & $\rho$ & \unit{\kilogram\per\metre\cubed} & \\
 Treghetsmoment & Moment of inertia & $I$ & \unit{\kilogram\metre\squared} & \\
 \hline
@@ -51,13 +51,13 @@ Kraftmoment & Torque & $\vec{\tau}$ & \unit{\newton\metre} & \parbox{6 cm}{Selv 
 Kinetisk energi & Kinetic energy & $E_k, K$ & $\unit{\joule} = \unit{\newton\metre} = \unit{\kilogram\metre\squared\per\second\squared}$ & \\
 Potensiell energi & Potential energy & $E_p, U$ & $\unit{\joule} = \unit{\newton\metre} = \unit{\kilogram\metre\squared\per\second\squared}$ & \\
 Arbeid & Work & $W$ & $\unit{\joule} = \unit{\newton\metre} = \unit{\kilogram\metre\squared\per\second\squared}$ & Arbeid er energi som krefter overfører. \\
-Effekt & Power & $P$ & $\unit{\watt} = \unit{\joule\per\second}$ & Arbeid per tid, $P = \frac{\d W}{d t}$\\
+Effekt & Power & $P$ & $\unit{\watt} = \unit{\joule\per\second}$ & Arbeid per tid, $P = \frac{\dd W}{\dd t}$\\
 Bevegelsesmengde & Momentum & $\vec{p}$ & $\unit{\kilogram\metre\per\second} = \unit{\newton\second}$ &  $\vec{p} = m\vec{v}$ \\
 Spinn, drivmoment & Angular momentum & $\vec{L}$ & \unit{\kilogram\metre\squared\per\second} & \\
 \hline
-Trykk & Pressure & p & $\unit{\pascal} = \unit{\newton\per\metre\squared}$ & \\
+Trykk & Pressure & $p$ & $\unit{\pascal} = \unit{\newton\per\metre\squared}$ & \\
 Oppdrift & Buoyancy & & & \\
-Oppdriftskraft & Buoyant force & & N & \\
+Oppdriftskraft & Buoyant force & & \unit{\newton} & \\
 \hline
 \end{tabular}
 \end{table}
@@ -69,10 +69,10 @@ Norsk navn & Engelsk navn & \parbox{1.5 cm}{Vanlig(e) symbol} & Enhet & Kommenta
 \hline
 \hline
 Varme & Heat & $Q$ & \unit{\joule} & \parbox{6cm}{Varme er termisk energi som overføres mellom to objekter.}\\
-Varmekapasitet & Heat capacity & C & $\unit{\joule\per\kilogram\per\kelvin}, \unit{\joule\per\mole\per\kelvin}$ & \\
+Varmekapasitet & Heat capacity & $C$ & $\unit{\joule\per\kilogram\per\kelvin}, \unit{\joule\per\mole\per\kelvin}$ & \\
 Smeltevarme & Heat of fusion, enthalpy & $L_f$ & \unit{\joule\per\kilogram} & \\
 Fordampingsvarme & Heat of vaporization, enthalpy & $L_v$ & \unit{\joule\per\kilogram} & \\
-Varmeledning & Conduction & H & \unit{\joule\per\second} & \\
+Varmeledning & Conduction & $H$ & \unit{\joule\per\second} & \\
 Tilstandsligning & Equation of state & & & \\
 
 \hline
