@@ -8,13 +8,11 @@
 \DeclareSIUnit\poundforce{lbf}
 \DeclareSIUnit\atomicmassunit{u}
 \DeclareSIUnit\watthour{Wh}
-\usepackage{color}
 \usepackage{icomma}
 \usepackage{wrapfig}
 \usepackage{caption}
 \usepackage{cancel}
-\usepackage{hyperref}
-\def\d{\ensuremath{\mathrm{d}}}
+\newcommand{\dd}{\ensuremath{\mathrm{d}}}
 \def\ex{\ensuremath{\hat{e}_x}}
 \def\ey{\ensuremath{\hat{e}_y}}
 \def\ez{\ensuremath{\hat{e}_z}}
@@ -34,7 +32,8 @@ myexample/.style={
   colframe=black,
   fonttitle=\scshape,
   titlerule=0pt,
-  title={\refstepcounter{exa}Eksempel~\theexa},
+  code={\refstepcounter{exa}},
+  title={Eksempel~\theexa},
   title style={fill=blue!40!white},
   coltitle=black,
   drop shadow,
@@ -110,8 +109,7 @@ mysummary/.style={
 \newtcolorbox{tproof}{myproof}
 \newtcolorbox{tdef}{mydef}
 \newtcolorbox{tsummary}{mysummary}
-
-
+\usepackage{hyperref}
 
 \begin{document}
 \tableofcontents

@@ -17,7 +17,7 @@ Merk at hvis du får svaret $\qty{238}{\metre}$ og kun skal ha med to sifre må 
 Noen ganger er ikke tommelfingerregelen om antall signifikante sifre tilstrekkelig. For eksempel må usikkerhet behandles skikkelig hvis man skriver en vitenskaplig artikkel eller en teknisk rapport. Også i labøvinger er det vanlig å kreve at usikkerheten behandles på en ordentlig måte. 
 
 \subsection{Ulike typer usikkerhet}
-Det er vanlig å klassifisere måleusikkerhet i to kategorier: systematisk og statistisk. Den systematiske usikkerheten er direkte knyttet til måleinstrumentet eller metoden, og vil typisk gi feil i samme retning---altså for stor eller for liten verdi---hver gang dersom målingen gjentas. Et eksempel finner vi dersom vi skal måle bredden av en planke ved hjelp av en linjal. Den korrekte bredden finner vi dersom linjalen er plassert perfekt i $90\circ$ vinkel over planken. Dersom vinkelen ikke er helt riktig vil vi ende opp med å måle en bredde som er for stor, men det er ingen vinkel som gir for liten bredde. 
+Det er vanlig å klassifisere måleusikkerhet i to kategorier: systematisk og statistisk. Den systematiske usikkerheten er direkte knyttet til måleinstrumentet eller metoden, og vil typisk gi feil i samme retning---altså for stor eller for liten verdi---hver gang dersom målingen gjentas. Et eksempel finner vi dersom vi skal måle bredden av en planke ved hjelp av en linjal. Den korrekte bredden finner vi dersom linjalen er plassert perfekt i \ang{90} vinkel over planken. Dersom vinkelen ikke er helt riktig vil vi ende opp med å måle en bredde som er for stor, men det er ingen vinkel som gir for liten bredde. 
 
 Statistisk usikkerhet beskriver det at enhver måling som forsøker å gå til grensen av nøyaktigheten som er mulig å oppnå med det aktuelle måle\-instrumentet alltid vil ha en viss variabilitet som typisk fordeler seg tilfeldig til begge sider av den sanne verdien. I de fleste tilfeller vil denne variasjonen beskrives godt som en gaussisk/standard-fordeling. 
 
@@ -42,7 +42,8 @@ Siden den relative usikkerheten er et forholdstall har den ingen dimensjon, men 
 Det er ingen egentlige regler for når man skal bruke absolutt og når man skal bruke relativ usikkerhet, men det er mulig å gi noen tommelfingerregler. Hvis man har en enkelt størrelse oppgitt med usikkerhet, er det som regel den absolutte usikkerheten som er enklest å tolke. Dersom man derimot har behov for å sammenligne usikkerheten til målinger av størrelser med ulik benevning er det meningsløst å sammenligne absolutt usikkerhet (hva er størst usikkerhet, $\pm \qty{3}{\centi\metre}$ eller $\pm \qty{2}{\degreeCelsius}$?). Derimot kan en slik sammenligning gjøres meningsfull ved å bruke relativ usikkerhet.
 
 \begin{texample}
-{\bf
+\label{eks:usikkerhet:gass}
+\textbf{
 Vi har $n=\qty{0,022 +- 0,001}{\mole}$ av en ideell gass i en beholder med volum $V = \qty{5,00 +- 0,01e-4}{\metre\cubed}$. Vi måler trykket til å være $p=\qty{1,035 +- 0,011e5}{\pascal}$ og ønsker å regne ut temperaturen fra disse måledataene. Dersom vi vil øke presisjonen i sluttsvaret, hvilken av de tre målingene har vi størst nytte av å forbedre?} \\
 
 Siden størrelsene har ulik enhet forteller sammenligning av de absolutte usikkerhetene oss ingenting. Vi regner derfor ut relative usikkerheter og sammenligner dem i stedet:
@@ -95,7 +96,7 @@ Standardavviket er et mål på hvor stor spredningen i de individuelle måleresu
 Vi ser at standardfeilen, i motsetning til standardavviket, kan forventes å bli mindre og mindre jo flere målinger vi gjør---nettopp slik vi burde forvente.
 
 \begin{texample}
-	{\bf	
+	\textbf{
 	Vi måler svingetiden til en pendel fem ganger og får følgende resultater 
 	\begin{center}
 	\begin{tabular}{|l|c|c|c|c|c|}
@@ -151,12 +152,12 @@ $f(a,b) = a\cdot b,
 \subsubsection*{Multiplikasjon med et tall uten usikkerhet}
 $f(a) = 2a, \quad \sigma_f = 2\sigma_a$
 \subsubsection*{Divisjon}
-$f(a,b) = \frac{a}{b}, \quad 
+$f(a,b) = \frac{a}{b},
 \quad  \frac{\sigma_f}{f}= \sqrt{\left(\frac{\sigma_a}{a}\right)^2 + \left(\frac{\sigma_b}{b}\right)^2}$\\
 På samme måte som subtraksjon vil også divisjon kunne blåse opp den relative usikkerheten.
 
 \begin{texample}
-{\bf Vi ser på gassbeholderen fra Eksempel 1 og ønsker å regne ut temperaturen med usikkerhet.}\\
+\textbf{Vi ser på gassbeholderen fra Eksempel \ref{eks:usikkerhet:gass} og ønsker å regne ut temperaturen med usikkerhet.}\\
 
 Siden vi har en ideell gass kan vi bruke $pV = nRT$ og løse med hensyn på temperaturen:
 \begin{displaymath}
