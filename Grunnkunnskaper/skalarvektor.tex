@@ -123,7 +123,47 @@ peker oppover øker vinkelen \emph{mot} klokken. Vi kan nå uttrykke en vilkårl
 	\vec{a} = a_r\er + a_\theta\eth + a_z\ez.
 \end{displaymath}
 
-Siden retningen til $\er$ og $\eth$ varierer fra punkt til punkt vil de påvirkes av derivasjon. ...
+Det kan også være nyttig å skrive enhetsvektorene i sylinderkoordinater ved hjelp av enhetsvektorene i kartesiske koordinater. Konvensjonen er
+å la $\theta = 0$ peke i $x$-retning, og at $\theta$ øker mot klokken. Vi finner da
+\begin{align*}
+	\er &= \cos\theta\ex + \sin\theta\ey \\
+	\eth &= -\sin\theta\ex + \cos\theta\ey  \\
+	\ez &= \ez
+\end{align*}
+Siden retningen til $\er$ og $\eth$ varierer fra punkt til punkt vil de påvirkes av derivasjon. Spesifikt finner vi at
+\begin{align*}
+	\frac{\mathrm{d}\er}{\mathrm{d}\theta} &= \eth \\
+	\frac{\mathrm{d}\eth}{\mathrm{d}\theta} &= -\er \\
+	\frac{\mathrm{d}\ez}{\mathrm{d}\theta} &= 0
+\end{align*}
 
 
 \subsection{Enhetsvektorer i sfæriske koordinater}
+Et tredje koordinatsystem som ofte brukes er sfæriske koordinater. Dette er et koordinatsystem som passer godt til beskrivelser av bevegelser 
+som skjer under påvirkning av sentralkraft, som for eksempel planeters bevegelser rundt solen. Definisjonen ligner på definisjonen av sylinderkoordinater, 
+men vi trenger nå \'en avstand og to vinkler for å definere koordinatsystemet:
+\begin{itemize}
+	\item koordinaten $r$ beskriver avstanden fra origo
+	\item koordinaten $\theta$ beskriver vinkelen mellom forbindelseslinjen mellom origo og punktet vi ser på og $z$-aksen. 
+	Denne vinkelen kalles ofte \emph{polvinkelen}.
+	\item koordinaten $\phi$ beskriver vinkelen mellom forbindelseslinjen mellom origo og punktet vi ser på og $x$-aksen.
+	Denne vinkelen kalles ofte \emph{azimutvinkelen}.
+\end{itemize}
+På samme måte som for sylinderkoordinatene definerer vi enhetsvektorer $\er, \eth$ og $\ephi$ som relateres til de kartesiske enhetsvektorene som
+\begin{align*}
+	\er &= \sin\theta\cos\phi\ex + \sin\theta\sin\phi\ey + \cos\theta\ez \\
+	\eth &= \cos\theta\cos\phi\ex + \cos\theta\sin\phi\ey - \sin\theta\ez \\
+	\ephi &= -\sin\phi\ex + \cos\phi\ey
+\end{align*}
+Ved derivasjon med hensyn på $\theta$ finner vi at
+\begin{align*}
+	\frac{\mathrm{d}\er}{\mathrm{d}\theta} &= \eth \\
+	\frac{\mathrm{d}\eth}{\mathrm{d}\theta} &= -\er \\
+	\frac{\mathrm{d}\ephi}{\mathrm{d}\theta} &= 0
+\end{align*}
+og ved derivasjon med hensyn på $\phi$ finner vi at
+\begin{align*}
+	\frac{\mathrm{d}\er}{\mathrm{d}\phi} &= \sin\theta\ephi \\
+	\frac{\mathrm{d}\eth}{\mathrm{d}\phi} &= \cos\theta\ephi \\
+	\frac{\mathrm{d}\ephi}{\mathrm{d}\phi} &= -\sin\theta\er - \cos\theta\eth
+\end{align*}
