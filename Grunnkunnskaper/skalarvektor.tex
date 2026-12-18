@@ -146,14 +146,14 @@ men vi trenger nå \'en avstand og to vinkler for å definere koordinatsystemet:
 	\item koordinaten $r$ beskriver avstanden fra origo
 	\item koordinaten $\theta$ beskriver vinkelen mellom forbindelseslinjen mellom origo og punktet vi ser på og $z$-aksen. 
 	Denne vinkelen kalles ofte \emph{polvinkelen}.
-	\item koordinaten $\phi$ beskriver vinkelen mellom forbindelseslinjen mellom origo og punktet vi ser på og $x$-aksen.
+	\item koordinaten $\varphi$ beskriver vinkelen mellom forbindelseslinjen mellom origo og punktet vi ser på og $x$-aksen.
 	Denne vinkelen kalles ofte \emph{azimutvinkelen}.
 \end{itemize}
 På samme måte som for sylinderkoordinatene definerer vi enhetsvektorer $\er, \eth$ og $\ephi$ som relateres til de kartesiske enhetsvektorene som
 \begin{align*}
-	\er &= \sin\theta\cos\phi\ex + \sin\theta\sin\phi\ey + \cos\theta\ez \\
-	\eth &= \cos\theta\cos\phi\ex + \cos\theta\sin\phi\ey - \sin\theta\ez \\
-	\ephi &= -\sin\phi\ex + \cos\phi\ey
+	\er &= \sin\theta\cos\varphi\ex + \sin\theta\sin\varphi\ey + \cos\theta\ez \\
+	\eth &= \cos\theta\cos\varphi\ex + \cos\theta\sin\varphi\ey - \sin\theta\ez \\
+	\ephi &= -\sin\varphi\ex + \cos\varphi\ey
 \end{align*}
 Ved derivasjon med hensyn på $\theta$ finner vi at
 \begin{align*}
@@ -161,9 +161,9 @@ Ved derivasjon med hensyn på $\theta$ finner vi at
 	\frac{\mathrm{d}\eth}{\mathrm{d}\theta} &= -\er \\
 	\frac{\mathrm{d}\ephi}{\mathrm{d}\theta} &= 0
 \end{align*}
-og ved derivasjon med hensyn på $\phi$ finner vi at
+og ved derivasjon med hensyn på $\varphi$ finner vi at
 \begin{align*}
-	\frac{\mathrm{d}\er}{\mathrm{d}\phi} &= \sin\theta\ephi \\
-	\frac{\mathrm{d}\eth}{\mathrm{d}\phi} &= \cos\theta\ephi \\
-	\frac{\mathrm{d}\ephi}{\mathrm{d}\phi} &= -\sin\theta\er - \cos\theta\eth
+	\frac{\mathrm{d}\er}{\mathrm{d}\varphi} &= \sin\theta\ephi \\
+	\frac{\mathrm{d}\eth}{\mathrm{d}\varphi} &= \cos\theta\ephi \\
+	\frac{\mathrm{d}\ephi}{\mathrm{d}\varphi} &= -\sin\theta\er - \cos\theta\eth
 \end{align*}
