@@ -3,7 +3,7 @@ I motsetning til i matematikk der vi som regel kan anta at vi har eksakt kjennsk
 kjennskap til størrelsen med en viss presisjon. Dette skyldes at fysiske størrelser har opphav i målinger og der kan vi aldri ha uendelig presisjon. 
 Skal vi gjøre ting helt korrekt skal størrelsen oppgis sammen med dens estimerte usikkerhet.\footnote{Heller ikke usikkerheten er eksakt bestemt, 
 men det er som regel mulig å estimere denne på en systematisk måte.} For eksempel kan en lengde oppgis som $x=\qty{1,03 +- 0,02}{\metre}$. Dette 
-betyr det beste estimatet vi har på lengden er $x = \qty{1,03}{\metre}$. Usikkerheten $\pm\qty{0,02}{\metre}$ betyr at vi mener å vite at hvis 
+betyr at det beste estimatet vi har på lengden er $x = \qty{1,03}{\metre}$. Usikkerheten $\pm\qty{0,02}{\metre}$ betyr at vi mener å vite at hvis 
 denne lengden blir målt mange ganger vil flesteparten\footnote{Det vanligste er å bruke en definisjon av usikkerheten som gjør at 68\% at målingene 
 skal havne innenfor intervallet definert av usikkerheten.} av målingene skal vise mellom $x=\qty{1,01}{\metre}$ og $x=\qty{1,05}{\metre}$. 
 
@@ -24,14 +24,20 @@ Merk at hvis du får svaret $\qty{238}{\metre}$ og kun skal ha med to sifre må 
 
 
 \section{Estimering av usikkerhet}
-Noen ganger er ikke tommelfingerregelen om antall signifikante sifre tilstrekkelig. For eksempel må usikkerhet behandles skikkelig hvis man skriver en vitenskaplig artikkel eller en teknisk rapport. Også i labøvinger er det vanlig å kreve at usikkerheten behandles på en ordentlig måte. 
+Noen ganger er ikke tommelfingerregelen om antall signifikante sifre tilstrekkelig. For eksempel må usikkerhet behandles skikkelig hvis man skriver en 
+vitenskapelig artikkel eller en teknisk rapport. Også i labøvinger er det vanlig å kreve at usikkerheten behandles på en ordentlig måte. 
 
 \subsection{Ulike typer usikkerhet}
 Det er vanlig å klassifisere måleusikkerhet i to kategorier: systematisk og statistisk. Den systematiske usikkerheten er direkte knyttet til måleinstrumentet eller metoden, og vil typisk gi feil i samme retning---altså for stor eller for liten verdi---hver gang dersom målingen gjentas. Et eksempel finner vi dersom vi skal måle bredden av en planke ved hjelp av en linjal. Den korrekte bredden finner vi dersom linjalen er plassert perfekt i \ang{90} vinkel over planken. Dersom vinkelen ikke er helt riktig vil vi ende opp med å måle en bredde som er for stor, men det er ingen vinkel som gir for liten bredde. 
 
 Statistisk usikkerhet beskriver det at enhver måling som forsøker å gå til grensen av nøyaktigheten som er mulig å oppnå med det aktuelle måle\-instrumentet alltid vil ha en viss variabilitet som typisk fordeler seg tilfeldig til begge sider av den sanne verdien. I de fleste tilfeller vil denne variasjonen beskrives godt som en gaussisk/standard-fordeling. 
 
-Forholdet mellom systematisk og statistisk usikkerhet kan belyses ved å se på forskjellen mellom \emph{presisjon} og \emph{nøyaktighet} som er illustrert i figur \ref{fig:usikkerhet:presisjon}. Presisjon beskriver hvor godt gjentatte målinger stemmer overens med hverandre, slik at god presisjon henger sammen med en liten statistisk usikkerhet. Nøyaktighet beskriver hvor godt gjennomsnittet av mange målinger treffer den sanne verdien som vi prøver å finne ved hjelp av målingene. Nøyaktighet er derfor knyttet til systematisk usikkerhet. Som figuren viser kan vi ha f.eks. god nøyaktighet, men samtidig dårlig presisjon. Ideellt sett vil vi gjøre både nøyaktigheten og presisjonen så god som mulig, men det har liten verdi å gjøre den ene veldig god dersom den andre er dårlig.
+Forholdet mellom systematisk og statistisk usikkerhet kan belyses ved å se på forskjellen mellom \emph{presisjon} og \emph{nøyaktighet} som er 
+illustrert i figur \ref{fig:usikkerhet:presisjon}. Presisjon beskriver hvor godt gjentatte målinger stemmer overens med hverandre, slik at god 
+presisjon henger sammen med en liten statistisk usikkerhet. Nøyaktighet beskriver hvor godt gjennomsnittet av mange målinger treffer den sanne 
+verdien som vi prøver å finne ved hjelp av målingene. Nøyaktighet er derfor knyttet til systematisk usikkerhet. Som figuren viser kan vi ha f.eks. 
+god nøyaktighet, men samtidig dårlig presisjon. Ideelt sett vil vi gjøre både nøyaktigheten og presisjonen så god som mulig, men det har liten 
+verdi å gjøre den ene veldig god dersom den andre er dårlig.
 
 \begin{figure}[htp]
 	\begin{center}
@@ -43,7 +49,10 @@ Forholdet mellom systematisk og statistisk usikkerhet kan belyses ved å se på 
 
 
 \subsection{Absolutt og relativ usikkerhet}
-Avhengig av sammenhengen brukes to ulike måter å oppgi usikkerheten på: absolutt og relativ usikkerhet. Begge deler uttrykker det samme, det er bare ulike måter å presentere informasjonen på. Dersom vi har en lengde oppgitt som $x=\qty{1,03 +- 0,02}{\metre}$ da omtaler vi størrelsen $\sigma_x = \qty{0,02}{\metre}$ den \emph{absolutte usikkerheten}. Denne har alltid samme enheter som størrelsen selv. Dersom vi er mer interessert i hvor stor usikkerheten er sammenlignet med den målte størrelsen selv gir vi heller den \emph{relative usikkerheten}: 
+Avhengig av sammenhengen brukes to ulike måter å oppgi usikkerheten på: absolutt og relativ usikkerhet. Begge deler uttrykker det samme, 
+det er bare ulike måter å presentere informasjonen på. Dersom vi har en lengde oppgitt som $x=\qty{1,03 +- 0,02}{\metre}$ omtaler vi 
+størrelsen $\sigma_x = \qty{0,02}{\metre}$ som den \emph{absolutte usikkerheten}. Denne har alltid samme enhet som størrelsen selv. Dersom vi er 
+mer interessert i hvor stor usikkerheten er sammenlignet med den målte størrelsen selv gir vi heller den \emph{relative usikkerheten}: 
 \begin{displaymath}
 	\frac{\sigma_x}{x} = \frac{\qty{0,02}{\metre}}{\qty{1,03}{\metre}} = 0,019 = 1,9\%
 \end{displaymath}
@@ -68,7 +77,10 @@ Mer om å kombinere ulike usikkerheter blir beskrevet i avsnitt \ref{sec:usikker
 \end{texample}
 
 \subsection{Finne statistisk usikkerhet fra måledata}
-For å ha grunnlag for å vurdere den statistiske usikkerheten til en måling er vi avhengig av å gjøre gjentatte målinger og se på spredningen av de ulike måleresultatene. Det beste estimatet\footnote{Vi antar nå at den systematiske usikkerheten er så liten av vi ikke trenger å ta hensyn til den for å forenkle diskusjonen.} av den sanne verdien til størrelsen vi ønsker å måle finner vi ved å regne ut gjennomsnittet av alle målingene våre:
+For å ha grunnlag for å vurdere den statistiske usikkerheten til en måling er vi avhengig av å gjøre gjentatte målinger og se på spredningen av 
+de ulike måleresultatene. Det beste estimatet\footnote{Vi antar nå at den systematiske usikkerheten er så liten at vi ikke trenger å ta hensyn 
+til den for å forenkle diskusjonen.} av den sanne verdien til størrelsen vi ønsker å måle finner vi ved å regne ut gjennomsnittet av alle 
+målingene våre:
 \begin{equation}
 	\bar{x} = \frac{1}{n}\left(x_1 + x_2 +\ldots + x_n\right) = \frac{1}{n}\sum_{i=1}^n x_i
 \end{equation}
@@ -82,7 +94,7 @@ Dette er noe mindre intuitivt enn gjennomsnittet, så det fortjener noen komment
  (hadde vi tatt gjennomsnittet av $x_i-\bar{x}x$ ville resultatet alltid blitt null). Kvadratroten er nødvendig for at $\sigma$ skal få samme enhet som 
  $\bar{x}$---altså f.eks. \unit{\metre} og ikke \unit{\metre\squared} når vi snakker om lengdemåling. Hvorfor formelen sier at vi skal dele på $n-1$ 
  i stedet for $n$ (antall målinger) er igjen en for lang diskusjon, men man kan få en viss forståelse for dette ved å tenke på hvordan 
- tilfellet er dersom vi bare har \'en måling. Da har vi en viss ide om hva den sanne verdien er, men vi har ingen informasjon om hvor presis 
+ tilfellet er dersom vi bare har \'en måling. Da har vi en viss id\'e om hva den sanne verdien er, men vi har ingen informasjon om hvor presis 
  informasjonen vår er. Først når vi har gjort måling nummer to kan vi si noe om presisjonen. Dette gjenspeiler formelen ved at $n=1$ gjør at vi
   deler på null og dermed ikke kan regne ut noe tall for spredningen.
 
@@ -135,7 +147,9 @@ Vi ser at standardfeilen, i motsetning til standardavviket, kan forventes å bli
 
 \subsection{Propagering av usikkerhet}
 \label{sec:usikkerhet:propagering}
-Ofte er det ikke størrelsen vi måler direkte vi er interesset i, men derimot en størrelse vi beregner på bakgrunn av flere målte størrelser. Vi må derfor vite hvordan vi med å starte med usikkerheten til de målte størrelsene kan finne usikkerheten til det beregnede resultatet. Å gjøre dette helt generelt er komplisert, så vi vil her gjøre to antakelser som forenkler problemet:
+Ofte er det ikke størrelsen vi måler direkte vi er interesset i, men derimot en størrelse vi beregner på bakgrunn av flere målte størrelser. 
+Vi må derfor vite hvordan vi fra å starte med usikkerheten til de målte størrelsene kan finne usikkerheten til det beregnede resultatet. 
+Å gjøre dette helt generelt er komplisert, så vi vil her gjøre to antakelser som forenkler problemet:
 \begin{itemize}
 \item
 Usikkerheten til alle variablene er ukorrelerte\footnote{Dersom usikkerhetene er korrelerte er det fremdeles mulig å propagere usikkerheten, men 

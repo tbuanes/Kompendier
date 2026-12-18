@@ -13,12 +13,18 @@ Akkurat som skalarer kan vektorer ha samme verdi og retning i alle punkter i rom
 \end{itemize}
 
 \section{Enhetsvektorer}
-Når vi jobber med vektorstørrelser er det ofte nyttig å introdusere en eller flere \emph{enhetsvektorer}. En enhetsvektor er ganske enkelt en vektor med lengde 1, og nytten av den er at den peker i en bestemt retning. Mer at selv når vi jobber med vektorfelt som har dimensjon (f.eks. \unit{\metre\per\second} eller \unit{\newton\per\coulomb}) er enhetsvektoren dimensjonsløs. Vanligvis bruker vi enhetsvektorer som peker i retningene til aksene i koordinatsystemet vårt, f.eks. i $x$-, $y$-, og $z$-retning. Dette blir diskutert i mer detalj nedenfor. Noen ganger ønsker vi imidlertid å bruke en enhetsvektor som peker i samme retning som en vilkårlig vektor. Hvis vi for eksempel har en posisjonsvektor $\vec{r}$ kan det noen ganger være nyttig å skrive den som 
+Når vi jobber med vektorstørrelser er det ofte nyttig å introdusere en eller flere \emph{enhetsvektorer}. En enhetsvektor er ganske enkelt en 
+vektor med lengde 1, og nytten av den er at den peker i en bestemt retning. Merk at selv når vi jobber med vektorfelt som har dimensjon 
+(f.eks. \unit{\metre\per\second} eller \unit{\newton\per\coulomb}) er enhetsvektoren dimensjonsløs. Vanligvis bruker vi enhetsvektorer som 
+peker i retningene til aksene i koordinatsystemet vårt, f.eks. i $x$-, $y$-, og $z$-retning. Dette blir diskutert i mer detalj nedenfor. Noen 
+ganger ønsker vi imidlertid å bruke en enhetsvektor som peker i samme retning som en vilkårlig vektor. Hvis vi for eksempel har en posisjonsvektor 
+$\vec{r}$ kan det noen ganger være nyttig å skrive den som 
 \begin{equation}
 	\vec{r} = r \hat{r}
 	\label{eq:vektorer:r}
 \end{equation}
-der $r$ er lengden av vektoren, altså $r = |\vec{r}|$ og $\hat{r}$ er en enhetsvektor som peker i samme retning som $\vec{r}$. Ved å se på ligning (\ref{eq:vektorer:r}) finner vi ut at enhetsvektoren kan finnes fra vectoren $\vec{r}$ som
+der $r$ er lengden av vektoren, altså $r = |\vec{r}|$ og $\hat{r}$ er en enhetsvektor som peker i samme retning som $\vec{r}$. Ved å se på 
+ligning (\ref{eq:vektorer:r}) finner vi ut at enhetsvektoren kan finnes fra vektoren $\vec{r}$ som
 \begin{displaymath}
 	\hat{r} = \frac{\vec{r}}{|\vec{r}|}.
 \end{displaymath}
@@ -31,7 +37,9 @@ Vi ser nå på et vanlig kartesisk koordinatsystem, altså et koordinatsystem so
 	&= r_x\ex + r_y\ey + r_z\ez.
 \end{aligned}
 \end{displaymath}
-Den eneste forskjellen på de to linjene her er at det er brukt uliknotasjon for enhetsvektorene. Begge notasjonene er i vanlig bruk, så det er nødvendig å kjennet til begge. I denne teksten velger jeg å bruke $\ex, \ey, \ez$ fordi notasjonen viser eksplisitt hvilken retning hver enhetsvektor peker, og fordi den er helt tilsvarende den mest brukte notasjonen for sylinder- og sfæriske koordinater.
+Den eneste forskjellen på de to linjene her er at det er brukt ulik notasjon for enhetsvektorene. Begge notasjonene er i vanlig bruk, så det 
+er nødvendig å kjennet til begge. I denne teksten velger jeg å bruke $\ex, \ey, \ez$ fordi notasjonen viser eksplisitt hvilken retning 
+hver enhetsvektor peker, og fordi den er helt tilsvarende den mest brukte notasjonen for sylinder- og sfæriske koordinater.
 
 Det er nyttig å kjenne resultatet av prikk- og kryssprodukt mellom de ulike enhetsvektorene, fordi det er da enkelt å regne ut prikk- eller kryssprodukt mellom to vilkårlige vektorer som er uttrykt ved hjelp av enhetsvektorene. Siden alle enhetsvektorene har lengde 1 og står normalt på hverandre er prikk-produktet svært enkelt:
 \begin{equation}
@@ -95,8 +103,8 @@ Vi kan nå bruke relasjonene (\ref{eq:vektor:prikkprodukt}) og (\ref{eq:vektor:k
 \end{displaymath}
 
 \subsection{Enhetsvektorer i sylinderkoordinater}
-Enhver bevegelse \emph{kan} beskrives ved hjelp av kartesiske koordinater, men noen bevegelse vil da se unødvendig komplisert ut. Dette gjelder 
-blant annet sirkelbevegelser og skruebevegelser. Disse bevegelsene beskrivers bedre i sylinderkoordinater. Vi har da
+Enhver bevegelse \emph{kan} beskrives ved hjelp av kartesiske koordinater, men noen bevegelser vil da se unødvendig komplisert ut. Dette gjelder 
+blant annet sirkelbevegelser og skruebevegelser. Disse bevegelsene beskrives bedre i sylinderkoordinater. Vi har da
 \begin{itemize}
 \item
  en koordinat som beskriver avstanden fra sentralaksen til bevegelsen ($z$-aksen). Denne koordinaten kalles ofte $r$.
