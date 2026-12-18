@@ -1,10 +1,19 @@
 \chapter{Enheter og dimensjoner}
-I fysikk har de fleste størrelsene enheter. Enheten er en essensiell del av størrelsen, så hvis  vi oppgir bare tallverdien er ikke størrelsen tilstrekkelig spesifisert. For eksempel er det ikke tilstrekkelig å si at en stav er 1 lang. Da blir det bare gjetting om det er 1 meter, 1 fot eller noe helt annet.\footnote{Mars-sonden Mars Climate Orbiter gikk tapt fordi programvaren ga resultater i pundsekunder (\unit{\poundforce\second}), mens resultatene ble tolket som Newtonsekunder(\unit{\newton\second}) som var det kontrakten mellom NASA og Lockheed hadde spesifisert at skulle brukes.} Når vi regner med størrelser som har enheter er enhetene en del av utregningen, og vi tar de med også i alle mellomregninger.
+I fysikk har de fleste størrelsene enheter. Enheten er en essensiell del av størrelsen, så hvis  vi oppgir bare tallverdien er ikke størrelsen 
+tilstrekkelig spesifisert. For eksempel er det ikke tilstrekkelig å si at en stav er 1 lang. Da blir det bare gjetting om det er 1 meter, 1 fot 
+eller noe helt annet.\footnote{Mars-sonden Mars Climate Orbiter gikk tapt fordi programvaren ga resultater i pundsekunder (\unit{\poundforce\second}), 
+mens resultatene ble tolket som Newtonsekunder(\unit{\newton\second}) som var det kontrakten mellom NASA og Lockheed hadde spesifisert at skulle brukes.} Når vi regner med størrelser som har enheter er enhetene en del av utregningen, og vi tar de med også i alle mellomregninger.
 
-Ved å ta med enheter hele veien gjennom beregningen får vi automatisk en kontroll på om beregningen vi har utført er fornuftig. Hvis vi skal regne ut en energi og ender opp med enhet \unit{\metre\squared\per\second\squared} vet vi at det er noe feil i utregningen. Enhetene kan også hjelpe oss å huske hvordan formlene ser ut. Hvis vi for eksempel husker at vi ut fra en hastighet (\unit{\metre\per\second}) og en tid (\unit{\second}) kan finne avstanden, men ikke hvordan de skal kombineres kan vi straks se dette ut fra enhetene. Den eneste måten å kombinere \unit{\metre\per\second} og \unit{\second} til å gi riktig enhet for lengde (\unit{\metre}) er å multiplisere dem sammen. Altså må vi ha $x = vt$.
+Ved å ta med enheter hele veien gjennom beregningen får vi automatisk en kontroll på om beregningen vi har utført er fornuftig. Hvis vi skal 
+regne ut en energi og ender opp med enhet \unit{\metre\squared\per\second\squared} vet vi at det er noe feil i utregningen. Enhetene kan også 
+hjelpe oss å huske hvordan formlene ser ut. Hvis vi for eksempel husker at vi ut fra en hastighet (\unit{\metre\per\second}) og en tid 
+(\unit{\second}) kan finne avstanden, men ikke hvordan de skal kombineres kan vi straks se dette ut fra enhetene. Den eneste måten å kombinere 
+\unit{\metre\per\second} og \unit{\second} til å gi riktig enhet for lengde (\unit{\metre}) er å multiplisere dem sammen. Altså må vi ha $x = vt$.
 
 \section{SI-systemet}
-Det finnes mange forskjellige enhets-systemer. Det mest brukte er SI-systemet (Système international d'unités). Med noen få unntak er det bare SI-systemet som brukes i vitenskapelig sammenheng. SI-systemet er bygget opp fra syv grunnenheter :
+Det finnes mange forskjellige enhets-systemer. Det mest brukte er SI-systemet (Système international d'unités). I sin opprinnelige versjon var
+SI-systemet basert på et sett med fysiske objekter som representerte grunnenhetene, men i dag er alle grunnenhetene definert ut fra fundamentale
+fysiske konstanter. Med noen få unntak er det bare SI-systemet som brukes i vitenskapelig sammenheng. SI-systemet er bygget opp fra syv grunnenheter :
 \begin{itemize}
 \item Lengde - meter (\unit{\metre})
 \item Masse - kilogram\footnote{Merk at det er kilogram som er grunnenheten, ikke gram.} (\unit{\kilogram})
@@ -14,7 +23,8 @@ Det finnes mange forskjellige enhets-systemer. Det mest brukte er SI-systemet (S
 \item Stoffmengde - mol (\unit{\mole})
 \item Lysstyrke - candela (\unit{\candela})
 \end{itemize}
-Enhetene til alle andre størrelser får man ved å kombinere grunnenhetene. En del kombinasjoner som ofte opptrer har fått egne navn og symbol. En rekke størrelser og enheter man ofte treffer på i fysikk-oppgaver er listet i tabell \ref{tab:enheter:mekanikk}--\ref{tab:enheter:magnetisme}.
+Enhetene til alle andre størrelser får man ved å kombinere grunnenhetene. En del kombinasjoner som ofte opptrer har fått egne navn og symbol. 
+En rekke størrelser og enheter man ofte treffer på i fysikk-oppgaver er listet i tabell \ref{tab:enheter:mekanikk}--\ref{tab:enheter:magnetisme}.
 
 %% Begin tables
 \begin{table}[p]
@@ -105,11 +115,16 @@ Gjensidig induktans & $M$ & \qty{1}{\henry} & \\
 %% End tables
 
 \subsection{SI-prefikser}
-For å forenkle notasjonen bruker man prefikser som representerer tierpotenser til å beskrive størrelser som er mye større eller mye mindre enn grunn-enheten. SI-systemet definerer prefikser for hver tredje tierpotens fra $10^{-30}$ til $10^{30}$ (med unntak av $10^0$). I tillegg er det definert noen ekstra prefikser for små tierpotenser. Oversikt over alle SI-prefiksene er gitt i tabell \ref{tab:enheter:prefiks}.
+For å forenkle notasjonen bruker man prefikser som representerer tierpotenser til å beskrive størrelser som er mye større eller 
+mye mindre enn grunn-enheten. SI-systemet definerer prefikser for hver tredje tierpotens fra $10^{-30}$ til $10^{30}$ (med unntak av $10^0$). 
+I tillegg er det definert noen ekstra prefikser for små tierpotenser. Oversikt over alle SI-prefiksene er gitt i tabell \ref{tab:enheter:prefiks}.
 
-Det skal aldri brukes multiple prefikser, f.eks. er ikke \textmu mm et akseptabelt alternativ til \unit{\nano\metre}. Denne regelen inkluderer kilo i \unit{\kilogram}, selv om det er \unit{\kilogram} og ikke \unit{\gram} som er grunnenheten. Man skriver altså f.eks. \unit{\milli\gram}, ikke \textmu kg.
+Det skal aldri brukes multiple prefikser, f.eks. er ikke \textmu mm et akseptabelt alternativ til \unit{\nano\metre}. Denne regelen 
+inkluderer kilo i \unit{\kilogram}, selv om det er \unit{\kilogram} og ikke \unit{\gram} som er grunnenheten. Man skriver altså f.eks. 
+\unit{\milli\gram}, ikke \textmu kg.
 
-For multippelenheter (kvadrering etc) omfatter potensen også prefikset, det vil si $\qty{1}{\milli\metre\squared} = (\qty{e-3}{\metre})^2 = \qty{e-6}{\metre\squared}$. 
+For multippelenheter (kvadrering etc) omfatter potensen også prefikset, det vil si 
+$\qty{1}{\milli\metre\squared} = (\qty{e-3}{\metre})^2 = \qty{e-6}{\metre\squared}$. 
 
 \begin{table}[tbp]
 \centering
@@ -160,7 +175,9 @@ quetta & Q & $10^{30}$ \\
 
 
 \subsection{Andre enheter}
-Selv om SI-systemet er fullstendig dekkende i den betydning at det definerer alle enheter vi trenger, er det noen andre enheter som også er i hyppig bruk fordi de er så dypt innarbeidet. Disse enhetene har nå sin definisjon fra enheter for tilsvarende størrelser i SI-systemet. De viktigste slike enheter er:
+Selv om SI-systemet er fullstendig dekkende i den betydning at det definerer alle enheter vi trenger, er det noen andre enheter som også er 
+i hyppig bruk fordi de er så dypt innarbeidet. Disse enhetene har nå sin definisjon fra enheter for tilsvarende størrelser i SI-systemet. 
+De viktigste slike enheter er:
 \begin{itemize}
 	\item 	\textbf{Tid}: minutt (\unit{\minute}), time (\unit{\hour})
 	\item \textbf{Vinkelmål}: grad (\unit{\degree}), minutt (\unit{\arcminute}), sekund (\unit{\arcsecond})
@@ -174,9 +191,14 @@ Selv om SI-systemet er fullstendig dekkende i den betydning at det definerer all
 \clearpage
 \section{Dimensjonsanalyse}
 
-La oss vende tilbake til hvordan vi kan bruke enhetene til å kontrollere beregningene våre, men ikke bare det --- vi skal også se at vi ved hjelp av enhetene langt på vei kan gjette oss frem til riktig resultat i en del sammenhenger. Dette kalles dimensjonsanalyse. Eksemplene her begrenser seg til mekanikk --- altså den delen av fysikken som handler om krefter og bevegelse. Da trenger vi bare å ha med oss tre av grunnenhetene: lengde ($L$), masse ($M$) og tid ($T$). I tillegg kommer vi til å trenge et vinkelmål, og der skal vi bruke radianer. Sistnevnte innebærer en liten utfordring for dimensjonsanalysen, så vi venter litt med dette elementet.
+La oss vende tilbake til hvordan vi kan bruke enhetene til å kontrollere beregningene våre, men ikke bare det --- vi skal også se at vi ved hjelp 
+av enhetene langt på vei kan gjette oss frem til riktig resultat i en del sammenhenger. Dette kalles dimensjonsanalyse. Eksemplene her begrenser 
+seg til mekanikk --- altså den delen av fysikken som handler om krefter og bevegelse. Da trenger vi bare å ha med oss tre av grunnenhetene: 
+lengde ($L$), masse ($M$) og tid ($T$). I tillegg kommer vi til å trenge et vinkelmål, og der skal vi bruke radianer. Sistnevnte innebærer en 
+liten utfordring for dimensjonsanalysen, så vi venter litt med dette elementet.
 
-Før vi begynner å bruke dimensjonene til å sjekke beregninger, la oss se på hvordan de vanligste sammensatte størrelsene i mekanikk kan dekomponeres i $L-M-T$:
+Før vi begynner å bruke dimensjonene til å sjekke beregninger, la oss se på hvordan de vanligste sammensatte størrelsene i mekanikk kan 
+dekomponeres i $L-M-T$:
 
 \begin{tabular}{lll}
 \hline\hline
@@ -194,18 +216,29 @@ Massetetthet & $ML^{-3}$ & \unit{\kilogram\per\metre\cubed} \\
 \end{tabular}
 
 \subsection{Lengde, areal, volum}
-Det enkleste vi kan gjøre med enhetene er når vi ser på uttrykkene for lengde, areal og volum av geometriske objekter. For eksempel har areal enhet \unit{\metre\squared} -- det har altså dimensjon som $L^2$. Utregningen må nødvendigvis inneholde produktet av to\footnote{Det er mulig at det er den samme lengde som inngår to ganger --- altså at den multipliseres med seg selv.} lengder. Dette finner vi igjen for både rektangel (\emph{bredde}$\cdot$\emph{høyde}), trekant ($\frac12\cdot$ \emph{grunnflate}$\cdot$\emph{høyde}) og sirkel ($\pi\cdot$\emph{radius}$^2$). Merk at verken for trekanten eller sirkelen kunne dimensjonsanalysen fortelle oss det eksakte uttrykket for arealet; faktorer som $\frac12$ og $\pi$ går vi glipp av. Dette viser at selv om dimensjonsanalyse kan være et nyttig verktøy er det ikke en erstatning for fullstendige beregninger.
+Det enkleste vi kan gjøre med enhetene er når vi ser på uttrykkene for lengde, areal og volum av geometriske objekter. For eksempel har areal 
+enhet \unit{\metre\squared} -- det har altså dimensjon som $L^2$. Utregningen må nødvendigvis inneholde produktet av 
+to\footnote{Det er mulig at det er den samme lengde som inngår to ganger --- altså at den multipliseres med seg selv.} lengder. Dette finner vi 
+igjen for både rektangel (\emph{bredde}$\cdot$\emph{høyde}), trekant ($\frac12\cdot$ \emph{grunnflate}$\cdot$\emph{høyde}) og sirkel 
+($\pi\cdot$\emph{radius}$^2$). Merk at verken for trekanten eller sirkelen kunne dimensjonsanalysen fortelle oss det eksakte uttrykket for arealet; 
+faktorer som $\frac12$ og $\pi$ går vi glipp av. Dette viser at selv om dimensjonsanalyse kan være et nyttig verktøy er det ikke en erstatning 
+for fullstendige beregninger.
 
 \begin{texample}
 \textbf{Finn arealet til en ellipse}
 
-Siden det er et areal vi er ute etter er det to lengder som må multipliseres sammen. Sirkelen er fullstendig definert ved hjelp av \'en lengde---radius---så derfor inngår denne i andre potens i arealuttrykket. Ellipsen er en ``flattrykt'' sirkel så for å beskrive den må vi både si hvor stor den er, og hvor flattrykt den er. De naturlige lengdene å bruke for dette er lengste og korteste linje gjennom sentrum som forbinder punkter på ellipsen. 
+Siden det er et areal vi er ute etter er det to lengder som må multipliseres sammen. Sirkelen er fullstendig definert ved hjelp av \'en 
+lengde---radius---så derfor inngår denne i andre potens i arealuttrykket. Ellipsen er en ``flattrykt'' sirkel så for å beskrive den må vi både si 
+hvor stor den er, og hvor flattrykt den er. De naturlige lengdene å bruke for dette er lengste og korteste linje gjennom sentrum som forbinder 
+punkter på ellipsen. 
 
 \begin{wrapfigure}{r}{.4\textwidth}
-\includegraphics[width=.35\textwidth]{./ellipse}
+\includegraphics[width=.35\textwidth]{ellipse.png}
 \end{wrapfigure}
 
-Inspirert av at formelen for arealet til sirkelen bruker radius og ikke diameter bruker vi også her kun halvparten\footnote{Dette er egentlig ikke viktig siden vi uansett må forvente at det er en ukjent numerisk faktor vi mangler i uttrykket vi kommer frem til.} av de to lengdene -- merket $a$ og $b$ i figuren. Vi konkluderer derfor med at
+Inspirert av at formelen for arealet til sirkelen bruker radius og ikke diameter bruker vi også her kun 
+halvparten\footnote{Dette er egentlig ikke viktig siden vi uansett må forvente at det er en ukjent numerisk faktor vi mangler i uttrykket 
+vi kommer frem til.} av de to lengdene -- merket $a$ og $b$ i figuren. Vi konkluderer derfor med at
 \begin{displaymath}
 	A_\text{ellipse} \propto ab.
 \end{displaymath}
@@ -216,10 +249,14 @@ Dersom $a=b$ blir ellipsen til en sirkel, så dermed kan vi tippe at den ukjente
 \end{texample}
 
 
-Vi kan gjøre det samme med volum -- uttrykket for å regne ut volumet av et objekt må inneholde produktet av tre lengder. Vi finner dette for eksempel i en kube (\emph{sidekant}$^3$), en kjegle ($\frac13\cdot\pi\cdot$\emph{radius}$^2\cdot$\emph{høyde}) og en kule ($\frac{4}{3}\cdot\pi\cdot$\emph{radius}$^3$). Igjen ser vi at det dukker opp numeriske konstanter som dimensjonsanalysen ikke kan fortelle oss noe om.
+Vi kan gjøre det samme med volum -- uttrykket for å regne ut volumet av et objekt må inneholde produktet av tre lengder. Vi finner dette for 
+eksempel i en kube (\emph{sidekant}$^3$), en kjegle ($\frac13\cdot\pi\cdot$\emph{radius}$^2\cdot$\emph{høyde}) og en kule 
+($\frac{4}{3}\cdot\pi\cdot$\emph{radius}$^3$). Igjen ser vi at det dukker opp numeriske konstanter som dimensjonsanalysen ikke kan 
+fortelle oss noe om.
 
 \subsection{Hvordan var det jeg regnet ut\ldots ?}
-Man lærer fort at man kan regne mellom lengde, tid og fart ved å multiplisere eller dividere de to andre størrelsene, men når skal man gjøre hva? Det er bare å se på enhetene -- hvis de ikke går opp som de skal har man gjort feil.
+Man lærer fort at man kan regne mellom lengde, tid og fart ved å multiplisere eller dividere de to andre størrelsene, men når skal 
+man gjøre hva? Det er bare å se på enhetene -- hvis de ikke går opp som de skal har man gjort feil.
 
 
 \begin{texample}
@@ -227,21 +264,32 @@ Man lærer fort at man kan regne mellom lengde, tid og fart ved å multiplisere 
 
 Eneste måten å sette sammen disse to størrelsene på og ende opp med enhet sekund er avstand/fart:
 \begin{displaymath}
-	t = \frac{400\,\cancel{\unit{\metre}}}{8\,\cancel{\unit{\metre}}/\unit{\second}} = \frac{400}{\qty[per-mode=power]{8}{\second\tothe{-1}}} = \qty{50}{\second}.
+	t = \frac{400\,\cancel{\unit{\metre}}}{8\,\cancel{\unit{\metre}}/\unit{\second}} 
+	= \frac{400}{\qty[per-mode=power]{8}{\second\tothe{-1}}} = \qty{50}{\second}.
 \end{displaymath}
 \end{texample}
 
-Gitt at vi har et uttrykk for den potensielle energien til et legeme som funksjon av posisjonen $E_p(x)$, hvordan finner vi kraften som virker på legemet? Energi har dimensjon $ML^2T^{-2}$, mens kraft har dimensjon $MLT^{-2}$. Dimensjonsanalyse viser altså at vi må dele den potensielle energien på noe med dimensjon $L$ for å få en kraft. Men hvilken lengde kan være aktuell her? Hvis det hadde vært gjennomsnittskraft for en viss forflytning hadde svaret virket opplagt, men hva skal vi gjøre dersom vi snakker om kraften i et bestemt punkt? Måten spørsmålet ble stilt på her minner om slik man vanligvis introduseres til derivasjon --- man ser først på gjennomsnittlig endring over en liten avstand, og så over en enda mindre avstand og så videre. Men hva har derivasjon med dimensjoner og dimensjonsanalyse å gjøre? Dersom vi skriver derivasjonen med Leibniz-notasjonen blir vi brakt på sporet,
+Gitt at vi har et uttrykk for den potensielle energien til et legeme som funksjon av posisjonen $E_p(x)$, hvordan finner vi kraften som 
+virker på legemet? Energi har dimensjon $ML^2T^{-2}$, mens kraft har dimensjon $MLT^{-2}$. Dimensjonsanalyse viser altså at vi må dele 
+den potensielle energien på noe med dimensjon $L$ for å få en kraft. Men hvilken lengde kan være aktuell her? Hvis det hadde vært 
+gjennomsnittskraft for en viss forflytning hadde svaret virket opplagt, men hva skal vi gjøre dersom vi snakker om kraften i et bestemt 
+punkt? Måten spørsmålet ble stilt på her minner om slik man vanligvis introduseres til derivasjon --- man ser først på gjennomsnittlig 
+endring over en liten avstand, og så over en enda mindre avstand og så videre. Men hva har derivasjon med dimensjoner og dimensjonsanalyse 
+å gjøre? Dersom vi skriver derivasjonen med Leibniz-notasjonen blir vi brakt på sporet,
 \begin{displaymath}
 	\frac{\d}{\d x}E_p(x).
 \end{displaymath}
-Derivasjonsoperatoren antyder en brøk med en ``lengde'' ($\d x$) i nevneren. Selv om derivasjonsoperatoren strengt tatt ikke er en brøk er analogien lik nok til at konklusjonen er riktig: $\frac{\d}{\d x}$ har dimensjon $L^{-1}$, og dermed har $\frac{\d}{\d x}E_p(x)$ riktig dimensjon til å være en kraft. Som vanlig gir ikke dimensjonsanalyse den fullstendige konklusjonen -- i dette tilfellet er det en faktor $-1$ som mangler slik at uttrykket vi er ute etter er
+Derivasjonsoperatoren antyder en brøk med en ``lengde'' ($\d x$) i nevneren. Selv om derivasjonsoperatoren strengt tatt ikke er en brøk
+ er analogien lik nok til at konklusjonen er riktig: $\frac{\d}{\d x}$ har dimensjon $L^{-1}$, og dermed har $\frac{\d}{\d x}E_p(x)$ 
+ riktig dimensjon til å være en kraft. Som vanlig gir ikke dimensjonsanalyse den fullstendige konklusjonen -- i dette tilfellet er det 
+ en faktor $-1$ som mangler slik at uttrykket vi er ute etter er
 \begin{displaymath}
 	F = -\frac{\d}{\d x}E_p(x).
 \end{displaymath}
 
 \begin{texample}
-\textbf{En fjær som er sammenpresset en lengde $x$ har potensiell energi $E_p(x) = \frac12 kx^2$. Finn kraften fjæren presser med på en kloss som ligger inntil den.}
+\textbf{En fjær som er sammenpresset en lengde $x$ har potensiell energi $E_p(x) = \frac12 kx^2$. Finn kraften fjæren presser med på en 
+kloss som ligger inntil den.}
 
 Fra diskusjonen ovenfor har vi sett at vi må derivere uttrykket for den potensielle energien for å finne kraften,
 \begin{displaymath}
@@ -254,29 +302,39 @@ Vi ser at vi ender opp med det kjente uttrykket for kraften fra en spent fjær.
 \subsection{Buckinghams $\pi$-teorem}
 Eksemplene så langt er alle spesialtilfeller av et teorem som er kjent fra E.~Buckingham:\footnote{E.~Buckingham, Phys. Rev. \textbf{4}, 345 (1914)}
 \begin{ttheorem}
-Gitt et fysisk problem som inneholder et antall størrelser med dimensjon. Dersom man fra disse størrelsene lager alle mulige uavhengige dimensjonsløse kombinasjoner, $\Pi, \Pi_1, \Pi_2, \ldots \Pi_n$ -- der antall kombinasjoner er gitt som antall størrelser minus antall uavhengige dimensjoner -- da kan løsningen på det fysiske problemet skrives ned på formen
+Gitt et fysisk problem som inneholder et antall størrelser med dimensjon. Dersom man fra disse størrelsene lager alle mulige uavhengige 
+dimensjonsløse kombinasjoner, $\Pi, \Pi_1, \Pi_2, \ldots \Pi_n$ -- der antall kombinasjoner er gitt som antall størrelser minus antall
+ uavhengige dimensjoner -- da kan løsningen på det fysiske problemet skrives ned på formen
 \begin{displaymath}
 \Pi = f(\Pi_1, \ldots,\Pi_n)
 \end{displaymath}
 der $f$ er en funksjon av $n$ (dimensjonsløse) variable.
 \end{ttheorem}
-Teoremet er spesielt nyttig i situasjoner der det bare er mulig å lage \'en dimensjonsløs kombinasjon. Da sier teoremet at løsningen kan skrives på formen
+Teoremet er spesielt nyttig i situasjoner der det bare er mulig å lage \'en dimensjonsløs kombinasjon. Da sier teoremet at løsningen kan skrives 
+på formen
 \begin{displaymath}
 	\Pi = \mathrm{konstant},
 \end{displaymath}
-der $\Pi$ er den unike\footnote{Merk at teoremet krever \emph{uavhengige kombinasjoner}. Det betyr at f.eks. $MLT^{-1}$ , $(MLT^{-1})^2$ og $M/(L^{-1}T)$ skal oppfattes som samme kombinasjon.} dimensjonsløse kombinasjonen.
+der $\Pi$ er den unike\footnote{Merk at teoremet krever \emph{uavhengige kombinasjoner}. Det betyr at f.eks. $MLT^{-1}$ , $(MLT^{-1})^2$ og 
+$M/(L^{-1}T)$ skal oppfattes som samme kombinasjon.} dimensjonsløse kombinasjonen.
 
 \begin{texample}
 \textbf{Finn perioden til en pendel med lengde $\ell$ og masse $m$.}
 
-Vi begynner med å få oversikt over hvilke størrelser som er involvert i problemet, og hvilken dimensjon de har. Direkte ut fra oppgaveteksten ser vi at vi har pendellengden med dimensjon $L$ og massen med dimensjon $M$, og dessuten størrelsen vi ønsker å finne: perioden ($\tau$) som har dimensjon $T$. I tillegg vet vi at det er tyngdekraften som driver pendelbevegelsen så den må vi få med. Enten vi regner med tyngde\emph{kraften} eller tyngde\emph{akselerasjonen} vil vi komme frem til samme resultat, men sistnevnte er litt enklere så vi velger den. Tyngdeakselerasjonen har enhet \unit{\metre\per\second\squared}, og har altså dimensjon $LT^{-2}$. Den siste størrelsen som virker naturlig å ta med er amplituden til vinkelen. Den ser vi bort fra i denne omgang, men den må vi diskutere mer senere. Oppsummert har vi altså
+Vi begynner med å få oversikt over hvilke størrelser som er involvert i problemet, og hvilken dimensjon de har. Direkte ut fra oppgaveteksten ser 
+vi at vi har pendellengden med dimensjon $L$ og massen med dimensjon $M$, og dessuten størrelsen vi ønsker å finne: perioden ($\tau$) som har 
+dimensjon $T$. I tillegg vet vi at det er tyngdekraften som driver pendelbevegelsen så den må vi få med. Enten vi regner med tyngde\emph{kraften} 
+eller tyngde\emph{akselerasjonen} vil vi komme frem til samme resultat, men sistnevnte er litt enklere så vi velger den. Tyngdeakselerasjonen 
+har enhet \unit{\metre\per\second\squared}, og har altså dimensjon $LT^{-2}$. Den siste størrelsen som virker naturlig å ta med er amplituden 
+til vinkelen. Den ser vi bort fra i denne omgang, men den må vi diskutere mer senere. Oppsummert har vi altså
 \begin{align*}
 	\ell &\sim L \\
 	m &\sim M \\
 	\tau &\sim T \\
 	g &\sim LT^{-2}
 \end{align*}
-Siden massen er den eneste størrelsen som involverer $M$ kan den ikke gå inn i noen dimensjonsløs kombinasjon, og vi konkluderer med at perioden ikke avhenger av massen. De tre andre størrelsene kan vi kombinere til å bli dimensjonsløst:
+Siden massen er den eneste størrelsen som involverer $M$ kan den ikke gå inn i noen dimensjonsløs kombinasjon, og vi konkluderer med at perioden 
+ikke avhenger av massen. De tre andre størrelsene kan vi kombinere til å bli dimensjonsløst:
 \begin{displaymath}
 	\frac{g\tau^2}{\ell}\sim\frac{LT^{-2}\cdot T^2}{L} = 1
 \end{displaymath}
@@ -292,13 +350,18 @@ En fullstendig beregning av perioden gir (når vi forutsetter at vinkelutslaget 
 \begin{displaymath}
 	\tau = 2\pi\sqrt{\frac{\ell}{g}}
 \end{displaymath}
-som viser at svaret vi kom frem til ved hjelp av dimensjonsanalyse var så riktig vi kunne håpe på, men at det igjen var en numerisk faktor vi ikke fanget opp. 
+som viser at svaret vi kom frem til ved hjelp av dimensjonsanalyse var så riktig vi kunne håpe på, men at det igjen var en numerisk faktor vi 
+ikke fanget opp. 
 \end{texample}
 
 \subsection{Utfordring med vinkelavhengighet}
-Vinkler kommer uten en ``egentlig'' enhet. Dette ser vi tydeligst om vi bruker radianer, som er definert som forholdet mellom lengden av sirkelbuen og radius i sirkelen: $\frac{s}{r}$. Siden $s$ og $r$ begge har dimensjon $L$ er vinkelen tydelig dimensjonsløs. Vi bruker likevel enheten rad, men det er egentlig bare en plassholder for å minne oss på at vi jobber med en vinkel, ikke en egentlig enhet.
+Vinkler kommer uten en ``egentlig'' enhet. Dette ser vi tydeligst om vi bruker radianer, som er definert som forholdet mellom lengden av sirkelbuen
+ og radius i sirkelen: $\frac{s}{r}$. Siden $s$ og $r$ begge har dimensjon $L$ er vinkelen tydelig dimensjonsløs. Vi bruker likevel enheten rad, 
+ men det er egentlig bare en plassholder for å minne oss på at vi jobber med en vinkel, ikke en egentlig enhet.
 
-Det faktum at vinkler er dimensjonsløse størrelser betyr at vi ikke kan bruke dimensjonsanalyse til å si noe om vinkelavhengigheten til et fysisk problem. Heller ikke kan vi bruke dimensjonsanalyse til å avgjøre om vinkelen i det hele tatt er av betydning for det fysiske problemet. Dette er altså konklusjoner vi må trekke på andre grunnlag.
+Det faktum at vinkler er dimensjonsløse størrelser betyr at vi ikke kan bruke dimensjonsanalyse til å si noe om vinkelavhengigheten til et fysisk 
+problem. Heller ikke kan vi bruke dimensjonsanalyse til å avgjøre om vinkelen i det hele tatt er av betydning for det fysiske problemet. Dette 
+er altså konklusjoner vi må trekke på andre grunnlag.
 
 Hvis vi vender tilbake til eksempelet med pendelen og ser på en mer fullstendig løsning viser den seg å være,
 \begin{displaymath}
@@ -308,7 +371,12 @@ der $\theta_0$ er amplituden til svingningen. I likhet med faktoren $2\pi$ var d
 
 
 \subsection{Utfordring med flere størrelser med lik enhet}
-En av oppgavene nedenfor handler om å analysere hvordan bølgefarten avhenger av bølgelengden for vannbølger på dypt vann. At oppgaven er formulert nettopp for dypt vann har en god grunn --- så lenge vanndybden er mye større enn bølgelengden kan vi som en god approksimasjon anta at bølgefarten ikke avhenger av dybden. Dersom de to lengdene blir av samme størrelsesorden må vi derimot anta at begge er relevante, og vi har nå to størrelser $\lambda$ og $d$ som begge har dimensjon $L$. Dette gjør at vi ikke lenger har med spesialtilfellet av Buckinghams teorem der det bare finnes \'en uavhengig dimensjonsløs kombinasjon å gjøre. Teoremet er fremdeles gyldig, men langt mindre anvendelig. Vi skal ikke se videre på slike situasjoner her.
+En av oppgavene nedenfor handler om å analysere hvordan bølgefarten avhenger av bølgelengden for vannbølger på dypt vann. At oppgaven er formulert 
+nettopp for dypt vann har en god grunn --- så lenge vanndybden er mye større enn bølgelengden kan vi som en god approksimasjon anta at bølgefarten 
+ikke avhenger av dybden. Dersom de to lengdene blir av samme størrelsesorden må vi derimot anta at begge er relevante, og vi har nå to 
+størrelser $\lambda$ og $d$ som begge har dimensjon $L$. Dette gjør at vi ikke lenger har med spesialtilfellet av Buckinghams teorem der det bare 
+finnes \'en uavhengig dimensjonsløs kombinasjon å gjøre. Teoremet er fremdeles gyldig, men langt mindre anvendelig. Vi skal ikke se videre på slike 
+situasjoner her.
 
 \section{Oppgaver}
 
@@ -326,25 +394,38 @@ Skriv tallene ved hjelp av passende SI-prefikser:
 \item $\qty{1,602e-19}{\joule}$
 \end{enumerate}
 
+
 \item
-Bruk dimensjonsanalyse til å finne ut hvordan farten til en vannbølge avhenger av bølgelengden når vannbølgen beveger seg i vann som er vesentlig dypere enn bølgelengden. \\
+\begin{enumerate}[a)]
+\item Regn om $\qty{12,5}{\metre\per\second}$ til \unit{\kilo\metre\per\hour}.
+\item Regn om $\qty{80}{\kilo\metre\per\hour}$ til \unit{\metre\per\second}.
+\item Regn om $\qty{12}{\kWh}$ til \unit{\joule}.
+\item Regn om $\qty{140}{\joule}$ til \unit{\watthour}.
+\end{enumerate}
+
+\item
+Bruk dimensjonsanalyse til å finne ut hvordan farten til en vannbølge avhenger av bølgelengden når vannbølgen beveger seg i vann som er vesentlig 
+dypere enn bølgelengden. \\
 \emph{Hint: vurder størrelsene} bølgelengde, bølgefart, tyngdeakselerasjon \emph{og} vannets massetetthet.
 
 \item
 % wrapfigure virker ikke inne i enumerate, så tekst og figur settes i to minipager side om side
 \noindent
 \begin{minipage}[t]{.67\linewidth}
-	I 1947 ble det publisert en serie bilder av den første kjernefysiske prøvesprengningen i New Mexico i 1945. Tabellen nedenfor viser sammenheng mellom tid og radius til trykkbølgen som lest ut fra bildeserien. 
+	I 1947 ble det publisert en serie bilder av den første kjernefysiske prøvesprengningen i New Mexico i 1945. Tabellen nedenfor viser 
+	sammenheng mellom tid og radius til trykkbølgen som lest ut fra bildeserien. 
 \end{minipage}\hfill
 \begin{minipage}[t]{.3\linewidth}
 	\vspace{0pt}\vspace{-\ht\strutbox}
 	\centering
-	\includegraphics[width=\linewidth]{./Trinity_Test_Fireball_16ms}
+	\includegraphics[width=\linewidth]{Trinity_Test_Fireball_16ms.jpg}
 	\captionsetup{font=tiny}
 	\captionof*{figure}{Berlyn Brixner / Los Alamos National Laboratory}
 \end{minipage}
 
-Anta at utbredelsen av trykkbølgen ikke er påvirket av bakken (bomben var plassert i et høyt tårn), og at utbredelsen bare er bestemt av energien som ble utløst i eksplosjonen, $E$, og tettheten til luften før den ble påvirket av trykkbølgen, $\rho$.\footnote{Datasettet og inspirasjon til oppgaven er hentet fra \emph{Lectures on Phase Transitions and the Renormalization Group}, Nigel Goldenfeld, Perseus Books (1992)}
+Anta at utbredelsen av trykkbølgen ikke er påvirket av bakken (bomben var plassert i et høyt tårn), og at utbredelsen bare er bestemt av 
+energien som ble utløst i eksplosjonen, $E$, og tettheten til luften før den ble påvirket av trykkbølgen, $\rho$.\footnote{Datasettet og 
+inspirasjon til oppgaven er hentet fra \emph{Lectures on Phase Transitions and the Renormalization Group}, Nigel Goldenfeld, Perseus Books (1992)}
 \begin{enumerate}[a)]
 \item
 Bruk dimensjonsanalyse til å finne potensen $p$ slik at forholdet mellom tid og radius kan beskrives som
@@ -356,7 +437,9 @@ Proporsjonalitetskonstanten avhenger av $\rho$ og $E$. Anta at ingen ekstra nume
 \begin{displaymath}
 	R(t) = kt^p, \quad k = f(\rho,E)
 \end{displaymath}
-Tilpass funksjonen $R(t)$ til datasettet med $k$ som eneste frie parameter (bruk verdien for $p$ fra del a). Bruk deretter $k$ til å estimere energien i eksplosjonen. Sammenlign med mer raffinerte estimater som gir verdier\footnote{\emph{A New Yield Assessment for the Trinity Nuclear Test, 75 Years Later}, Selby et al., Nuclear Technology, 207(sup1), 321–325 (2021).} mellom $18,6\pm3,7$ og $24,8\pm2$ kilotonn TNT. \\
+Tilpass funksjonen $R(t)$ til datasettet med $k$ som eneste frie parameter (bruk verdien for $p$ fra del a). Bruk deretter $k$ til å estimere 
+energien i eksplosjonen. Sammenlign med mer raffinerte estimater som gir verdier\footnote{\emph{A New Yield Assessment for the Trinity Nuclear Test, 
+75 Years Later}, Selby et al., Nuclear Technology, 207(sup1), 321–325 (2021).} mellom $18,6\pm3,7$ og $24,8\pm2$ kilotonn TNT. \\
 \emph{NB! Merk at tidspunktene er oppgitt i} \unit{\milli\second}.
 \end{enumerate}
 

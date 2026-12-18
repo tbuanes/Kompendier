@@ -3,8 +3,14 @@
 *.fls
 *.log
 *.synctex.gz
+*.out
+*.dvi
+*.toc
 */*.aux
 */*.fdb_latexmk
 */*.fls
 */*.log
 */*.synctex.gz
+*/*.out
+*/*.dvi
+*/*.toc
