@@ -65,7 +65,15 @@ Som mål på spredningen bruker vi standardavviket:
 \begin{equation}
 	\sigma = \sqrt{\frac{1}{n-1}\sum_{i=1}^n(x_i-\bar{x})^2}
 \end{equation}
-Dette er noe mindre intuitivt enn gjennomsnittet, så det fortjener noen kommentarer. Formelen sammenligner forskjellen på de enkelte måleverdiene ($x_i$) og gjennomsnittet av alle målingene ($\bar{x}$). Fordi vi ser på kvadratet\footnote{En diskusjon av hvorfor vi bruker kvadratet av avstanden og ikke absoluttverdien blir for omfattende til å ta med her.} sikrer vi at både verdier som er større og mindre bidrar positivt til spredningsmålet (hadde vi tatt gjennomsnittet av $x_i-x$ ville resultatet alltid blitt null). Kvadratroten er nødvendig for at $\sigma$ skal få samme enhet som $\bar{x}$---altså ikke \unit{\metre} og ikke \unit{\metre\squared} når vi snakker om lengdemåling. Hvorfor formelen sier at vi skal dele på $n-1$ i stedet for $n$ (antall målinger) er igjen en for lang diskusjon, men man kan få en viss forståelse for dette ved å tenke på hvordan tilfellet er dersom vi bare har \'en måling. Da har vi en viss ide om hva den sanne verdien er, men vi har ingen informasjon om hvor presis informasjonen vår er. Først når vi har gjort måling nummer to kan vi si noe om presisjonen. Dette gjenspeiler formelen ved at $n=1$ gjør at vi deler på null og dermed ikke kan regne ut noe tall for spredningen.
+Dette er noe mindre intuitivt enn gjennomsnittet, så det fortjener noen kommentarer. Formelen sammenligner forskjellen på de enkelte måleverdiene
+ ($x_i$) og gjennomsnittet av alle målingene ($\bar{x}$). Fordi vi ser på kvadratet\footnote{En diskusjon av hvorfor vi bruker kvadratet av avstanden 
+ og ikke absoluttverdien blir for omfattende til å ta med her.} sikrer vi at både verdier som er større og mindre bidrar positivt til spredningsmålet 
+ (hadde vi tatt gjennomsnittet av $x_i-x$ ville resultatet alltid blitt null). Kvadratroten er nødvendig for at $\sigma$ skal få samme enhet som 
+ $\bar{x}$---altså f.eks. \unit{\metre} og ikke \unit{\metre\squared} når vi snakker om lengdemåling. Hvorfor formelen sier at vi skal dele på $n-1$ 
+ i stedet for $n$ (antall målinger) er igjen en for lang diskusjon, men man kan få en viss forståelse for dette ved å tenke på hvordan 
+ tilfellet er dersom vi bare har \'en måling. Da har vi en viss ide om hva den sanne verdien er, men vi har ingen informasjon om hvor presis 
+ informasjonen vår er. Først når vi har gjort måling nummer to kan vi si noe om presisjonen. Dette gjenspeiler formelen ved at $n=1$ gjør at vi
+  deler på null og dermed ikke kan regne ut noe tall for spredningen.
 
 For praktisk beregning av standardavviket er det ofte nyttig å skrive om litt på formelen:
 \begin{align}
@@ -74,8 +82,11 @@ For praktisk beregning av standardavviket er det ofte nyttig å skrive om litt p
 	&= \frac{1}{n-1}\left(\sum_{i=1}^nx_i^2 -2\bar{x}\sum_{i=1}^nx_i + n\bar{x}^2\right) \nonumber\\
 	&= \frac{1}{n-1}\left(\sum_{i=1}^nx_i^2 -2\bar{x}\cdot n\bar{x} + n\bar{x}^2\right) \nonumber\\
 	&= \frac{1}{n-1}\left(\sum_{i=1}^nx_i^2  - n\bar{x}^2\right) \nonumber\\
-	\sigma &= \sqrt{\frac{1}{n-1}\left(\sum_{i=1}^nx_i^2  - n\bar{x}^2\right)}
+	\sigma &= \sqrt{\frac{1}{n-1}\left(\sum_{i=1}^nx_i^2  - n\bar{x}^2\right)} 
+	= \sqrt{\frac{1}{n-1}\left(\sum_{i=1}^nx_i^2  - \frac{1}{n}\left(\sum_{i=1}^nx_i\right)^2\right)}
 \end{align}
+Med denne oversikten kan vi løpende regne ut sum av målingene og sum av kvadratene av målingene, og først til slutt regne ut gjennomsnittet 
+og standardavviket. 
 
 Standardavviket er et mål på hvor stor spredningen i de individuelle måleresultatene er, men det er ikke det vi vanligvis er mest interessert i å vite. Det vi ønsker å finne er et mål på usikkerheten i vårt estimat av den sanne verdien er. Dette finner vi ved å regne ut \emph{standardfeilen}:
 \begin{equation}
