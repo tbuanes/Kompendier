@@ -1,8 +1,18 @@
 \chapter{Usikkerhet og signifikante sifre}
-I motsetning til i matematikk der vi som regel kan anta at vi har eksakt kjennskap til størrelsene vi jobber med har vi i fysikk generelt bare kjennskap til størrelsen med en viss presisjon. Dette skyldes at fysiske størrelser har opphav i målinger og der kan vi aldri ha uendelig presisjon. Skal vi gjøre ting helt korrekt skal størrelsen oppgis sammen med dens estimerte usikkerhet.\footnote{Heller ikke usikkerheten er eksakt bestemt, men det er som regel mulig å estimere denne på en systematisk måte.
-} For eksempel kan en lengde oppgis som $x=\qty{1,03 +- 0,02}{\metre}$. Dette betyr det beste estimatet vi har på lengden er $x = \qty{1,03}{\metre}$. Usikkerheten $\pm\qty{0,02}{\metre}$ betyr at vi mener å vite at hvis denne lengden blir målt mange ganger vil flesteparten\footnote{Det vanligste er å bruke en definisjon av usikkerheten som gjør at 67\% at målingene skal havne innenfor intervallet definert av usikkerheten.} av målingene skal vise mellom $x=\qty{1,01}{\metre}$ og $x=\qty{1,05}{\metre}$. 
+I motsetning til i matematikk der vi som regel kan anta at vi har eksakt kjennskap til størrelsene vi jobber med har vi i fysikk generelt bare 
+kjennskap til størrelsen med en viss presisjon. Dette skyldes at fysiske størrelser har opphav i målinger og der kan vi aldri ha uendelig presisjon. 
+Skal vi gjøre ting helt korrekt skal størrelsen oppgis sammen med dens estimerte usikkerhet.\footnote{Heller ikke usikkerheten er eksakt bestemt, 
+men det er som regel mulig å estimere denne på en systematisk måte.} For eksempel kan en lengde oppgis som $x=\qty{1,03 +- 0,02}{\metre}$. Dette 
+betyr det beste estimatet vi har på lengden er $x = \qty{1,03}{\metre}$. Usikkerheten $\pm\qty{0,02}{\metre}$ betyr at vi mener å vite at hvis 
+denne lengden blir målt mange ganger vil flesteparten\footnote{Det vanligste er å bruke en definisjon av usikkerheten som gjør at 68\% at målingene 
+skal havne innenfor intervallet definert av usikkerheten.} av målingene skal vise mellom $x=\qty{1,01}{\metre}$ og $x=\qty{1,05}{\metre}$. 
 
-I regneoppgaver forholder vi oss vanligvis litt mer avslappet til usikkerheten i størrelsene, men vi glemmer den ikke helt. Hvis f.eks. en energi oppgis som $\qty{2,52}{\joule}$ tolkes det som at usikkerheten er i det siste sifferet. Det kan altså tenkes at den riktige verdien er $\qty{2,51}{\joule}$ eller $\qty{2,55}{\joule}$, men sannsynligvis ikke at avviket er så stort at den riktige verdien er $\qty{2,60}{\joule}$. En tommelfingerregel for å få en fornuftig presisjon i svaret av en beregning er å ikke ta med flere sifre i sluttsvaret enn det var i den inn-verdien med færrest sifre.
+I regneoppgaver forholder vi oss vanligvis litt mer avslappet til usikkerheten i størrelsene, men vi glemmer den ikke helt. Hvis f.eks. 
+en energi oppgis som $\qty{2,52}{\joule}$ tolkes det som at usikkerheten er i det siste sifferet. Det kan altså tenkes at den riktige verdien 
+er $\qty{2,51}{\joule}$ eller $\qty{2,55}{\joule}$, men sannsynligvis ikke at avviket er så stort at den riktige verdien er $\qty{2,60}{\joule}$. 
+En tommelfingerregel for å få en fornuftig presisjon i svaret av en beregning er å ikke ta med flere sifre i sluttsvaret enn det var i den 
+inn-verdien med færrest sifre (i beregninger med multiplikasjon og divisjon), eller å bruke presisjonen til den inn-verdien med minst presisjon 
+(i beregninger med addisjon og subtraksjon).
 
 Noen få ord om hvordan man teller sifre: Hvis vi teller fra venstre er det første sifferet som er ulik 0 det første vi teller. Deretter teller alle sifre med i regnskapet. Eksempler:
 \begin{itemize}
@@ -69,7 +79,7 @@ Som mål på spredningen bruker vi standardavviket:
 Dette er noe mindre intuitivt enn gjennomsnittet, så det fortjener noen kommentarer. Formelen sammenligner forskjellen på de enkelte måleverdiene
  ($x_i$) og gjennomsnittet av alle målingene ($\bar{x}$). Fordi vi ser på kvadratet\footnote{En diskusjon av hvorfor vi bruker kvadratet av avstanden 
  og ikke absoluttverdien blir for omfattende til å ta med her.} sikrer vi at både verdier som er større og mindre bidrar positivt til spredningsmålet 
- (hadde vi tatt gjennomsnittet av $x_i-x$ ville resultatet alltid blitt null). Kvadratroten er nødvendig for at $\sigma$ skal få samme enhet som 
+ (hadde vi tatt gjennomsnittet av $x_i-\bar{x}x$ ville resultatet alltid blitt null). Kvadratroten er nødvendig for at $\sigma$ skal få samme enhet som 
  $\bar{x}$---altså f.eks. \unit{\metre} og ikke \unit{\metre\squared} når vi snakker om lengdemåling. Hvorfor formelen sier at vi skal dele på $n-1$ 
  i stedet for $n$ (antall målinger) er igjen en for lang diskusjon, men man kan få en viss forståelse for dette ved å tenke på hvordan 
  tilfellet er dersom vi bare har \'en måling. Da har vi en viss ide om hva den sanne verdien er, men vi har ingen informasjon om hvor presis 
@@ -128,7 +138,11 @@ Vi ser at standardfeilen, i motsetning til standardavviket, kan forventes å bli
 Ofte er det ikke størrelsen vi måler direkte vi er interesset i, men derimot en størrelse vi beregner på bakgrunn av flere målte størrelser. Vi må derfor vite hvordan vi med å starte med usikkerheten til de målte størrelsene kan finne usikkerheten til det beregnede resultatet. Å gjøre dette helt generelt er komplisert, så vi vil her gjøre to antakelser som forenkler problemet:
 \begin{itemize}
 \item
-Usikkerheten til alle variablene er ukorrelerte. Det vil si at selv om usikkerheten på en variabel, så vil ikke de andre usikkerhetene påvirkes.
+Usikkerheten til alle variablene er ukorrelerte\footnote{Dersom usikkerhetene er korrelerte er det fremdeles mulig å propagere usikkerheten, men 
+da må uttrykket som presenteres her justeres for å ta hensyn til korrelasjonen}. Det vil si at selv om usikkerheten på en variabel, så vil ikke 
+de andre usikkerhetene påvirkes.
+\item
+Usikkerhetene er små sammenlignet med måleverdiene.
 \item
 Alle usikkerhetene kommer fra en gaussisk fordeling. 
 \end{itemize}

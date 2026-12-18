@@ -47,7 +47,7 @@ Det er nyttig å kjenne resultatet av prikk- og kryssprodukt mellom de ulike enh
 der $i$ og $j$ kan være enten $x, y$ eller $z$. Kryssproduktet mellom enhetsvektorene er litt mer komplisert, men kan relativt enkelt finnes ved hjelp av høyrehåndsregelen. Siden alle enhetsvektorene har lengde 1 og står normalt på hverandre blir også kryssproduktet en vektor med lengde 1, bortsett fra hvis vi tar kryssprodukt av en enhetsvektor med seg selv---da får vi 0.
 \begin{equation}
 \begin{aligned}
-	\ex\times\ex &= \ey\times\ey = \ez\times\ez = 0 \\
+	\ex\times\ex &= \ey\times\ey = \ez\times\ez = \vec{0} \\
 	\ex \times \ey & = \ez \\
 	\ex \times \ez & = -\ey \\
 	\ey \times \ez &= \ex 
@@ -95,18 +95,27 @@ Vi kan nå bruke relasjonene (\ref{eq:vektor:prikkprodukt}) og (\ref{eq:vektor:k
 \end{displaymath}
 
 \subsection{Enhetsvektorer i sylinderkoordinater}
-Enhver bevegelse \emph{kan} beskrives ved hjelp av kartesiske koordinater, men noen bevegelse vil da se unødvendig komplisert ut. Dette gjelder blant annet sirkelbevegelser og skurebevegelser. Disse bevegelsene beskrivers bedre i sylinderkoordinater. Vi har da
+Enhver bevegelse \emph{kan} beskrives ved hjelp av kartesiske koordinater, men noen bevegelse vil da se unødvendig komplisert ut. Dette gjelder 
+blant annet sirkelbevegelser og skruebevegelser. Disse bevegelsene beskrivers bedre i sylinderkoordinater. Vi har da
 \begin{itemize}
 \item
- en koordinat som beskriver avstanden fra sentrum av bevegelsen. Denne koordinaten kalles ofte $r$.
+ en koordinat som beskriver avstanden fra sentralaksen til bevegelsen ($z$-aksen). Denne koordinaten kalles ofte $r$.
 \item
- en koordinat som beskriver vinkelen relativt til en (tilfeldig valgt) retning i planet der sirkelbevegelsen skjer. Denne koordinaten kalles ofte $\theta$.
+ en koordinat som beskriver vinkelen relativt til en (tilfeldig valgt) retning i planet der sirkelbevegelsen skjer. Denne koordinaten kalles 
+ ofte $\theta$.
 \item
 en koordinat som beskriver høyden over det planet vi tok utgangspunkt i. Denne koordinaten kalles ofte $z$. 
 \end{itemize}
-Vi definerer nå tre enhetsvektorer $\er, \eth$ og $\ez$. Enhetsvektoren $\ez$ er akkurat slik som enhetsvektorene diskutert i forbindelse med de kartesiske koordinatene, men de to andre er litt annerledes: $\er$ og $\eth$ peker nemlig i ulik retning avhengig av hvilket punkt vi ser på. Enhetsvektoren $\er$ peker i samme retning som forbindelseslinjen mellom origo og punktet vi ser på, mens $\eth$ står \ang{90} på $\er$ og $\eth$ med retningen bestemt slik at $\er, \eth$ og $\ez$ utgjør et høyrehendt system når de er tatt i den rekkefølgen. Dette betyr at når $z$-aksen peker oppover øker vinkelen \emph{mot} klokken. Vi kan nå uttrykke en vilkårlig vektor ved hjelp av enhetsvektorene vi har definert,
+Vi definerer nå tre enhetsvektorer $\er, \eth$ og $\ez$. Enhetsvektoren $\ez$ er akkurat slik som enhetsvektorene diskutert i forbindelse 
+med de kartesiske koordinatene, men de to andre er litt annerledes: $\er$ og $\eth$ peker nemlig i ulik retning avhengig av hvilket punkt 
+vi ser på. Enhetsvektoren $\er$ peker i samme retning som forbindelseslinjen mellom origo og punktet vi ser på, mens $\eth$ står \ang{90} på $\er$ og 
+$\ez$ med retningen bestemt slik at $\er, \eth$ og $\ez$ utgjør et høyrehendt system når de er tatt i den rekkefølgen. Dette betyr at når $z$-aksen 
+peker oppover øker vinkelen \emph{mot} klokken. Vi kan nå uttrykke en vilkårlig vektor ved hjelp av enhetsvektorene vi har definert,
 \begin{displaymath}
-	\vec{a} = a_r\ex + a_\theta\eth + a_z\ez.
+	\vec{a} = a_r\er + a_\theta\eth + a_z\ez.
 \end{displaymath}
 
-Siden retningen til $\er$ og $\eth$ varierer fra punkt til punkt vil de påvirkes av derivasjon. 
+Siden retningen til $\er$ og $\eth$ varierer fra punkt til punkt vil de påvirkes av derivasjon. ...
+
+
+\subsection{Enhetsvektorer i sfæriske koordinater}
