@@ -1,26 +1,31 @@
 \documentclass[a4paper,norsk,12pt]{book}
 \usepackage[norsk]{babel}
 \usepackage[utf8]{inputenc}
-\usepackage{enumitem}
+\usepackage{enumerate}
 \usepackage{amsmath}
-\usepackage{color}
+\usepackage{siunitx}
+\sisetup{output-decimal-marker={,}, exponent-product=\cdot, per-mode=symbol, uncertainty-mode=separate, range-phrase={~til~}}
+\DeclareSIUnit\poundforce{lbf}
+\DeclareSIUnit\atomicmassunit{u}
+\DeclareSIUnit\watthour{Wh}
 \usepackage{icomma}
-\def\d{\ensuremath{\mathrm{d}}}
+\usepackage{wrapfig}
+\usepackage{caption}
+\usepackage{cancel}
+\newcommand{\dd}{\ensuremath{\mathrm{d}}}
 \def\ex{\ensuremath{\hat{e}_x}}
 \def\ey{\ensuremath{\hat{e}_y}}
 \def\ez{\ensuremath{\hat{e}_z}}
 \def\er{\ensuremath{\hat{e}_r}}
 \def\eth{\ensuremath{\hat{e}_\theta}}
+\def\ephi{\ensuremath{\hat{e}_\varphi}}
 
-\newcommand{\unit}[1]{~\mathrm{#1}}
 \newcommand{\ans}[1]{\underline{\underline{#1}}}
 
 \usepackage[svgnames]{xcolor}
 \usepackage[most]{tcolorbox}
 \usetikzlibrary{shadows}
-
 \newcounter{exa}
-
 \tcbset{
 myexample/.style={
   enhanced,
@@ -28,7 +33,8 @@ myexample/.style={
   colframe=black,
   fonttitle=\scshape,
   titlerule=0pt,
-  title={\refstepcounter{exa}Eksempel~\theexa},
+  code={\refstepcounter{exa}},
+  title={Eksempel~\theexa},
   title style={fill=blue!40!white},
   coltitle=black,
   drop shadow,
@@ -36,8 +42,75 @@ myexample/.style={
   }
 }
 
-\newtcolorbox{texample}{myexample}
+\tcbset{
+mytheorem/.style={
+  enhanced,
+  colback=DarkGreen!10!white,
+  colframe=black,
+  fonttitle=\scshape,
+  titlerule=0pt,
+  title={Teorem},
+  title style={fill=DarkGreen!40!white},
+  coltitle=black,
+  drop shadow,
+  highlight math style={reset,colback=DarkGreen!50!white,colframe=DarkGreen}
+  }
+}
 
+
+\tcbset{
+myproof/.style={
+  enhanced,
+  colback=DarkGreen!10!white,
+  colframe=black,
+  fonttitle=\scshape,
+  titlerule=0pt,
+  title={Bevis},
+  title style={fill=DarkGreen!40!white},
+  coltitle=black,
+  drop shadow,
+  highlight math style={reset,colback=DarkGreen!50!white,colframe=DarkGreen}
+  }
+}
+
+\tcbset{
+mydef/.style={
+  enhanced,
+  colback=red!10!white,
+  colframe=black,
+  fonttitle=\scshape,
+  titlerule=0pt,
+  title={Definisjon},
+  title style={fill=red!40!white},
+  coltitle=black,
+  drop shadow,
+  highlight math style={reset,colback=red!50!white,colframe=red}
+  }
+}
+
+\tcbset{
+mysummary/.style={
+  enhanced,
+  colback=yellow!10!white,
+  colframe=black,
+  fonttitle=\scshape,
+  titlerule=0pt,
+  title={Oppsummering},
+  title style={fill=yellow!40!white},
+  coltitle=black,
+  drop shadow,
+  highlight math style={reset,colback=yellow!50!white,colframe=yellow}
+  }
+}
+
+
+
+\newtcolorbox{texample}{myexample}
+\newtcolorbox{ttheorem}{mytheorem}
+\newtcolorbox{tproof}{myproof}
+\newtcolorbox{tdef}{mydef}
+\newtcolorbox{tsummary}{mysummary}
+\usepackage{hyperref}
 
 \begin{document}
 \tableofcontents
