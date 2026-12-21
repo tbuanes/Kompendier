@@ -110,6 +110,109 @@ På den nederste klossen virker for det første \emph{tyngdekraften} ($\vec{G}_2
 
 \end{texample}
 
+\begin{texample}
+
+\emph{En kloss ligger på et horisontalt bord og er forbundet med en hengende kloss via en snor som går over en trinse ved bordkanten. Trinsen har masse, men akslingen er friksjonsfri. Snora er masseløs og glir ikke på trinsen. Vi antar at luftmotstanden er neglisjerbar.}
+
+\vspace{1em}\noindent
+Systemet består av tre legemer som beveger seg forskjellig: Klossen på bordet beveger seg horisontalt, den hengende klossen beveger seg vertikalt og trinsen roterer. Vi tegner derfor tre figurer, én for hvert legeme.
+
+\vspace{1em}\noindent
+På klossen på bordet virker \emph{tyngdekraften} ($\vec{G}_1$) med angrepspunkt i tyngdepunktet, og \emph{normalkraften} ($\vec{N}_1$) fra bordet med angrepspunkt i kontaktflaten. Siden klossen ikke akselereres i vertikal retning er disse like store (Newtons 1. lov). Snora trekker klossen mot trinsen med \emph{snorkraften} ($\vec{S}_1$), og vi antar at det virker en \emph{friksjonskraft} ($\vec{R}_1$) fra bordet i motsatt retning av bevegelsen. Er bordet friksjonsfritt faller denne kraften bort.
+
+\vspace{1em}\noindent
+På den hengende klossen virker \emph{tyngdekraften} ($\vec{G}_2$) og \emph{snorkraften} ($\vec{S}_2$). Siden klossen akselereres nedover må $G_2 > S_2$ (Newtons 2. lov).
+
+\vspace{1em}\noindent
+Trinsen er det mest interessante legemet. Snora trekker i trinsen med $\vec{S}_1'$ mot venstre og $\vec{S}_2'$ nedover, med angrepspunkt der snora forlater trinsen. Siden snora er masseløs er $S_1' = S_1$ og $S_2' = S_2$. I tillegg virker \emph{tyngdekraften} ($\vec{G}_T$) og en kraft fra akslingen ($\vec{F}_A$), begge med angrepspunkt i sentrum av trinsen. Retningen til $\vec{F}_A$ er ukjent, så vi tegner den inn med antatt retning skrått opp mot høyre---den må balansere de andre kreftene siden trinsen som helhet står i ro. Fordi akslingen er friksjonsfri, og både $\vec{G}_T$ og $\vec{F}_A$ virker i sentrum, er det bare snorkreftene som gir kraftmoment om akslingen. Trinsen har masse og dermed treghetsmoment, og siden den får vinkelakselerasjon må kraftmomentene være ulike. Derfor er $S_2 > S_1$: Snorkraften er \emph{ikke} den samme på begge sider av trinsen.
+
+\vspace{1em}
+\tikzset{
+	kraft/.style={-stealth, very thick, red!70!black},
+	tonet/.style={dashed, gray!70},
+	angrep/.style={circle, fill=red!70!black, inner sep=1.2pt}
+}
+\begin{minipage}[b]{0.32\textwidth}
+\centering
+\begin{tikzpicture}[scale=0.53, baseline=0pt]
+	\useasboundingbox (0,-4.0) rectangle (7.3,2.9);
+	% Tonede deler: bord, feste, trinse, snor og kloss 2
+	\draw[tonet] (0.3,-2.7) rectangle (4.6,0);
+	\draw[tonet] (4.6,0) -- (4.96,0.27);
+	\draw[tonet] (5.4,0.6) circle (0.9);
+	\draw[tonet] (4.2,1.5) -- (5.4,1.5);
+	\draw[tonet] (6.3,0.6) -- (6.3,-1.6);
+	\draw[tonet] (5.9,-2.6) rectangle (6.7,-1.6);
+	% Kloss 1
+	\draw[thick, fill=blue!8] (1.4,0) rectangle (2.9,1.7);
+	% Krefter på kloss 1
+	\draw[kraft] (2.15,0.85) -- (2.15,-1.0) node[below] {$\vec{G}_1$};
+	\node[angrep] at (2.15,0.85) {};
+	\draw[kraft] (2.6,0) -- (2.6,1.85) node[above] {$\vec{N}_1$};
+	\node[angrep] at (2.6,0) {};
+	\draw[kraft] (1.75,0) -- (0.6,0) node[above] {$\vec{R}_1$};
+	\node[angrep] at (1.75,0) {};
+	\draw[kraft] (2.9,1.5) -- (4.2,1.5) node[above] {$\vec{S}_1$};
+	\node[angrep] at (2.9,1.5) {};
+\end{tikzpicture}
+
+{\small Kloss 1}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.32\textwidth}
+\centering
+\begin{tikzpicture}[scale=0.53, baseline=0pt]
+	\useasboundingbox (0,-4.0) rectangle (7.3,2.9);
+	% Tonede deler: bord, feste, kloss 1, snor og kloss 2
+	\draw[tonet] (0.3,-2.7) rectangle (4.6,0);
+	\draw[tonet] (4.6,0) -- (4.96,0.27);
+	\draw[tonet] (1.4,0) rectangle (2.9,1.7);
+	\draw[tonet] (2.9,1.5) -- (4.2,1.5);
+	\draw[tonet] (6.3,-0.6) -- (6.3,-1.6);
+	\draw[tonet] (5.9,-2.6) rectangle (6.7,-1.6);
+	% Trinse
+	\draw[thick, fill=orange!15] (5.4,0.6) circle (0.9);
+	% Krefter på trinsen
+	\draw[kraft] (5.4,0.6) -- (5.4,-0.7) node[left] {$\vec{G}_T$};
+	\draw[kraft] (5.4,0.6) -- ++(55:1.9) node[above] {$\vec{F}_A$};
+	\node[angrep] at (5.4,0.6) {};
+	\draw[kraft] (5.4,1.5) -- (4.2,1.5) node[above] {$\vec{S}_1'$};
+	\node[angrep] at (5.4,1.5) {};
+	\draw[kraft] (6.3,0.6) -- (6.3,-0.6) node[right] {$\vec{S}_2'$};
+	\node[angrep] at (6.3,0.6) {};
+\end{tikzpicture}
+
+{\small Trinse}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.32\textwidth}
+\centering
+\begin{tikzpicture}[scale=0.53, baseline=0pt]
+	\useasboundingbox (0,-4.0) rectangle (7.3,2.9);
+	% Tonede deler: bord, feste, kloss 1, trinse og snor
+	\draw[tonet] (0.3,-2.7) rectangle (4.6,0);
+	\draw[tonet] (4.6,0) -- (4.96,0.27);
+	\draw[tonet] (1.4,0) rectangle (2.9,1.7);
+	\draw[tonet] (2.9,1.5) -- (5.4,1.5);
+	\draw[tonet] (5.4,0.6) circle (0.9);
+	\draw[tonet] (6.3,0.6) -- (6.3,-0.5);
+	% Kloss 2
+	\draw[thick, fill=green!8] (5.9,-2.6) rectangle (6.7,-1.6);
+	% Krefter på kloss 2
+	\draw[kraft] (6.3,-2.1) -- (6.3,-3.8) node[right] {$\vec{G}_2$};
+	\node[angrep] at (6.3,-2.1) {};
+	\draw[kraft] (6.3,-1.6) -- (6.3,-0.5) node[right] {$\vec{S}_2$};
+	\node[angrep] at (6.3,-1.6) {};
+\end{tikzpicture}
+
+{\small Kloss 2}
+\end{minipage}
+
+\vspace{0.5em}\noindent
+Kraftpilene er ikke tegnet i skala. $\vec{S}_1$ og $\vec{S}_1'$, og $\vec{S}_2$ og $\vec{S}_2'$, er like store og motsatt rettet fordi snora er masseløs.
+
+\end{texample}
+
 \section{pV-diagram}
 I termodynamikk uttrykker vi tilstanden til et system ved å spesifisere en rekke ulike variable, f.eks.~trykk, volum, temperatur og stoffmengde. Hvis 
 vi gjør noe med dette systemet---som å varme det opp eller komprimere det---vil \'en eller flere av disse variablene endres. Vi kan se for oss å 
