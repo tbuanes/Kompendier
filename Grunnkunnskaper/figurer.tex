@@ -46,7 +46,7 @@ forveksle dem med krefter.
 Her er det mange nok krefter til at det blir litt rotete å tegne alle kreftene på begge klossene i en figur. Vi tegner derfor to figurer, én for hver kloss. Den øverste klossen er den enkleste så vi starter med den: \emph{Tyngdekraften} ($\vec{G}_1$) virker nedover med angrepspunkt i klossens tyngdepunkt. Siden klossen hviler på klossen under er det en \emph{normalkraften} ($\vec{N}_1$) som virker oppover med angrepspunkt i kontaktflaten mellom klossene. Siden det ikke er akselerasjon i vertikal retning må tyngdekraften og normalkraften være like store (Newtons 1. lov). Siden klossen akselereres mot høyre må det være en kraft som virker i den retningen. Eneste kandidat til å være denne kraften er \emph{friksjonskraften} ($\vec{R}_1$) mellom de to klossene. 
 
 \vspace{1em}\noindent
-På den nederste klossen virker for det første \emph{tyngdekraften} ($\vec{G}_2$), \emph{normalkraften} fra underlaget ($\vec{N}_2$) og \emph{snorkraften} ($\vec{S}$) fra tauet. I tillegg må vi anta at det virker en \emph{friksjonskraft} ($\vec{R}_2$) fra underlaget i motsatt retning av bevegelsen. I tillegg må vi få med kreftene som den øverste klossen virker med på den nederste: Her har vi for det første $\vec{N}_1'$ som er motkraften til normalkraften $\vec{N}_1$ på den øverste klossen. Disse to kreftene er like store og motsatt rettet (Newtons 3. lov). På samme måte har vi $\vec{R}_1'$ som er motkraften til friksjonskraften $\vec{R}_1$ på den øverste klossen. Disse to kreftene er også like store og motsatt rettet (Newtons 3. lov). Siden heller ikke den nederste klossen akselereres i vertikal retning må kreftene på den i vertikal retning summere til 0, $N_2 + S\sin 30^\circ - G_2 - N_1' = 0$ (Newtons 1. lov).
+På den nederste klossen virker for det første \emph{tyngdekraften} ($\vec{G}_2$), \emph{normalkraften} fra underlaget ($\vec{N}_2$) og \emph{snorkraften} ($\vec{S}$) fra tauet. I tillegg må vi anta at det virker en \emph{friksjonskraft} ($\vec{R}_2$) fra underlaget i motsatt retning av bevegelsen. I tillegg må vi få med kreftene som den øverste klossen virker med på den nederste: Her har vi for det første $\vec{N}_1'$ som er motkraften til normalkraften $\vec{N}_1$ på den øverste klossen. Disse to kreftene er like store og motsatt rettet (Newtons 3. lov). På samme måte har vi $\vec{R}_1'$ som er motkraften til friksjonskraften $\vec{R}_1$ på den øverste klossen. Disse to kreftene er også like store og motsatt rettet (Newtons 3. lov). Siden heller ikke den nederste klossen akselereres i vertikal retning må kreftene på den i vertikal retning summere til 0, $N_2 + S\sin 30^\circ = G_2 + N_1'$ (Newtons 1. lov).
 
 \tikzset{
 	kraft/.style={-stealth, very thick, red!70!black},
@@ -91,12 +91,12 @@ På den nederste klossen virker for det første \emph{tyngdekraften} ($\vec{G}_2
 	% Krefter på boks 2
 	\draw[kraft] (2,0.9) -- (2,-0.7) node[right] {$\vec{G}_2$};
 	\node[angrep] at (2,0.9) {};
-	\draw[kraft] (2.5,1.8) -- (2.5,0.5) node[right] {$\vec{N}_1'$};
-	\node[angrep] at (2.5,1.8) {};
+	\draw[kraft] (2.4,1.8) -- (2.4,0.5) node[right] {$\vec{N}_1'$};
+	\node[angrep] at (2.4,1.8) {};
 	\draw[kraft] (3.3,0) -- (3.3,1.4) node[right] {$\vec{N}_2$};
 	\node[angrep] at (3.3,0) {};
-	\draw[kraft] (2.2,1.8) -- (1.0,1.8) node[above left=-2pt] {$\vec{R}_1'$};
-	\node[angrep] at (2.2,1.8) {};
+	\draw[kraft] (2.1,1.8) -- (0.9,1.8) node[above left=-2pt] {$\vec{R}_1'$};
+	\node[angrep] at (2.1,1.8) {};
 	\draw[kraft] (1.7,0) -- (0.5,0) node[below left=-1pt] {$\vec{R}_2$};
 	\node[angrep] at (1.7,0) {};
 	\draw[dashed] (4,0.9) -- (5.4,0.9);
