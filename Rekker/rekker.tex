@@ -25,11 +25,13 @@
 \tcbset{
 myexample/.style={
   enhanced,
+  breakable,
   colback=blue!10!white,
   colframe=black,
   fonttitle=\scshape,
   titlerule=0pt,
   title={\refstepcounter{exa}Eksempel~\theexa},
+  title after break={Eksempel~\theexa\ (forts.)},
   title style={fill=blue!40!white},
   coltitle=black,
   drop shadow,
