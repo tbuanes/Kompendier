@@ -38,22 +38,24 @@ Tegn gjerne inn fart og/eller akselerasjon i frilegemediagrammet, men tegn disse
 forveksle dem med krefter.
 \end{itemize}
 
-Figur~\ref{fig:frilegeme_bokser} viser et eksempel: To bokser ligger oppå hverandre på et horisontalt underlag, og et tau festet til den
-nederste boksen trekker med en vinkel på $30^\circ$ over horisontalen. Systemet akselereres mot høyre uten at boksene sklir i forhold til
-hverandre. Hele systemet er tegnet i begge figurene, men kreftene er bare tegnet inn på ett legeme om gangen. De andre delene av systemet er
-stiplet. Normalkreftene starter på kontaktflaten, og friksjonskreftene er tegnet langs kontaktflaten der de virker. Legg merke til at
-$\vec{N}_1$ og $\vec{N}_1'$, og $\vec{R}_1$ og $\vec{R}_1'$, er kraftpar etter Newtons tredje lov.
+\begin{texample}
 
-\begin{figure}[htb]
-\centering
+\emph{To klosser ligger oppå hverandre på et horisontalt underlag, og et tau festet til den nederste klossen trekker med en vinkel på $30^\circ$ over horisontalen. Systemet akselereres mot høyre uten at klossene sklir i forhold til hverandre. Vi antar at luftmotstanden er neglisjerbar.}
+
+\vspace{1em}\noindent
+Her er det mange nok krefter til at det blir litt rotete å tegne alle kreftene på begge klossene i en figur. Vi tegner derfor to figurer, én for hver kloss. Den øverste klossen er den enkleste så vi starter med den: \emph{Tyngdekraften} ($\vec{G}_1$)virker nedover med angrepspunkt i klossens tyngdepunkt. Siden klossen hviler på klossen under er det en \emph{normalkraften} ($\vec{N}_1$)som virker oppover med angrepspunkt i kontaktflaten mellom klossene. Siden det ikke er akselerasjon i vertikal retning må tyngdekraften og normalkraften være like store (Newtons 1. lov). Siden klossen akselereres mot høyre må det være en kraft som virker i den retningen. Eneste kandidat til å være denne kraften er \emph{friksjonskraften} ($\vec{R}_1$) mellom de to klossene. 
+
+\vspace{1em}\noindent
+På den nederste klossen virker for det første \emph{tyngdekraften} ($\vec{G}_2$), \emph{normalkraften} fra underlaget ($\vec{N}_2$) og \emph{snorkraften} ($\vec{S}$) fra tauet. I tillegg må vi anta at det virker en \emph{friksjonskraft} ($\vec{R_2}$) fra underlaget i motsatt retning av bevegelsen. I tillegg må vi få med kreftene som den øverste klossen virker med på den nederste: Her har vi for det første $\vec{N}_1'$ som er motkraften til normalkraften $\vec{N}_1$ på den øverste klossen. Disse to kreftene er like store og motsatt rettet (Newtons 3. lov). På samme måte har vi $\vec{R}_1'$ som er motkraften til friksjonskraften $\vec{R}_1$ på den øverste klossen. Disse to kreftene er også like store og motsatt rettet (Newtons 3. lov). Siden heller ikke den nederste klossen akselereres i vertikal retning må kreftene på den i vertikal retning summere til 0, $\vec{N}_1' + \vec{G}_2 = -\vec{N}_1$ (Newtons 1. lov).
+
 \tikzset{
 	kraft/.style={-stealth, very thick, red!70!black},
 	tonet/.style={dashed, gray!70},
 	angrep/.style={circle, fill=red!70!black, inner sep=1.2pt}
 }
-\begin{minipage}[b]{0.48\textwidth}
+\begin{minipage}[b]{0.45\textwidth}
 \centering
-\begin{tikzpicture}[scale=0.85]
+\begin{tikzpicture}[scale=0.75]
 	% Tonede deler: underlag, boks 2 og tau
 	\draw[tonet] (-0.6,0) -- (5.6,0);
 	\foreach \x in {-0.4,0.2,...,5.4} \draw[gray!50] (\x,0) -- (\x-0.2,-0.25);
@@ -72,12 +74,11 @@ $\vec{N}_1$ og $\vec{N}_1'$, og $\vec{R}_1$ og $\vec{R}_1'$, er kraftpar etter N
 	\node[angrep] at (2.3,1.8) {};
 \end{tikzpicture}
 
-Krefter på boks 1
 \end{minipage}
 \hfill
-\begin{minipage}[b]{0.48\textwidth}
+\begin{minipage}[b]{0.45\textwidth}
 \centering
-\begin{tikzpicture}[scale=0.85]
+\begin{tikzpicture}[scale=0.75]
 	% Tonede deler: underlag, boks 1 og tau
 	\draw[tonet] (-0.6,0) -- (5.6,0);
 	\foreach \x in {-0.4,0.2,...,5.4} \draw[gray!50] (\x,0) -- (\x-0.2,-0.25);
@@ -105,12 +106,9 @@ Krefter på boks 1
 	\node[angrep] at (4,0.9) {};
 \end{tikzpicture}
 
-Krefter på boks 2
 \end{minipage}
-\caption{Frilegemediagram for to bokser oppå hverandre, der den nederste boksen trekkes i et tau. Prikkene markerer angrepspunktene.
-Kraftpilene er ikke tegnet i skala.}
-\label{fig:frilegeme_bokser}
-\end{figure}
+
+\end{texample}
 
 \section{pV-diagram}
 I termodynamikk uttrykker vi tilstanden til et system ved å spesifisere en rekke ulike variable, f.eks.~trykk, volum, temperatur og stoffmengde. Hvis 
