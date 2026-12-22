@@ -12,11 +12,95 @@ En god figur er nyttig for å organisere opplysningene i en problemstilling før
 \section{Bevegelsesdiagram}
 Bevegelsesdiagram viser hvordan posisjon, hastighet eller akselerasjon endrer seg som funksjon av tid. Her begrenser vi oss til \'en-dimensjonal bevegelse siden bevegelse i flere dimensjoner gjør diagrammene mye vanskeligere å tolke. Dermed kan vi oppfatte posisjon ($x$), hastighet ($v$) og akselerasjon ($a$) som skalare størrelser. I diagrammene vi tegner bruker vi alltid konvensjonen at $t$ er på den horisontale aksen, mens den andre størrelsen er på den vertikale aksen\footnote{Ikke bli forvirret av at posisjonen bortover en horisontal flate blir tegnet på den vertikale aksen i bevegelsesdiagramet.}.
 
+Diagrammene nedenfor viser alle den samme bevegelsen, som er delt inn i fem tidsintervaller:
+\begin{enumerate}[I]
+\item Legemet starter i $x=0$ og beveger seg med konstant, positiv fart.
+\item Legemet har konstant negativ akselerasjon, og farten er 0 på slutten av intervallet.
+\item Legemet står i ro.
+\item Legemet har konstant negativ akselerasjon, og havner på negativ side av origo.
+\item Legemet beveger seg med konstant, positiv fart tilbake til $x=0$.
+\end{enumerate}
+
 \subsection{Posisjonsdiagram}
+\begin{center}
+\begin{tikzpicture}[x=0.85cm, y=0.35cm, graf/.style={very thick, blue!70!black}]
+	% Grenser mellom tidsintervallene
+	\draw[dashed, gray] (2,-2.8) -- (2,7.3);
+	\draw[dashed, gray] (4,-2.8) -- (4,7.3);
+	\draw[dashed, gray] (6,-2.8) -- (6,7.3);
+	\draw[dashed, gray] (10,-2.8) -- (10,7.3);
+	% Nummerering av tidsintervallene
+	\node[gray, font=\small] at (1,7.3) {I};
+	\node[gray, font=\small] at (3,7.3) {II};
+	\node[gray, font=\small] at (5,7.3) {III};
+	\node[gray, font=\small] at (8,7.3) {IV};
+	\node[gray, font=\small] at (11,7.3) {V};
+	% Akser
+	\draw[-stealth, thick] (0,0) -- (12.8,0) node[right] {$t$};
+	\draw[-stealth, thick] (0,-2.8) -- (0,7.3) node[above] {$x$};
+	\node[left] at (0,0) {$0$};
+	% Grafen
+	\draw[graf] (0,0) -- (2,4);
+	\draw[graf] plot[domain=2:4, samples=30] (\x,{4+2*(\x-2)-0.5*(\x-2)^2});
+	\draw[graf] (4,6) -- (6,6);
+	\draw[graf] plot[domain=6:10, samples=40] (\x,{6-0.5*(\x-6)^2});
+	\draw[graf] (10,-2) -- (12,0);
+\end{tikzpicture}
+\end{center}
 
 \subsection{Fartsdiagram}
+\begin{center}
+\begin{tikzpicture}[x=0.85cm, y=0.4cm, graf/.style={very thick, blue!70!black}]
+	% Grenser mellom tidsintervallene
+	\draw[dashed, gray] (2,-4.8) -- (2,3.3);
+	\draw[dashed, gray] (4,-4.8) -- (4,3.3);
+	\draw[dashed, gray] (6,-4.8) -- (6,3.3);
+	\draw[dashed, gray] (10,-4.8) -- (10,3.3);
+	% Nummerering av tidsintervallene
+	\node[gray, font=\small] at (1,3.3) {I};
+	\node[gray, font=\small] at (3,3.3) {II};
+	\node[gray, font=\small] at (5,3.3) {III};
+	\node[gray, font=\small] at (8,3.3) {IV};
+	\node[gray, font=\small] at (11,3.3) {V};
+	% Akser
+	\draw[-stealth, thick] (0,0) -- (12.8,0) node[right] {$t$};
+	\draw[-stealth, thick] (0,-4.8) -- (0,3.3) node[above] {$v$};
+	\node[left] at (0,0) {$0$};
+	% Grafen
+	\draw[graf] (0,2) -- (2,2);
+	\draw[graf] (2,2) -- (4,0);
+	\draw[graf] (4,0) -- (6,0);
+	\draw[graf] (6,0) -- (10,-4);
+	\draw[graf] (10,1) -- (12,1);
+\end{tikzpicture}
+\end{center}
 
 \subsection{Akselerasjonsdiagram}
+\begin{center}
+\begin{tikzpicture}[x=0.85cm, y=0.8cm, graf/.style={very thick, blue!70!black}]
+	% Grenser mellom tidsintervallene
+	\draw[dashed, gray] (2,-1.6) -- (2,1.2);
+	\draw[dashed, gray] (4,-1.6) -- (4,1.2);
+	\draw[dashed, gray] (6,-1.6) -- (6,1.2);
+	\draw[dashed, gray] (10,-1.6) -- (10,1.2);
+	% Nummerering av tidsintervallene
+	\node[gray, font=\small] at (1,1.2) {I};
+	\node[gray, font=\small] at (3,1.2) {II};
+	\node[gray, font=\small] at (5,1.2) {III};
+	\node[gray, font=\small] at (8,1.2) {IV};
+	\node[gray, font=\small] at (11,1.2) {V};
+	% Akser
+	\draw[-stealth, thick] (0,0) -- (12.8,0) node[right] {$t$};
+	\draw[-stealth, thick] (0,-1.6) -- (0,1.2) node[above] {$a$};
+	\node[left] at (0,0) {$0$};
+	% Grafen
+	\draw[graf] (0,0) -- (2,0);
+	\draw[graf] (2,-1) -- (4,-1);
+	\draw[graf] (4,0) -- (6,0);
+	\draw[graf] (6,-1) -- (10,-1);
+	\draw[graf] (10,0) -- (12,0);
+\end{tikzpicture}
+\end{center}
 
 \section{Frilegemediagram}
 I mekanikk-oppgaver er frilegemediagrammer vanligvis den nyttigste figurtypen. Fokus i et frilegemediagram er hvilke krefter som virker på hver 
