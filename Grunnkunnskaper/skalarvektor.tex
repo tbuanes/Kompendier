@@ -8,8 +8,8 @@ Andre fysiske størrelser er ikke fullstendig spesifisert ved hjelp av bare et t
 Akkurat som skalarer kan vektorer ha samme verdi og retning i alle punkter i rommet, eller verdi og/eller retning kan variere fra punkt til punkt. Verdi og retning kan også endre seg med tiden. For vektorer har vi i tillegg til addisjon og subtraksjon tre typer multiplikasjon:
 \begin{itemize}
 \item Multiplikasjon med en skalar $\to$ gir en vektor som svar
-\item Indreprodukt/prikkprodukt mellom to vektorer $\to$ gir en skalar som svar
-\item Vektorprodukt/kryssprodukt mellom to vektorer $\to$ gir en vektor som svar
+\item Skalarprodukt\footnote{Kalles også indreprodukt eller prikkprodukt.} mellom to vektorer $\to$ gir en skalar som svar
+\item Vektorprodukt\footnote{Kalles også kryssprodukt.} mellom to vektorer $\to$ gir en vektor som svar
 \end{itemize}
 
 \section{Enhetsvektorer}
@@ -76,7 +76,7 @@ og magnetfeltvektoren
 \begin{displaymath}
 	\vec{B} = (\qty{1.2}{\tesla})\ex + (\qty{0.5}{\tesla})\ey - (\qty{0.7}{\tesla})\ez.
 \end{displaymath}
-Vi kan nå bruke relasjonene (\ref{eq:vektor:prikkprodukt}) og (\ref{eq:vektor:kryssprodukt}) til å regne ut prikk- og kryss-produktet av $\vec{v}$ og $\vec{B}$\footnote{$\vec{v}\times\vec{B}$ er et produkt som det ofte er behov for å beregne når man jobber med magnetiske krefter. $\vec{v}\cdot\vec{B}$ er ikke et produkt som vanligvis opptrer i fysiske beregninger, men det er ingenting som hindrer oss i å beregne dette produktet.}. Merk at beregningene her gjøres litt ekstra omstendelig---vanligvis vil man ikke skrive opp de leddene som gir 0 i det hele tatt, men for å vise mest mulig detaljer er alle ledd med her.
+Vi kan nå bruke relasjonene (\ref{eq:vektor:prikkprodukt}) og (\ref{eq:vektor:kryssprodukt}) til å regne ut prikk- og kryss-produktet av $\vec{v}$ og $\vec{B}$\footnote{$\vec{v}\times\vec{B}$ er et produkt som det ofte er behov for å beregne når man jobber med magnetiske krefter. $\vec{v}\cdot\vec{B}$ er ikke et produkt som ofte opptrer i fysiske beregninger, men det er ingenting som hindrer oss i å beregne dette produktet.}. Merk at beregningene her gjøres litt ekstra omstendelig---vanligvis vil man ikke skrive opp de leddene som gir 0 i det hele tatt, men for å vise mest mulig detaljer er alle ledd med her.
 \begin{displaymath}
 \begin{aligned}
 	\vec{v}\cdot\vec{B} &= \left[ (\qty{1}{\metre\per\second})\ex - (\qty{3}{\metre\per\second})\ey + (\qty{2}{\metre\per\second})\ez \right] \cdot
@@ -132,9 +132,9 @@ Det kan også være nyttig å skrive enhetsvektorene i sylinderkoordinater ved h
 \end{align*}
 Siden retningen til $\er$ og $\eth$ varierer fra punkt til punkt vil de påvirkes av derivasjon. Spesifikt finner vi at
 \begin{align*}
-	\frac{\mathrm{d}\er}{\mathrm{d}\theta} &= \eth \\
-	\frac{\mathrm{d}\eth}{\mathrm{d}\theta} &= -\er \\
-	\frac{\mathrm{d}\ez}{\mathrm{d}\theta} &= 0
+	\frac{\partial\er}{\partial\theta} &= \eth \\
+	\frac{\partial\eth}{\partial\theta} &= -\er \\
+	\frac{\partial\ez}{\partial\theta} &= 0
 \end{align*}
 
 
@@ -157,16 +157,57 @@ På samme måte som for sylinderkoordinatene definerer vi enhetsvektorer $\er, \
 \end{align*}
 Ved derivasjon med hensyn på $\theta$ finner vi at
 \begin{align*}
-	\frac{\mathrm{d}\er}{\mathrm{d}\theta} &= \eth \\
-	\frac{\mathrm{d}\eth}{\mathrm{d}\theta} &= -\er \\
-	\frac{\mathrm{d}\ephi}{\mathrm{d}\theta} &= 0
+	\frac{\partial\er}{\partial\theta} &= \eth \\
+	\frac{\partial\eth}{\partial\theta} &= -\er \\
+	\frac{\partial\ephi}{\partial\theta} &= 0
 \end{align*}
 og ved derivasjon med hensyn på $\varphi$ finner vi at
 \begin{align*}
-	\frac{\mathrm{d}\er}{\mathrm{d}\varphi} &= \sin\theta\ephi \\
-	\frac{\mathrm{d}\eth}{\mathrm{d}\varphi} &= \cos\theta\ephi \\
-	\frac{\mathrm{d}\ephi}{\mathrm{d}\varphi} &= -\sin\theta\er - \cos\theta\eth
+	\frac{\partial\er}{\partial\varphi} &= \sin\theta\ephi \\
+	\frac{\partial\eth}{\partial\varphi} &= \cos\theta\ephi \\
+	\frac{\partial\ephi}{\partial\varphi} &= -\sin\theta\er - \cos\theta\eth
 \end{align*}
 
 
 \section{Oppgaver}
+\begin{enumerate}
+\item
+	Avgjør hvilke størrelser som er skalare og hvilke som er vektorer
+	\begin{enumerate}[a)]
+		\item Tyngdekraft
+		\item Luftmotstand
+		\item Potensiell energi
+		\item Kinetisk energi
+		\item Massetetthet
+		\item Trykk
+	\end{enumerate}
+\item
+	Den magnetiske kraften på en partikkel med ladning $q$ som beveger seg med hastighet $\vec{v}$ i et magnetfelt $\vec{B}$ regnes ut som
+	\begin{displaymath}
+		\vec{F} = q\vec{v}\times\vec{B}.
+	\end{displaymath}
+	Regn ut den magnetiske kraften på et elektron med hastighet 
+		\begin{displaymath}
+			\vec{v}=(\qty{1.3e5}{\metre\per\second})\ex
+		\end{displaymath}
+	i et homogent magnetfelt 
+		\begin{displaymath}
+			\vec{B} = (\qty{1.0}{\tesla})\ex + (\qty{1.0}{\tesla})\ez.
+		\end{displaymath}
+\item
+	En plan sirkelbevegelse med konstant hastighet beskrives enklest med sirkelkoordinater (=sylinderkoordinater med $z$ konstant lik 0):
+	\begin{displaymath}
+		\vec{r}(t) = r \er
+	\end{displaymath}
+	der $r$ er radius i bevegelsen. Merk at $\er$ varierer med tiden:
+	\begin{displaymath}
+		\frac{\mathrm{d}\er}{\mathrm{d}t} = \frac{\partial\er}{\partial\theta}\frac{\mathrm{d}\theta}{\mathrm{d}t} = \omega\frac{\partial\er}{\partial\theta},
+	\end{displaymath}
+	der $\omega = \frac{\mathrm{d}\theta}{\mathrm{d}t}$ er vinkelfarten (antall radianer per sekund).
+	\begin{enumerate}[a)]
+		\item Deriver $\vec{x}$ for å finne hastigheten og vis at denne er tangent til sirkelbanen.
+		\item Vis at akselerasjonen er rettet mot sentrum av sirkelen.
+	\end{enumerate}
+\item
+Finnes det fysiske størrelser som verken er en skalar eller en vektor?
+\end{enumerate}
