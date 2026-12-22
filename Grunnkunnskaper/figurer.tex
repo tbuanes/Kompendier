@@ -150,7 +150,6 @@ På den nederste klossen virker for det første \emph{tyngdekraften} ($\vec{G}_2
 	\draw[-stealth, thick] (4.9,2.0) -- (4.9,2.7) node[above] {$y$};
 \end{tikzpicture}
 
-{\small Kloss 1}
 \end{minipage}
 \hfill
 \begin{minipage}[b]{0.32\textwidth}
@@ -176,7 +175,6 @@ På den nederste klossen virker for det første \emph{tyngdekraften} ($\vec{G}_2
 	\node[angrep] at (6.3,0.6) {};
 \end{tikzpicture}
 
-{\small Trinse}
 \end{minipage}
 \hfill
 \begin{minipage}[b]{0.32\textwidth}
@@ -198,11 +196,10 @@ På den nederste klossen virker for det første \emph{tyngdekraften} ($\vec{G}_2
 	\draw[kraft] (6.3,-1.6) -- (6.3,-0.5) node[right] {$\vec{S}_2$};
 	\node[angrep] at (6.3,-1.6) {};
 	% Aksekors som viser valgt koordinatsystem, rotert slik at x peker nedover
-	\draw[-stealth, thick] (4.7,-3.0) -- (4.7,-3.7) node[left] {$x$};
-	\draw[-stealth, thick] (4.7,-3.0) -- (5.4,-3.0) node[right] {$y$};
+	\draw[-stealth, thick] (6.3,2.4) -- (6.3,1.7) node[left] {$x$};
+	\draw[-stealth, thick] (6.3,2.4) -- (7.0,2.4) node[right] {$y$};
 \end{tikzpicture}
 
-{\small Kloss 2}
 \end{minipage}
 
 \vspace{0.5em}\noindent
@@ -216,6 +213,8 @@ Neste del av systemet vi ser på er klossen på bordet. Kreftene som virker på 
 \vspace{1em}\noindent
 Til slutt ser vi på kreftene på trinsen. Kreftene som virker på den er de to snorkreftene, $\vec{S}_1'$ og $\vec{S}_2'$, tyngdekraften $\vec{G}_T$ og normalkraften fra akslingen $\vec{F}_A$. I mange oppgaveformuleringer vil de to sistnevnte kreftene være irrelevante for bevegelsen, og vil da være ok å sløyfe fra figuren. To kommentarer om størrelsen på snorkreftene: Vi kan generelt \emph{ikke} gå ut fra at $S_1' = S_2'$, dette vil kun\footnote{Dersom trinsen er lett nok til å kunne regnes som masseløs vil det også være tilnærmet riktig.} gjelde hvis trinsen ikke roterer. Vi regner som om $S_1=S_1'$ og $S_2=S_2'$ med henvisning til Newtons 3. lov, men dette er strengt tatt bare en approksimasjon som er ok fordi vi betrakter snoren som masseløs.
 
+\vspace{1em}\noindent
+Merk at koordinatsystemet er valgt på en litt annen måte i dette eksempelet enn i det forrige: For klossen på bordet er koordinatsystemet valgt på samme måte, men for den hengende klossen har vi rotert koordinatsystemet \qty{90}{\degree}. Vi kan tenke på dette som at vi har tansportert koordinatsystemet langs tauet over trinsen. Fordelen med å velge koordinatene slik er at dersom klossen på bordet beveger seg i positiv $x$-retning, bevege også den hengende klossen seg i postiv $x$-retning. Vi kan derfor regne på systemet som om det beveger seg en-dimensjonalt, selv om det egentlig er to-dimensjonalt.
 \end{texample}
 
 \section{pV-diagram}
