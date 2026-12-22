@@ -114,7 +114,7 @@ blant annet sirkelbevegelser og skruebevegelser. Disse bevegelsene beskrives bed
 \item
 en koordinat som beskriver høyden over det planet vi tok utgangspunkt i. Denne koordinaten kalles ofte $z$. 
 \end{itemize}
-Vi definerer nå tre enhetsvektorer $\er, \eth$ og $\ez$. Enhetsvektoren $\ez$ er akkurat slik som enhetsvektorene diskutert i forbindelse 
+Vi definerer nå tre enhetsvektorer $\er, \eth$ og $\ez$ (se figur~\ref{fig:sylinderkoordinater}). Enhetsvektoren $\ez$ er akkurat slik som enhetsvektorene diskutert i forbindelse 
 med de kartesiske koordinatene, men de to andre er litt annerledes: $\er$ og $\eth$ peker nemlig i ulik retning avhengig av hvilket punkt 
 vi ser på. Enhetsvektoren $\er$ peker i samme retning som forbindelseslinjen mellom origo og punktet vi ser på, mens $\eth$ står \ang{90} på $\er$ og 
 $\ez$ med retningen bestemt slik at $\er, \eth$ og $\ez$ utgjør et høyrehendt system når de er tatt i den rekkefølgen. Dette betyr at når $z$-aksen 
@@ -122,6 +122,36 @@ peker oppover øker vinkelen \emph{mot} klokken. Vi kan nå uttrykke en vilkårl
 \begin{displaymath}
 	\vec{a} = a_r\er + a_\theta\eth + a_z\ez.
 \end{displaymath}
+
+\begin{figure}[htp]
+	\centering
+	\begin{tikzpicture}[scale=1.1, x={(-0.6cm,-0.55cm)}, y={(1cm,0cm)}, z={(0cm,1cm)},
+		akse/.style={-stealth, thick},
+		enhet/.style={-stealth, very thick, blue!70!black},
+		hjelp/.style={dashed, gray}]
+		% Akser
+		\draw[akse] (0,0,0) -- (3.4,0,0) node[below left] {$x$};
+		\draw[akse] (0,0,0) -- (0,3.6,0) node[right] {$y$};
+		\draw[akse] (0,0,0) -- (0,0,3.4) node[above] {$z$};
+		% Sirkler med radius r i xy-planet og i høyden z
+		\draw[gray!60] plot[domain=0:360, samples=72] ({2.2*cos(\x)},{2.2*sin(\x)},0);
+		\draw[gray!60] plot[domain=0:360, samples=72] ({2.2*cos(\x)},{2.2*sin(\x)},2);
+		% Punktet P og koordinatene r, theta og z
+		\coordinate (Pp) at ({2.2*cos(55)},{2.2*sin(55)},0);
+		\coordinate (P) at ({2.2*cos(55)},{2.2*sin(55)},2);
+		\draw[hjelp] (0,0,0) -- node[below, black] {$r$} (Pp);
+		\draw[hjelp] (Pp) -- node[right, black] {$z$} (P);
+		\draw plot[domain=0:55, samples=20] ({0.9*cos(\x)},{0.9*sin(\x)},0);
+		\node at ({1.3*cos(27)},{1.3*sin(27)},0) {$\theta$};
+		\fill (P) circle (1.5pt) node[left=2pt] {$P$};
+		% Enhetsvektorer i punktet P
+		\draw[enhet] (P) -- ++({0.9*cos(55)},{0.9*sin(55)},0) node[below right] {$\er$};
+		\draw[enhet] (P) -- ++({-0.9*sin(55)},{0.9*cos(55)},0) node[right] {$\eth$};
+		\draw[enhet] (P) -- ++(0,0,0.9) node[above] {$\ez$};
+	\end{tikzpicture}
+	\caption{Sylinderkoordinatene $r$, $\theta$ og $z$ for punktet $P$, og enhetsvektorene $\er$, $\eth$ og $\ez$ i dette punktet.}
+	\label{fig:sylinderkoordinater}
+\end{figure}
 
 Det kan også være nyttig å skrive enhetsvektorene i sylinderkoordinater ved hjelp av enhetsvektorene i kartesiske koordinater. Konvensjonen er
 å la $\theta = 0$ peke i $x$-retning, og at $\theta$ øker mot klokken. Vi finner da
@@ -149,12 +179,41 @@ men vi trenger nå \'en avstand og to vinkler for å definere koordinatsystemet:
 	\item koordinaten $\varphi$ beskriver vinkelen mellom forbindelseslinjen mellom origo og punktet vi ser på og $x$-aksen.
 	Denne vinkelen kalles ofte \emph{azimutvinkelen}.
 \end{itemize}
-På samme måte som for sylinderkoordinatene definerer vi enhetsvektorer $\er, \eth$ og $\ephi$ som relateres til de kartesiske enhetsvektorene som
+På samme måte som for sylinderkoordinatene definerer vi enhetsvektorer $\er, \eth$ og $\ephi$ (se figur~\ref{fig:sfaeriskekoordinater}) som relateres til de kartesiske enhetsvektorene som
 \begin{align*}
 	\er &= \sin\theta\cos\varphi\ex + \sin\theta\sin\varphi\ey + \cos\theta\ez \\
 	\eth &= \cos\theta\cos\varphi\ex + \cos\theta\sin\varphi\ey - \sin\theta\ez \\
 	\ephi &= -\sin\varphi\ex + \cos\varphi\ey
 \end{align*}
+
+\begin{figure}[htp]
+	\centering
+	\begin{tikzpicture}[scale=1.1, x={(-0.6cm,-0.55cm)}, y={(1cm,0cm)}, z={(0cm,1cm)},
+		akse/.style={-stealth, thick},
+		enhet/.style={-stealth, very thick, blue!70!black},
+		hjelp/.style={dashed, gray}]
+		% Akser
+		\draw[akse] (0,0,0) -- (3.4,0,0) node[below left] {$x$};
+		\draw[akse] (0,0,0) -- (0,3.6,0) node[right] {$y$};
+		\draw[akse] (0,0,0) -- (0,0,3.4) node[above] {$z$};
+		% Punktet P og koordinatene r, theta og phi
+		\coordinate (P) at ({3*sin(45)*cos(55)},{3*sin(45)*sin(55)},{3*cos(45)});
+		\coordinate (Pp) at ({3*sin(45)*cos(55)},{3*sin(45)*sin(55)},0);
+		\draw[thick] (0,0,0) -- node[below right] {$r$} (P);
+		\draw[hjelp] (0,0,0) -- (Pp) -- (P);
+		\draw plot[domain=0:45, samples=20] ({1.1*sin(\x)*cos(55)},{1.1*sin(\x)*sin(55)},{1.1*cos(\x)});
+		\node at ({1.5*sin(22)*cos(55)},{1.5*sin(22)*sin(55)},{1.5*cos(22)}) {$\theta$};
+		\draw plot[domain=0:55, samples=20] ({0.9*cos(\x)},{0.9*sin(\x)},0);
+		\node at ({1.3*cos(27)},{1.3*sin(27)},0) {$\varphi$};
+		\fill (P) circle (1.5pt) node[left=2pt] {$P$};
+		% Enhetsvektorer i punktet P
+		\draw[enhet] (P) -- ++({0.9*sin(45)*cos(55)},{0.9*sin(45)*sin(55)},{0.9*cos(45)}) node[above] {$\er$};
+		\draw[enhet] (P) -- ++({0.9*cos(45)*cos(55)},{0.9*cos(45)*sin(55)},{-0.9*sin(45)}) node[below right] {$\eth$};
+		\draw[enhet] (P) -- ++({-0.9*sin(55)},{0.9*cos(55)},0) node[right] {$\ephi$};
+	\end{tikzpicture}
+	\caption{Sfæriske koordinater $r$, $\theta$ og $\varphi$ for punktet $P$, og enhetsvektorene $\er$, $\eth$ og $\ephi$ i dette punktet.}
+	\label{fig:sfaeriskekoordinater}
+\end{figure}
 Ved derivasjon med hensyn på $\theta$ finner vi at
 \begin{align*}
 	\frac{\mathrm{d}\er}{\mathrm{d}\theta} &= \eth \\
