@@ -114,7 +114,7 @@ blant annet sirkelbevegelser og skruebevegelser. Disse bevegelsene beskrives bed
 \item
 en koordinat som beskriver høyden over det planet vi tok utgangspunkt i. Denne koordinaten kalles ofte $z$. 
 \end{itemize}
-Vi definerer nå tre enhetsvektorer $\er, \eth$ og $\ez$ (se figur~\ref{fig:sylinderkoordinater}). Enhetsvektoren $\ez$ er akkurat slik som enhetsvektorene diskutert i forbindelse 
+Vi definerer nå tre enhetsvektorer $\er, \eth$ og $\ez$ (se figuren nedenfor). Enhetsvektoren $\ez$ er akkurat slik som enhetsvektorene diskutert i forbindelse 
 med de kartesiske koordinatene, men de to andre er litt annerledes: $\er$ og $\eth$ peker nemlig i ulik retning avhengig av hvilket punkt 
 vi ser på. Enhetsvektoren $\er$ peker i samme retning som forbindelseslinjen mellom origo og punktet vi ser på, mens $\eth$ står \ang{90} på $\er$ og 
 $\ez$ med retningen bestemt slik at $\er, \eth$ og $\ez$ utgjør et høyrehendt system når de er tatt i den rekkefølgen. Dette betyr at når $z$-aksen 
@@ -123,9 +123,23 @@ peker oppover øker vinkelen \emph{mot} klokken. Vi kan nå uttrykke en vilkårl
 	\vec{a} = a_r\er + a_\theta\eth + a_z\ez.
 \end{displaymath}
 
-\begin{figure}[htp]
-	\centering
-	\begin{tikzpicture}[scale=1.1, x={(-0.574cm,-0.280cm)}, y={(0.819cm,-0.196cm)}, z={(0cm,0.940cm)},
+
+Det kan også være nyttig å skrive enhetsvektorene i sylinderkoordinater ved hjelp av enhetsvektorene i kartesiske koordinater. Konvensjonen er
+å la $\theta = 0$ peke i $x$-retning, og at $\theta$ øker mot klokken. Vi finner da
+
+\vspace{0.5em}
+\noindent
+\begin{minipage}{0.56\textwidth}
+\begin{align*}
+	\er &= \cos\theta\ex + \sin\theta\ey \\
+	\eth &= -\sin\theta\ex + \cos\theta\ey  \\
+	\ez &= \ez
+\end{align*}
+\end{minipage}
+\hfill
+\begin{minipage}{0.42\textwidth}
+\centering
+\begin{tikzpicture}[scale=0.95, x={(-0.574cm,-0.280cm)}, y={(0.819cm,-0.196cm)}, z={(0cm,0.940cm)},
 		akse/.style={-stealth, thick},
 		enhet/.style={-stealth, very thick, blue!70!black},
 		hjelp/.style={dashed, gray}]
@@ -154,18 +168,9 @@ peker oppover øker vinkelen \emph{mot} klokken. Vi kan nå uttrykke en vilkårl
 		\draw[enhet] (P) -- ++({-0.9*sin(55)},{0.9*cos(55)},0) node[right] {$\eth$};
 		\draw[enhet] (P) -- ++(0,0,0.9) node[above] {$\ez$};
 	\end{tikzpicture}
-	\caption{Sylinderkoordinatene $r$, $\theta$ og $z$ for punktet $P$, og enhetsvektorene $\er$, $\eth$ og $\ez$ i dette punktet.
-	Punktet ligger på en sylinderflate med radius $r$ rundt $z$-aksen.}
-	\label{fig:sylinderkoordinater}
-\end{figure}
+\end{minipage}
 
-Det kan også være nyttig å skrive enhetsvektorene i sylinderkoordinater ved hjelp av enhetsvektorene i kartesiske koordinater. Konvensjonen er
-å la $\theta = 0$ peke i $x$-retning, og at $\theta$ øker mot klokken. Vi finner da
-\begin{align*}
-	\er &= \cos\theta\ex + \sin\theta\ey \\
-	\eth &= -\sin\theta\ex + \cos\theta\ey  \\
-	\ez &= \ez
-\end{align*}
+\vspace{0.5em}\noindent
 Siden retningen til $\er$ og $\eth$ varierer fra punkt til punkt vil de påvirkes av derivasjon. Spesifikt finner vi at
 \begin{align*}
 	\frac{\partial\er}{\partial\theta} &= \eth \\
@@ -185,16 +190,21 @@ men vi trenger nå \'en avstand og to vinkler for å definere koordinatsystemet:
 	\item koordinaten $\varphi$ beskriver vinkelen mellom forbindelseslinjen mellom origo og punktet vi ser på og $x$-aksen.
 	Denne vinkelen kalles ofte \emph{azimutvinkelen}.
 \end{itemize}
-På samme måte som for sylinderkoordinatene definerer vi enhetsvektorer $\er, \eth$ og $\ephi$ (se figur~\ref{fig:sfaeriskekoordinater}) som relateres til de kartesiske enhetsvektorene som
+På samme måte som for sylinderkoordinatene definerer vi enhetsvektorer $\er, \eth$ og $\ephi$ (se figuren) som relateres til de kartesiske enhetsvektorene som
+
+\vspace{0.5em}
+\noindent
+\begin{minipage}{0.56\textwidth}
 \begin{align*}
 	\er &= \sin\theta\cos\varphi\ex + \sin\theta\sin\varphi\ey + \cos\theta\ez \\
 	\eth &= \cos\theta\cos\varphi\ex + \cos\theta\sin\varphi\ey - \sin\theta\ez \\
 	\ephi &= -\sin\varphi\ex + \cos\varphi\ey
 \end{align*}
-
-\begin{figure}[htp]
-	\centering
-	\begin{tikzpicture}[scale=1.1, x={(-0.574cm,-0.280cm)}, y={(0.819cm,-0.196cm)}, z={(0cm,0.940cm)},
+\end{minipage}
+\hfill
+\begin{minipage}{0.42\textwidth}
+\centering
+\begin{tikzpicture}[scale=0.95, x={(-0.574cm,-0.280cm)}, y={(0.819cm,-0.196cm)}, z={(0cm,0.940cm)},
 		akse/.style={-stealth, thick},
 		enhet/.style={-stealth, very thick, blue!70!black},
 		hjelp/.style={dashed, gray}]
@@ -232,10 +242,9 @@ På samme måte som for sylinderkoordinatene definerer vi enhetsvektorer $\er, \
 		\draw[enhet] (P) -- ++({0.9*cos(45)*cos(55)},{0.9*cos(45)*sin(55)},{-0.9*sin(45)}) node[below right] {$\eth$};
 		\draw[enhet] (P) -- ++({-0.9*sin(55)},{0.9*cos(55)},0) node[right] {$\ephi$};
 	\end{tikzpicture}
-	\caption{Sfæriske koordinater $r$, $\theta$ og $\varphi$ for punktet $P$, og enhetsvektorene $\er$, $\eth$ og $\ephi$ i dette punktet.
-	Punktet ligger på et kuleskall med radius $r$ rundt origo, og en del av dette kuleskallet er tegnet inn.}
-	\label{fig:sfaeriskekoordinater}
-\end{figure}
+\end{minipage}
+
+\vspace{0.5em}\noindent
 Ved derivasjon med hensyn på $\theta$ finner vi at
 \begin{align*}
 	\frac{\partial\er}{\partial\theta} &= \eth \\
