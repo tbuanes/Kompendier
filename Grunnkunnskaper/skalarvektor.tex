@@ -160,9 +160,10 @@ Det kan også være nyttig å skrive enhetsvektorene i sylinderkoordinater ved h
 		\coordinate (P) at ({2.2*cos(55)},{2.2*sin(55)},1.6);
 		\draw[hjelp] (0,0,0) -- node[below, black] {$r$} (Pp);
 		\draw[hjelp] (Pp) -- node[right, black] {$z$} (P);
+		\draw[thick] (0,0,0) -- (P);
 		\draw plot[domain=0:55, samples=20] ({0.9*cos(\x)},{0.9*sin(\x)},0);
 		\node at ({1.3*cos(27)},{1.3*sin(27)},0) {$\theta$};
-		\fill (P) circle (1.5pt) node[left=2pt] {$P$};
+		\fill (P) circle (1.5pt);
 		% Enhetsvektorer i punktet P
 		\draw[enhet] (P) -- ++({0.9*cos(55)},{0.9*sin(55)},0) node[below right] {$\er$};
 		\draw[enhet] (P) -- ++({-0.9*sin(55)},{0.9*cos(55)},0) node[right] {$\eth$};
@@ -236,7 +237,7 @@ På samme måte som for sylinderkoordinatene definerer vi enhetsvektorer $\er, \
 		\node[fill=white, inner sep=1pt] at ({1.5*sin(22)*cos(55)},{1.5*sin(22)*sin(55)},{1.5*cos(22)}) {$\theta$};
 		\draw plot[domain=0:55, samples=20] ({0.9*cos(\x)},{0.9*sin(\x)},0);
 		\node at ({1.3*cos(27)},{1.3*sin(27)},0) {$\varphi$};
-		\fill (P) circle (1.5pt) node[left=3pt, fill=white, inner sep=1pt] {$P$};
+		\fill (P) circle (1.5pt);
 		% Enhetsvektorer i punktet P
 		\draw[enhet] (P) -- ++({0.9*sin(45)*cos(55)},{0.9*sin(45)*sin(55)},{0.9*cos(45)}) node[above] {$\er$};
 		\draw[enhet] (P) -- ++({0.9*cos(45)*cos(55)},{0.9*cos(45)*sin(55)},{-0.9*sin(45)}) node[below right] {$\eth$};
